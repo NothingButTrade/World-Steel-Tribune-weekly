@@ -14,10 +14,12 @@ from __future__ import annotations
 import json
 import logging
 import os
+import time
 from typing import Dict, List, Tuple
 
 import google.generativeai as genai
 
+from src.agents.country_agent import _parse_llm_json
 from src.models import CountryDigest, CuratedArticle, WeeklyEdition
 from src.time_window import TimeWindow
 
@@ -277,8 +279,21 @@ class EditorInChiefAgent:
             published_at_kst=published_at_kst,
             edition_number=edition_number,
         )
-        response = model.generate_content(prompt)
-        decision = json.loads(response.text)
+
+        decision: dict = {}
+        last_err: Exception | None = None
+        for attempt in range(1, 4):
+            try:
+                response = model.generate_content(prompt)
+                decision = _parse_llm_json(response.text)
+                break
+            except Exception as exc:
+                last_err = exc
+                logger.warning("Editor-in-Chief attempt %d/3 failed (%s). Retrying...", attempt, exc)
+                time.sleep(2 * attempt)
+        else:
+            logger.error("Editor-in-Chief failed after 3 attempts (%s); using fallback assembly.", last_err)
+            decision = {}
 
         edition = self.assemble_edition(
             digests=digests,

@@ -5,6 +5,8 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
+import time
 from typing import Dict, List, Type
 
 import google.generativeai as genai
@@ -64,6 +66,8 @@ class CountrySteelAgent:
    - 각 기사마다 **포스코(POSCO), 한국철강(국내 철강사), 글로벌 철강업 관점의 시사점**을 구체적으로 180~250자 내외로 작성하세요.
 5. 출처 (`sources`):
    - 통합된 모든 원문 기사의 `name`, `url`, `published_kst`를 빠짐없이 배열로 포함하세요.
+6. JSON 형식 엄수:
+   - 반드시 유효한 JSON만 출력하고, 문자열 값 내부에는 큰따옴표(") 대신 작은따옴표(') 또는 홑낫표(‘ ’)를 사용하세요. 마지막 항목 뒤에 쉼표(trailing comma)를 넣지 마세요.
 
 [출력 JSON 스키마]
 {{
@@ -133,13 +137,47 @@ class CountrySteelAgent:
             },
         )
         prompt = self.build_prompt(articles)
-        response = model.generate_content(prompt)
-        data = json.loads(response.text)
 
-        digest = CountryDigest.model_validate(data)
-        digest.raw_count = len(articles)
-        digest.deduped_count = len(digest.core_articles) + (1 if digest.demand_article else 0)
-        return digest
+        last_err: Exception | None = None
+        for attempt in range(1, 4):
+            try:
+                response = model.generate_content(prompt)
+                data = _parse_llm_json(response.text)
+                digest = CountryDigest.model_validate(data)
+                digest.raw_count = len(articles)
+                digest.deduped_count = len(digest.core_articles) + (1 if digest.demand_article else 0)
+                return digest
+            except Exception as exc:
+                last_err = exc
+                logger.warning(
+                    "[%s] Attempt %d/3 failed (%s). Retrying...",
+                    self.country_code,
+                    attempt,
+                    exc,
+                )
+                time.sleep(2 * attempt)
+
+        raise RuntimeError(f"[{self.country_code}] Failed after 3 attempts: {last_err}") from last_err
+
+
+def _parse_llm_json(raw_text: str) -> dict:
+    """Parse JSON from LLM output with common syntax-error cleanup."""
+    text = (raw_text or "").strip()
+    if text.startswith("```"):
+        text = re.sub(r"^```(?:json)?\s*", "", text)
+        text = re.sub(r"\s*```$", "", text)
+
+    start = text.find("{")
+    end = text.rfind("}")
+    if start != -1 and end != -1 and end > start:
+        text = text[start : end + 1]
+
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        # Remove trailing commas before } or ] and retry
+        repaired = re.sub(r",\s*([}\]])", r"\1", text)
+        return json.loads(repaired)
 
 
 # 12 Individual Country/Region Agent Definitions

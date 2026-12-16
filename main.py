@@ -167,8 +167,21 @@ def run_full_pipeline(
 
         for fut in as_completed(futures):
             code = futures[fut]
-            digests_map[code] = fut.result()
-            logger.info("Country agent finished: %s", code)
+            try:
+                digests_map[code] = fut.result()
+                logger.info("Country agent finished: %s", code)
+            except Exception as exc:
+                logger.error("Country agent %s failed permanently: %s", code, exc)
+                c_cfg = next(c for c in config["countries"] if c["code"] == code)
+                digests_map[code] = CountryDigest(
+                    country_code=code,
+                    country_name_ko=c_cfg["name_ko"],
+                    country_name_en=c_cfg["name_en"],
+                    agent_name=c_cfg.get("agent_name", f"{code}SteelAgent"),
+                    desk_brief_ko="금주 기사 분석 중 일시적 오류가 발생하여 다음 발행 시 재수집 예정입니다.",
+                    raw_count=len(raw_by_country.get(code, [])),
+                    deduped_count=0,
+                )
 
     ordered_digests: List[CountryDigest] = [
         digests_map[c["code"]] for c in config["countries"] if c["code"] in digests_map
