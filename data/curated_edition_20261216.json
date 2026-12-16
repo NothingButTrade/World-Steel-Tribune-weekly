@@ -1,48 +1,43 @@
 {
   "publication_name": "World Steel Tribune",
   "subtitle": "Weekly Global Steel Intelligence & Strategic Briefing",
-  "edition_number": "Vol. 2026 · Test Issue 51",
-  "published_at_kst": "2026-12-16T22:10:00+09:00",
-  "window_start_kst": "2026-12-09T22:02:07+09:00",
-  "window_end_kst": "2026-12-16T22:02:07+09:00",
-  "editor_note_ko": "2026년 12월 셋째 주 글로벌 철강 시장은 ‘보호무역의 연쇄 도미노’와 ‘탈탄소 설비 투자의 현실화’라는 두 개의 거대한 축이 충돌하는 변곡점에 서 있습니다. 중국의 11월 조강 생산이 7,000만 톤을 밑돌며 8년 만의 최저치를 향하고 있음에도, 부동산 투자 22% 급감으로 밀려 나온 수출 물량이 아시아 열연 가격을 471달러까지 압박했습니다. 이에 대응해 브라질(한국산 냉연 80% 조사), 대만(한국산 전기강판 5년 관세), UAE(중국산 형강 5년 관세), EU(TRQ 축소·역내산 우대)까지 전 세계가 무역 장벽을 높이고 있으며, 특히 한국산 열연 시장은 중국산 반덤핑 이후 베트남산 유입이 급증하는 ‘풍선효과’에 직면했습니다. 반면 탈탄소 전선에서는 포스코의 탄소중립에너지전략실 신설, 일본제철·JFE의 대형 전기로 전환, 미국 텍사스 80억 달러 DRI 투자, 독일 SHS의 2030 로드맵 등 승부수가 본격화되고 있습니다. 금주 World Steel Tribune은 12개국 비유료 전문 매체 233건의 기사를 스크리닝해 포스코와 한국 철강업이 즉시 대응해야 할 36건의 핵심 이슈를 엄선했습니다.",
+  "edition_number": "Vol. 2026 · Issue 51",
+  "published_at_kst": "2026-12-16T23:20:44+09:00",
+  "window_start_kst": "2026-12-12T09:00:00+09:00",
+  "window_end_kst": "2026-12-16T23:20:44+09:00",
+  "editor_note_ko": "본격적인 연말을 맞이한 이번 주 글로벌 철강 시장은 공급 측면의 구조적 변화와 무역구제 격화라는 거시적 변곡점에 직면해 있습니다. 세계 최대 생산국인 중국의 조강 생산량 감소와 철강 수출입 통관 절차 강화 움직임은 글로벌 저가 물량 공세에 일부 제동을 걸고 있으나, 여전히 내수 침체에 따른 풍선효과가 역내 시장을 위협하고 있습니다. 특히 미국과 브라질, 대만을 중심으로 한 반덤핑 제소와 무역장벽이 더욱 공고해지는 가운데, 포스코와 국내 철강사들은 수입재 방어와 함께 고부가가치 제품 및 친환경 저탄소 공정 중심의 체질 개선을 서둘러야 합니다. 유럽의 CBAM 개편과 독일·일본 등 선진 철강사들의 전기로 전환 가속화는 이제 탈탄소 역량이 미래 생존을 결정짓는 핵심 척도임을 명백히 보여줍니다. 불확실성이 가중되는 통상 환경 속에서 국내 업계는 유연한 생산 조정과 전략적 수출 다변화에 역량을 집중해야 할 것입니다.",
   "lead_story": {
-    "title_ko": "글로벌 철강 무역구제 도미노: 브라질 韓 냉연 80% 반덤핑 조사·대만 전기강판 5년 관세 확정",
+    "title_ko": "韓은 받아주고 日은 거절… 반덤핑 막는 철강 ‘가격약속’ 엇갈린 대응",
     "topic_ko": "무역구제",
     "is_demand_industry": false,
-    "summary_ko": "12월 둘째 주 글로벌 철강 시장은 한국산 철강재를 겨냥한 동시다발적 무역구제 조치로 긴장감이 최고조에 달했다. 브라질 당국은 한국산 냉연강판(CRC)에 대해 추정 덤핑마진 80%에 달하는 반덤핑 조사에 공식 착수했으며, 대만은 한국산 무방향성 냉연 전기강판에 대해 향후 5년간 반덤핑 관세를 부과하기로 최종 결정했다. 앞서 일본 역시 중국·한국산 용융아연도금강판에 반덤핑 관세를 부과한 데 이어, 미국은 일본산 열연강판 예비판정에서 일본제철에 26.87%의 고율 덤핑마진을 산정하며 아시아산 철강 전반에 대한 압박 수위를 높였다. 반면 미국 상무부는 한국산 냉연강판(포스코·현대제철) 예비판정에서 0% 덤핑마진을, 후판 최종판정에서 포스코에 0.60%의 저율 마진을 부여하며 국가·품목별 희비가 극명하게 엇갈렸다. 중국의 월 1,000만 톤급 저가 수출이 야기한 글로벌 보호무역 장벽이 이제 한국산 고부가 판재류로까지 확산되는 양상이다.",
-    "implications_ko": "포스코와 한국 철강업계는 미국 시장에서 냉연 0%·후판 0.60% 등 우호적 판정을 확보했으나, 대만 전기강판과 브라질 냉연 등 고부가 전략 품목에서 신흥국·인접국의 통상 방어막에 직면했다. 특히 중국산 우회수출 차단 기조 속에서 한국산까지 동반 제소되는 '연쇄 반덤핑' 리스크가 커진 만큼, 포스코는 원가·마진 소명 체계 고도화와 함께 현지 합작·가공센터(글로벌 로컬라이제이션) 확대 및 EU·캐나다 대상 관세 예외 협상 지원을 병행해야 한다.",
+    "summary_ko": "국내 철강 시장을 겨냥한 수입재의 공세가 거세지는 가운데, 반덤핑 관세 부과를 회피하기 위한 수단인 ‘가격약속(Price Undertaking)’ 제도를 두고 국가별로 엇갈린 대응이 나타나고 있습니다. 한국산 철강 제품은 주요 수출국에서 덤핑 마진 우려를 해소하기 위해 가격약속 제도를 적극 활용하거나 수용되는 분위기인 반면, 일부 국가 특히 일본 등과의 협상에서는 엄격한 잣대가 적용되며 거절 사례가 빈발하고 있습니다. 특히 최근 브라질이 한국산 냉연강판에 대해 80%에 달하는 추정 덤핑마진을 부과하며 조사에 착수하는 등 글로벌 무역 장벽이 한층 높아졌습니다. 이에 포스코아산TST 등 국내 주요 철강 가공 및 제조업체들은 기존의 안일한 저가 관세 대응으로는 중국 및 개도국산의 덤핑 공세를 막아내기 역부족이라며, 보다 강력한 관세 인상 압박과 실효성 있는 무역구제 조치를 정부에 요구하고 있습니다. 무역위원회 역시 통관 자료 대조 등 정밀 조사를 통해 편법 수출 차단에 주력하고 있으나, 글로벌 보호무역주의 파고 속에서 국내 철강사들의 수출 다변화와 함께 수입재 방어 전략의 전면적인 재검토가 시급한 시점입니다.",
+    "implications_ko": "포스코 및 국내 철강사들은 무역구제 신청과 가격약속 제도의 전략적 활용을 병행해야 하며, 글로벌 반덤핑 공세에 맞서 고부가가치 제품 중심의 수출 포트폴리오 재편이 필수적입니다.",
     "sources": [
+      {
+        "name": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZlN6M0xHVGR5T29Kc1dGZEZCVklmeVBabzVyMlU5QWl5WlRVTnBKNlhBTW9UTElRREc1cFkxNE54VFdOVEdoQTd3MlRvNklvZjlGcF8taTNlU3F1NEJxTWxxb2szWWtRakhZWl9ydFlVZ2JFS1prRVd1Vld3S21hWG5lajfSAZgBQVVfeXFMTUMtbzBZRlRmQTVia2xuREh5VkxBcDJid3VXZW9GVVZHRFo5QTFvcXBSNTBRZ2JxS1pSeGJLNk9KWkMtWVBxZ0dpWUZ1ZUhySllORVNHTVJDNERhU0UzWGdsaHFrU0hBZHhfdmZWeklzeDFnZkZyVGZEMkFwUEYxa3luMlMyY3JSSHozYW9zUkRnbnRzdjNabGg?oc=5",
+        "published_kst": "2026-12-16T10:25:00+09:00"
+      },
       {
         "name": "철강금속신문",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zcnNRZXpLSHlaUUFabVFyWUFNSjhqdjdaaUE0ZjVtTE83VUw3dkpidHg5WDFOMWw1X2VEQnh5SV91WlRESnl1WFA0NjVKdkd0S2JXUldhRWVoUDBoVHdIOURBajVqam1yZVE?oc=5",
         "published_kst": "2026-12-16T13:47:27+09:00"
       },
       {
-        "name": "Yieh Corp.",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcWJWN3pmcXdpQVBlMnJWd29SN193Nmc1Z2dwelB1SWlaZkVlN0VMVWhqTVlXbDU5VjlEMFRnUGxTeGpGY3FaWXRsNzBmbEc3NGVDSkdvb1Y0Uk94UFFnWmRVSkR2TElOLWdCZi10Qk9NLXFSYllfVk5FUm9KZWRISWJwQnRaNjRQYUtSMjlmLWUxRG5YRGFDV1ZYRkpYX3ZjbWlxbnZyNWhfR1g2MUVKSW9fZnhMTDRUYXhweU90ZjRzSi1nUzVHcURkT0hpMUdH?oc=5",
-        "published_kst": "2026-12-16T14:56:01+09:00"
-      },
-      {
-        "name": "Yieh Corp.",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT0ZHWjh0bUZFLTBmNzk1dGVTWmxENWR6ZUFvUk9hLWNON09XcjRidHU0WDNQNDhwVW56SVlidlZ5SUVLc192cHo2QVhFQkhfM21JcWpKeU1HSU5IcVhjRklvR1B3MW9uX01mRnNiTWFldFNxZzdpZ08tb29jYk1WMlhBVlY5UWVybmg5OWltNllIbno3S3RieGhVUDBEbnE4NV80YXlBMFZiMlU3enY4VmJXRWIyQW5NczEtb3dsTmcyZU95Zlo4TnJOb3cwcDRm?oc=5",
-        "published_kst": "2026-12-14T14:30:32+09:00"
-      },
-      {
-        "name": "철강금속신문",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hQzhhemJ5eGRqX3ZjR0gzbDg3LVdBc2w5Q01GcE5jeVNNUXRDVjZiMDhRbmZQVExvR3pKeVhDOE9jMjUwMGtrSmJsWXVJUllteUd6MnQ1QVRRdnBNcmdYZ0NZdHFKRkFVYWc?oc=5",
-        "published_kst": "2026-12-14T17:05:41+09:00"
+        "name": "한국신용신문",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yd3VOSUtvZ0o4b24yeDRTbFpDS182OVA4MnljRXhEQldxTnFsbWNiZmxONWlrTVBVd3lMRUlZazFTVlhJekRocmhzQ1F4aEtsTWw5ZnVWT3dMNmY0Y2NJRlVYTEk2Y3dCNXR3?oc=5",
+        "published_kst": "2026-12-15T21:21:00+09:00"
       }
     ],
-    "importance_score": 4.9,
-    "editor_comment": "금주 한국 철강 수출 전략과 수익성에 가장 직접적인 영향을 미치는 글로벌 통상 핵심 이슈로 1면 톱기사 선정."
+    "importance_score": 4.8,
+    "editor_comment": "국내외 반덤핑 공세와 가격약속 제도의 엇갈린 대응을 다룬 국내 핵심 통상 이슈."
   },
-  "lead_story_country": "글로벌 · 한국 · 브라질 · 대만",
+  "lead_story_country": "국내 (한국)",
   "key_takeaways_posco": [
-    "연쇄 무역구제 방어: 브라질 냉연(추정 80%) 반덤핑 초기 총력 소명 및 대만 전기강판 5년 관세에 따른 대체 고부가 수출선(인도·유럽·북미) 다변화 시급.",
-    "내수 풍선효과 차단: 중국산 열연 반덤핑 이후 급증한 베트남산 열연 수입 모니터링 및 내년 1월 중국 편법 수출 통관 단속에 맞춘 내수 판가 정상화 전략 가동.",
-    "탈탄소·공공조달 선점: 포스코 ‘탄소중립에너지전략실’을 중심으로 정부 저탄소 철강 공공조달 기준 수립에 선제 참여하고, 일본제철·유럽 밀 대비 고급 스크랩·HBI 원료망 조기 확보.",
-    "수요산업 양극화 대응: 북미 스텔란티스 감산·국내 건설 부진에 대비해 한국 조선(친환경·방산), 중동 에너지 인프라, 북미 OCTG 등 고수익 수요처 중심 포트폴리오 재편."
+    "중국의 조강 생산 감소와 수출입 통관 규제 강화에 발맞추어 국내 시장의 저가 수입재 유입 모니터링을 고도화하고 무역구제 조치 대응을 철저히 기해야 합니다.",
+    "미 상무부의 한국산 냉연강판 무덤핑 마진 산정 결과를 활용하되, 브라질 및 대만 등 글로벌 반덤핑 공세 리스크에 대비한 수출 포트폴리오 다변화가 시급합니다.",
+    "유럽과 일본 철강사의 전기로 및 수소환원제철 전환 가속화 흐름에 대응하여, 포스코 역시 저탄소 공정 기술 개발과 친환경 인증 체계 구축에 박차를 가해야 합니다.",
+    "건설 및 자동차 등 전통 전방산업의 부진을 타개하기 위해 인도 및 북미 등 신흥·선진국 수요처를 겨냥한 고기능성 판재류 및 특수강 공급 확대를 추진해야 합니다."
   ],
   "regional_desks": [
     {
@@ -50,94 +45,89 @@
       "country_name_ko": "국내 (한국)",
       "country_name_en": "South Korea",
       "agent_name": "KoreaSteelAgent",
-      "desk_brief_ko": "포스코의 탄소중립·AX 조직 개편, 정부의 저탄소 철강 공공조달 검토, 현대제철의 전기로 신공정 투자 등 탈탄소 전환이 가속화되는 가운데 50대 희망퇴직 등 인력 구조조정과 대외 반덤핑 압박이 교차하고 있습니다.",
+      "desk_brief_ko": "국내 철강업계는 중국산 저가 공세에 대응한 무역구제 강화와 저탄소 공정 전환을 서두르는 한편, 수요 부진 타개 및 글로벌 공급망 다변화에 총력을 기울이고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "포스코그룹 2027 임원인사 ‘탄소중립에너지전략실’ 신설…정부 저탄소 철강 공공조달 검토 맞물려",
-          "topic_ko": "탄소저감 공정개발",
+          "title_ko": "韓은 받아주고 日은 거절… 반덤핑 막는 철강 ‘가격약속’ 엇갈린 대응",
+          "topic_ko": "무역구제",
           "is_demand_industry": false,
-          "summary_ko": "포스코그룹이 2027년 정기 임원인사를 단행하며 인공지능 전환(AX) 확대와 함께 ‘탄소중립에너지전략실’을 신설했다. 수소환원제철(HyREX)과 저탄소 에너지 인프라 확보를 그룹 최우선 전략 축으로 격상시킨 조치로 풀이된다. 이와 맞물려 한국 정부(기후 관련 부처)는 저탄소·친환경 철강의 ‘공공조달’ 도입을 공식 검토하기 시작했다. 업계 전문가들은 저탄소 철강 생산 설비 투자가 막대한 비용을 수반하는 만큼, 생산 전환만으로는 지속 가능하지 않으며 공공조달 의무화와 국내 자동차 산업을 연계한 프리미엄 수요 기반을 동시에 구축해야 한다고 강조하고 있다. 한편 현대제철도 이탈리아 설비사 다니엘리(Danieli)를 혁신 전기로 파일럿 플랜트 구축 파트너로 선정하며 국내 양대 고로사의 저탄소 공정 개발 경쟁이 본격적인 실행 단계에 진입했다.",
-          "implications_ko": "포스코의 탄소중립에너지전략실 신설은 정부의 저탄소 공공조달 정책과 시너지를 낼 결정적 포석이다. 한국 철강업계는 그린스틸 초기 투자비 회수를 위해 공공조달 기준(탄소발자국 인증) 수립 과정에 선제적으로 참여하고, 완성차·조선 고객사와의 장기 그린스틸 오프테이크(구매약정) 계약을 조기 확보하는 것이 핵심 과제다.",
+          "summary_ko": "국내 철강 시장을 겨냥한 수입재의 공세가 거세지는 가운데, 반덤핑 관세 부과를 회피하기 위한 수단인 ‘가격약속(Price Undertaking)’ 제도를 두고 국가별로 엇갈린 대응이 나타나고 있습니다. 한국산 철강 제품은 주요 수출국에서 덤핑 마진 우려를 해소하기 위해 가격약속 제도를 적극 활용하거나 수용되는 분위기인 반면, 일부 국가 특히 일본 등과의 협상에서는 엄격한 잣대가 적용되며 거절 사례가 빈발하고 있습니다. 특히 최근 브라질이 한국산 냉연강판에 대해 80%에 달하는 추정 덤핑마진을 부과하며 조사에 착수하는 등 글로벌 무역 장벽이 한층 높아졌습니다. 이에 포스코아산TST 등 국내 주요 철강 가공 및 제조업체들은 기존의 안일한 저가 관세 대응으로는 중국 및 개도국산의 덤핑 공세를 막아내기 역부족이라며, 보다 강력한 관세 인상 압박과 실효성 있는 무역구제 조치를 정부에 요구하고 있습니다. 무역위원회 역시 통관 자료 대조 등 정밀 조사를 통해 편법 수출 차단에 주력하고 있으나, 글로벌 보호무역주의 파고 속에서 국내 철강사들의 수출 다변화와 함께 수입재 방어 전략의 전면적인 재검토가 시급한 시점입니다.",
+          "implications_ko": "포스코 및 국내 철강사들은 무역구제 신청과 가격약속 제도의 전략적 활용을 병행해야 하며, 글로벌 반덤핑 공세에 맞서 고부가가치 제품 중심의 수출 포트폴리오 재편이 필수적입니다.",
+          "sources": [
+            {
+              "name": "Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZlN6M0xHVGR5T29Kc1dGZEZCVklmeVBabzVyMlU5QWl5WlRVTnBKNlhBTW9UTElRREc1cFkxNE54VFdOVEdoQTd3MlRvNklvZjlGcF8taTNlU3F1NEJxTWxxb2szWWtRakhZWl9ydFlVZ2JFS1prRVd1Vld3S21hWG5lajfSAZgBQVVfeXFMTUMtbzBZRlRmQTVia2xuREh5VkxBcDJid3VXZW9GVVZHRFo5QTFvcXBSNTBRZ2JxS1pSeGJLNk9KWkMtWVBxZ0dpWUZ1ZUhySllORVNHTVJDNERhU0UzWGdsaHFrU0hBZHhfdmZWeklzeDFnZkZyVGZEMkFwUEYxa3luMlMyY3JSSHozYW9zUkRnbnRzdjNabGg?oc=5",
+              "published_kst": "2026-12-16T10:25:00+09:00"
+            },
+            {
+              "name": "철강금속신문",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zcnNRZXpLSHlaUUFabVFyWUFNSjhqdjdaaUE0ZjVtTE83VUw3dkpidHg5WDFOMWw1X2VEQnh5SV91WlRESnl1WFA0NjVKdkd0S2JXUldhRWVoUDBoVHdIOURBajVqam1yZVE?oc=5",
+              "published_kst": "2026-12-16T13:47:27+09:00"
+            },
+            {
+              "name": "한국신용신문",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yd3VOSUtvZ0o4b24yeDRTbFpDS182OVA4MnljRXhEQldxTnFsbWNiZmxONWlrTVBVd3lMRUlZazFTVlhJekRocmhzQ1F4aEtsTWw5ZnVWT3dMNmY0Y2NJRlVYTEk2Y3dCNXR3?oc=5",
+              "published_kst": "2026-12-15T21:21:00+09:00"
+            }
+          ],
+          "importance_score": 4.8,
+          "editor_comment": "국내외 반덤핑 공세와 가격약속 제도의 엇갈린 대응을 다룬 국내 핵심 통상 이슈."
+        },
+        {
+          "title_ko": "中 11월 조강 생산 7000만톤 하회… 내년 1월 통관 강화로 편법 수출 차단",
+          "topic_ko": "철강 생산",
+          "is_demand_industry": false,
+          "summary_ko": "세계 최대 철강 생산국인 중국의 감산 기조가 뚜렷해지고 있습니다. 최근 발표에 따르면 중국의 11월 조강 생산량은 7,000만톤을 하회하며 전년 동기 대비 감소세를 이어갔습니다. 이는 부동산 경기 침체 장기화에 따른 내수 부진과 정부의 강도 높은 감산 정책이 복합적으로 작용한 결과입니다. 이와 함께 중국 정부는 내년 1월부터 철강재 수출입 통관 절차를 대폭 강화하여 세금 환급 악용 및 저가 철강재의 편법 수출을 원천 차단하겠다는 방침을 밝혔습니다. 그동안 글로벌 시장에 저가 물량을 밀어내며 시황을 교란하던 중국산 철강의 음양 양면의 우회 수출이 제동 걸릴 가능성이 높아졌습니다. 국내 철강업계는 중국의 감산과 통관 규제 강화가 국내 시장의 저가 수입재 유입 압력을 완화하고 수급 안정화에 긍정적인 영향을 미칠 것으로 기대하고 있습니다. 다만, 중국 내수 침체 심화에 따른 밀어내기 수출의 풍선효과가 여전히 잠재해 있는 만큼, 철강사들은 철저한 모니터링과 함께 품질 및 원가 경쟁력 제고에 주력해야 할 것입니다.",
+          "implications_ko": "중국의 감산과 수출입 통관 강화는 국내 시장의 가격 방어에 숨통을 틔워줄 수 있으나, 글로벌 수요 변동성에 따른 급격한 시황 변화에 대비한 유연한 생산 조정 능력이 필수적입니다.",
           "sources": [
             {
               "name": "페로타임즈",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEZYRHMzRlo0R2hPVjlaR0I1Y01yeFoydERtbUI4a1pUdVMzdTBXMHQxR2UzZTZhNTViSmZaaTR6enlPeVNUTU5uX3pRMEM1dWJkLUVKN1k3V2dvWVk4YWlUQTRzVXNnMGNZWEwtSktJWTVQdjlaejNNLWkwUmw1TUV0VGo4ZDEzYUh2aGJtUmdNNUVC?oc=5",
-              "published_kst": "2026-12-11T17:56:00+09:00"
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FblZOZ0pOcVNqQlR5ZDIxc3ZQYmN4SlYtd0J3b1NoVUtGVW9tMmZ1NGtkcFBnSU9vOVdsUUlUR0JLd3JmTHAyQmM5bXNtY1F2akUtQ1pWV2pTbXlKOWZCTU1qUmZMa1VCcWVZbA?oc=5",
+              "published_kst": "2026-12-16T10:54:34+09:00"
             },
+            {
+              "name": "페로타임즈",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lTzR1dDdUcktZUHJnSktYS0JMMDVSd2JiaEFCUU5xN0FsSWRzc0RLYVg0VDltWDZGOTBRbml6V09ycFlXYmstSURMSnl5d2pvRjB0SERkeTliVmJ5WUh1U2F4TkE5dkpoOTl5Rw?oc=5",
+              "published_kst": "2026-12-15T12:35:23+09:00"
+            }
+          ],
+          "importance_score": 4.6,
+          "editor_comment": "중국의 감산과 통관 규제 강화를 통한 저가 수출 차단 효과를 점검하는 중요 지표."
+        },
+        {
+          "title_ko": "기후부, 저탄소 철강 ‘공공조달’ 검토… 친환경 프리미엄 시장 열리나",
+          "topic_ko": "탄소저감 공정개발",
+          "is_demand_industry": false,
+          "summary_ko": "국내 철강산업의 생존을 좌우할 저탄소·녹색철강 생산 전환을 가속화하기 위해 정부와 재계가 머리를 맞대고 있습니다. 최근 기후 관련 부처를 중심으로 저탄소 철강 제품의 ‘공공조달’ 도입 검토가 본격화되면서, 향후 건설 및 인프라 등 공공부문에서 프리미엄 친환경 철강 구매가 의무화될 수 있는 길이 열리고 있습니다. 포스코와 현대제철 등 국내 주요 철강사들은 수소환원제철(HyREX) 공정 개발과 전기로 투자 등 탄소중립 이행에 막대한 자금을 투입하고 있으나, 높은 초기 투자 비용과 불투명한 단기 수요로 인해 투자가 지연되는 양상을 보여왔습니다. 이에 재계는 저탄소 철강 공공조달 확대와 함께 해외 탄소감축 실적 인정 절차의 간소화를 강력히 건의하고 나섰습니다. 철스크랩 등 저탄소 원료 공급 안정화와 맞물려, 민간 수요 시장이 성숙하기 전 공공부문이 마중물 역할을 해야 한다는 지적이 힘을 얻고 있습니다. 유럽의 탄소국경조정제도(CBAM) 등 강력한 글로벌 탄소 무역 장벽에 대응하기 위해서라도, 국내 친환경 철강 수요 기반을 제도적으로 뒷받침하는 정책적 결단이 시급한 시점입니다.",
+          "implications_ko": "포스코는 HyREX 등 수소환원제철 상용화와 연계해 공공조달 시장 선점을 위한 친환경 인증 체계를 구축해야 하며, 국내 철강업계 전반의 저탄소 투자를 촉진하는 마중물이 될 것입니다.",
+          "sources": [
             {
               "name": "철강금속신문",
               "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iTWhZbi1pWTdHNF9uRk92WGM0Z191eEVNbGg0enhUdG1zQVhDZWg3VXl4ZXJSaXV6RVhyenluRFI5Y1hOdnNlZHpxLVJ6Y2ZCcEt2eHl3LW11TEpfUm9YbUVMWGZuSEdiQlE?oc=5",
               "published_kst": "2026-12-15T15:42:00+09:00"
             },
             {
-              "name": "GMK Center",
-              "url": "https://gmk.center/en/news/hyundai-steel-selects-danieli-to-build-an-innovative-electric-arc-furnace/",
-              "published_kst": "2026-12-16T18:54:34+09:00"
-            }
-          ],
-          "importance_score": 4.8,
-          "editor_comment": "포스코 조직 개편과 정부 그린스틸 공공조달 논의가 맞물린 국내 최우선 전략 기사."
-        },
-        {
-          "title_ko": "정년 65세 논의 속 50대 희망퇴직 확산…기로에 선 국내 철강업계 인력·설비 구조조정",
-          "topic_ko": "구조조정",
-          "is_demand_industry": false,
-          "summary_ko": "국내 철강업계가 장기 업황 침체와 중국발 저가 수입재 공세 속에서 뼈아픈 구조조정의 기로에 섰다. 사회적으로 정년 65세 연장 논의가 진행되는 역설적 상황 속에서도, 주요 철강사들은 고정비 절감과 조직 슬림화를 위해 50대 숙련 인력을 대상으로 한 희망퇴직을 잇달아 검토·실시하고 있다. 특히 건설 경기 침체로 봉형강 가동률이 급락하고 내수 판재 마진이 축소되면서, 범용재 중심의 노후 설비 합리화와 고부가 전략 품목 중심의 사업 재편이 불가피해졌다. 동시에 해외에서는 브라질의 한국산 냉연 반덤핑 조사 착수(추정 마진 80%)와 중국 석도강판 업체의 한국 수출물량 누락 보고 적발 등 대내외 무역 갈등이 중첩되며 국내 제강사들의 수익성 방어 부담이 가중되고 있다.",
-          "implications_ko": "포스코와 한국 철강사들은 단순 인력 감축을 넘어 숙련 기술 유출 방지와 AX(스마트팩토리·AI 자동화) 기반 생산성 혁신을 병행해야 한다. 범용재 과잉 설비는 과감히 합리화하되, 중국산 편법·우회 수출에 대해서는 무역위원회 통관 대조 강화 등 정부와의 공조를 통해 내수 방어력을 높여야 한다.",
-          "sources": [
-            {
-              "name": "스틸데일리",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01RXZJTXlvdFNNbmRNSlhET256YVRDdk00b3dvQW5GQkZkYlhiYW8yMW91aFlNZ1lLUnctTlJqSy04d2RsTnZUQnlQeU9xYzd1N1ZOQzRPV05YYnlyaFBBdkpHNTd6cGNYVTVxUm5MbDnSAXRBVV95cUxQTU1nSENNc3hGaXV3T2I0TVVObG1HdWE4T21NS1BzcWxxVll6eWlCZ0VmZnhsZWRxZHlKaC1WdjdhdnBIVE4yYWxYa3FSdXNBTVluMFhmV1YyTzBQa216TlVuTUNMMGlXNl8waUY2OEFBODAwVw?oc=5",
-              "published_kst": "2026-12-14T15:05:00+09:00"
+              "name": "에너지경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SRFlHTnotMjYxdXNzLVBCRkU1YjduN0loa3ZNV2V1THE1bVpnbHdCVHpOaWR0OFFQaVVxNDJtQWt3ck1aZV94RW1TNG9zc3pMSm93aWVIY3dMY1k?oc=5",
+              "published_kst": "2026-12-15T14:00:00+09:00"
             },
             {
               "name": "철강금속신문",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aX1RQcEs1NlJSbk1hWkJXZ0xhZXhwVnlnWlRtbUw0ckI5a0NqSDN3Rmc5M29ZYjhuSDZFN0YxN1JCbG1HNExOUDJJQU43Uld0VXlnbFVQSnp6NlcwNGxRVUVaT0lLRXJpSWc?oc=5",
-              "published_kst": "2026-12-16T05:00:00+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IVTg1MGhVM1puSFYtekdWbVg0VzMtdy1lQ3pfN0FjSTFtN3pqMURidjV6RmppLUZ3dEkyTUg5bVlrNWhWQm9SYXY0VWs1Uzd5U0o1Qko3VDZNUWRPN1VaTFJmYXl6Tnd2Q1E?oc=5",
+              "published_kst": "2026-12-16T06:05:00+09:00"
             }
           ],
-          "importance_score": 4.4,
-          "editor_comment": "국내 철강업의 내수 침체와 인력·설비 구조조정 현실을 보여주는 핵심 지표."
-        },
-        {
-          "title_ko": "한국 강관사, 대미 유정용강관(OCTG) 수출 확대로 수익성 방어…대미 반덤핑 저율 판정 호재",
-          "topic_ko": "수출입",
-          "is_demand_industry": false,
-          "summary_ko": "내수 건설·제조 경기 부진으로 어려움을 겪는 가운데 국내 강관사들이 북미 에너지용 유정용강관(OCTG) 수출 확대를 통해 수익성 돌파구를 마련하고 있다. 11월 미국 내 OCTG 평균 가격이 톤당 약 200달러 급등하는 등 북미 에너지 시추 수요와 가격 강세가 뒷받침되면서 국내 강관 수출 기업들의 마진 개선에 긍정적 영향을 미쳤다. 여기에 미국 상무부가 한국산 각관(heavy walled rectangular pipes)에 대해 덤핑마진 0%를 판정하고, 캐나다 역시 한국산 탄소·합금강 송유관(line pipes) 연례재심을 마무리하면서 북미향 강관 통상 불확실성이 일부 완화됐다. 또한 한국 정부는 G20 정상회의 계기에 캐나다에 철강 관세 예외 확대를, EU에는 역내산(Local Content) 지위 인정을 요청하며 통상 외교를 강화했다.",
-          "implications_ko": "포스코의 고강도 에너지용 열연·후판 소재 공급과 국내 강관사의 북미 수출 연계가 수익성 방어의 핵심 축으로 부상했다. 다만 미국 232조 쿼터·관세 정책 변동성이 상존하므로, 포스코와 한국 강관업계는 고부가 API 강재 기술 격차 확대와 북미 현지 가공·공급망 다변화 전략을 지속 추진해야 한다.",
-          "sources": [
-            {
-              "name": "철강금속신문",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzN0dKVzVwb2FnQU43Z0RjU2pFZTRWSHFBNzA4M0lMR0ZrLUY4RWJfVU0yRWsxSVhZRExzU3oxeHNhN1dzNkI2WXpTaDZpd21fWXI2dnYyVUxTcG9Kbmt0MDhDWGg1NkxE?oc=5",
-              "published_kst": "2026-12-12T12:49:51+09:00"
-            },
-            {
-              "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1pGajBISjJ6MGpmZDN5QUJyTENEd3JDQnlXTGM5TEc2akZrcTZ2OWxJUDNWZi1RTnltNm9Xa1RYRUpScGhZelVSejYwSU40a2o2Q1hybDU3TVhzSjBHazF4blRiS2JvZnd0NlFhQVhTTy1TWHNCTnJBX041QU5NNGpicmkyLWY4UnBDQjItQlZraGVFeU0ySEdMVy1vTjJJcndONktSRURvei1KdFE?oc=5",
-              "published_kst": "2026-12-11T15:18:00+09:00"
-            },
-            {
-              "name": "Seoul Economic Daily",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVQtcno3cWtnLU9QbXhkNkFUdEhOenAtMHYxMXpzRnd0ZTVlS3NpNUdRTnFOZjFQaW93OWxXVHRydlBtWVRHZjQ4anlRZDMtWHQwM2ItNWtpTmdfUGVBVnN1Y19rMDZ3eHl3SURWSmg1a0M3d0VkNHNoSS15c0JTOWh4U0lzYkRGcjgwaUk1WGR4UzM2RXJvdGh6LXFUbFUtMkE?oc=5",
-              "published_kst": "2026-12-16T09:40:50+09:00"
-            }
-          ],
-          "importance_score": 4.2,
-          "editor_comment": "부진한 내수 속에서 에너지용 강관 수출과 통상 외교의 돌파구 가능성을 제시."
+          "importance_score": 4.5,
+          "editor_comment": "저탄소 철강 공공조달 검토를 통해 국내 친환경 프리미엄 시장의 기반을 다지는 계기."
         }
       ],
       "demand_article": {
-        "title_ko": "내년 한국 조선산업, 중국 추격 속 고부가 선종 중심 성장세 지속…현대제철은 인도·고부가 판재로 돌파구",
+        "title_ko": "현대제철, 건설 부진 돌파구로 인도 후판·고부가 판재 공략 가속화",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "국내 철강 핵심 수요산업 중 건설 경기가 장기 부진을 면치 못하는 반면, 조선산업은 2027년에도 중국의 거센 추격 속에서 친환경 선박·특수선·방산(잠수함 등) 중심의 고부가 수주 잔고를 바탕으로 성장세를 이어갈 전망이다. 실제 HD현대가 페루 순방에 동행해 잠수함 수출을 추진하는 등 해양방산 및 고부가 선박 시장에서 한국 조선사들의 입지가 확대되고 있다. 반면 국내 건설용 철강 수요 위축이 장기화되자, 현대제철은 건설용 봉형강 의존도를 낮추고 자동차강판 및 조선·에너지용 고부가 후판 사업 확대와 함께 미국에 이어 인도 시장으로 해외 생산·공급 거점을 넓히는 전략으로 선회하고 있다.",
-        "implications_ko": "국내 건설향 철강 수요 회복이 지연되는 가운데, 조선(친환경 LNG·암모니아 추진선, 함정)과 글로벌 자동차·인도 시장이 포스코와 한국 철강사의 후판·자동차강판 수익성을 좌우할 핵심 수요처다. 조선용 극저온강·고망간강 및 초고장력 자동차강판(Giga Steel) 공급 비중을 높여 중국산 저가 후판과의 차별화를 공고히 해야 한다.",
+        "summary_ko": "국내 건설 경기 침체가 장기화되면서 철강 수요산업 전반에 찬바람이 부는 가운데, 현대제철이 기존 건설용 철강 중심의 사업 구조에서 벗어나 돌파구 마련에 총력전을 펼치고 있습니다. 주택 및 건축 경기 부진으로 봉형강류 수요가 급감하자, 현대제철은 고부가가치 판재류 생산 확대와 해외 생산 거점 다변화로 생존 전략을 수정했습니다. 특히 북미 시장 공략에 이어 최근 성장 잠재력이 무궁무진한 인도시장으로 눈을 돌려, 기존의 자동차용 강판 공급을 넘어 후판 사업 확대를 모색하고 있습니다. 인도는 급속한 도시화와 인프라 투자, 자동차 산업의 급성장으로 고품질 철강 수요가 급증하는 핵심 시장입니다. 현대제철은 현지 수요 맞춤형 판재 및 후판 공급 체계를 다져 수익성을 극대화한다는 복안입니다. 국내 건설 철강 수요 부진이라는 악재를 글로벌 수요처 다변화와 고부가 제품 판매 비중 확대로 극복하려는 이 같은 행보는, 내년도 국내 철강사들의 전반적인 수요 대응 전략에 중요한 이정표가 될 것으로 평가받고 있습니다.",
+        "implications_ko": "국내 건설 수요 침체에 직면한 현대제철 등 국내 철강사들은 인도 및 북미 등 신흥·선진국 수요처를 겨냥한 자동차강판 및 고부가가치 후판 중심의 수출 다변화 전략을 가속화해야 합니다.",
         "sources": [
-          {
-            "name": "데이터포커스",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRFpPUkp6dVlNT1hBVmVFakItbUtUUldHRjVINXR2bFJvbUV0cWxIZFdiUnMyb2xFc0RlUnNBQkpFS20zUGFRZHJNdTd2LVg3SmpjSzFnRFZPNHJzNU9VNjh2b3UtXzB4MnJ3Yg?oc=5",
-            "published_kst": "2026-12-16T17:12:13+09:00"
-          },
           {
             "name": "폴리뉴스 Polinews",
             "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MZ18tdFo5TW1YOU13RGlvakhtTDdMaEdDOUNxLWpWeGNWek5KRTExNW1fRzlsS3kyZ1FvZG5XanRxa0cxaG1vczRRc3VobWlEYU9GT3F0YjlSMkF5aUtoVGVfWjBHZDJ0SS01TmRn?oc=5",
@@ -149,8 +139,8 @@
             "published_kst": "2026-12-16T11:06:32+09:00"
           }
         ],
-        "importance_score": 4.3,
-        "editor_comment": "건설 침체와 조선·글로벌 자동차 강판 호조라는 국내 수요산업 양극화를 정확히 포착."
+        "importance_score": 4.4,
+        "editor_comment": "건설 부진에 대응한 현대제철의 인도 및 북미 후판·고부가 판재 공략 전략 분석."
       },
       "raw_count": 25,
       "deduped_count": 4
@@ -160,107 +150,72 @@
       "country_name_ko": "일본",
       "country_name_en": "Japan",
       "agent_name": "JapanSteelAgent",
-      "desk_brief_ko": "일본제철과 JFE스틸이 대형 전기로 전환 및 미국 제철소 4,700억 엔 투자로 탈탄소·글로벌 확장에 속도를 내는 한편, 일본산 열연의 대미 26.87% 반덤핑 판정과 비철강 자회사 분리 등 과감한 사업 재편이 진행 중입니다.",
+      "desk_brief_ko": "일본 철강업계는 탈탄소 전환을 위한 전기로 도입 투자와 통상 환경 변화에 따른 수출 감소세가 맞물리며 구조적 대전환기를 맞이하고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "일본제철·JFE, 대형 전기로 전환 ‘탈탄소에 사운’…오카야마 설비투자 사상 최고 3,403억 엔 견인",
+          "title_ko": "일본제철, 탈탄소 전기로 전환 가속화… 창업의지 담은 현장 공개",
           "topic_ko": "탄소저감 공정개발",
           "is_demand_industry": false,
-          "summary_ko": "일본 양대 고로사인 일본제철과 JFE스틸이 대형 전기로(EAF) 도입을 중심으로 한 탈탄소 설비 전환에 속도를 내고 있다. 일본제철은 창업지인 기타큐슈(야와타 제철소) 전기로 전환 현장을 언론에 공개하며 ‘탈탄소에 회사의 명운을 걸겠다’는 강력한 의지를 표명했다. JFE스틸 역시 구라시키 제철소의 대형 전기로 도입 투자를 본격화하면서 2025회계연도 오카야마현 내 제조업 설비투자 총액을 사상 최고치인 3,403억 엔으로 끌어올리는 견인차 역할을 했다. 여기에 일본 경제산업성(METI)도 스타트업·신기술 제품 지속 구매 기업에 55억 엔 규모의 보조금(일본제철 포함 8건)을 지원하며 민관 합동의 그린스틸·신소재 생태계 구축에 박차를 가하고 있다.",
-          "implications_ko": "일본 경쟁사들이 정부 보조금(GX 정책)을 등에 업고 고급 강재용 대형 전기로 전환을 한국보다 한발 앞서 상용화 단계로 끌어올리고 있다. 포스코 역시 광양·포항 전기로 신설과 HyREX 실증 일정을 차질 없이 추진하는 한편, 고급 철스크랩 및 직접환원철(DRI/HBI) 장기 조달망 선점 경쟁에서 일본제철·JFE에 밀리지 않도록 원료 확보 전략을 강화해야 한다.",
+          "summary_ko": "일본제철이 2050년 탄소중립 실현을 목표로 추진 중인 전기로 전환 작업의 현장을 창업의지인 기타큐슈 지역에서 전격 공개하며 탈탄소 전략에 대한 강한 의지를 표명했다. 이번 현장 공개는 기존 고로 중심의 생산 체제에서 탈피해 전기로 공정으로 전환하는 과정이 단순한 설비 변경을 넘어 회사의 명운이 걸린 중대 과제임을 대내외에 각인시키기 위한 행보로 풀이된다. 일본제철은 수소환원제철 기술 개발과 더불어 대형 고로의 전기로 전환을 통해 온실가스 배출량을 대폭 감축하는 로드맵을 구체화하고 있다. 글로벌 철강 시장에서 저탄소 강재 수요가 급증하는 가운데, 이번 전기로 전환 프로젝트는 향후 국제 경쟁력을 좌우할 핵심 분수령이 될 것으로 전망되며, 일본 철강업계 전반의 친환경 공정 혁신을 선도하는 상징적 계기가 되고 있다.",
+          "implications_ko": "포스코와 국내 철강사 역시 2050 탄소중립을 위해 수소환원제철(HyREX) 및 전기로 고도화를 추진 중인 만큼, 일본제철의 대규모 전기로 전환 로드맵과 기술 공개 행보는 향후 원가 절감 및 저탄소 품질 경쟁력 확보 측면에서 중요한 벤치마킹 사례가 될 것으로 평가된다.",
           "sources": [
             {
               "name": "日本経済新聞",
               "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vU0ZoSGZNMFJpWlJrRjlxRTNFaDdaUm9HM0FNSjNZbnBWcENkbXBobTdBeG9kSkptVWNCa050SFlQeWd2dThEc3JxSWdVbEpxd3VOeElNcmY0T0d1bS1nRE5aTDljSVFEYkdvNA?oc=5",
               "published_kst": "2026-12-16T11:45:00+09:00"
-            },
+            }
+          ],
+          "importance_score": 4.5,
+          "editor_comment": "일본제철의 대규모 전기로 전환 현장 공개로 벤치마킹이 필요한 탈탄소 전략."
+        },
+        {
+          "title_ko": "11월 일본 철강 수출 8.4% 감소… 글로벌 통상 여파 지속",
+          "topic_ko": "수출입",
+          "is_demand_industry": false,
+          "summary_ko": "일본의 11월 철강 수출량이 전년 동월 대비 8.4% 감소한 217만 5000톤을 기록하며 부진한 흐름을 이어갔다. 이는 글로벌 보호무역주의 강화와 주요국의 엄격한 통상 조치, 그리고 중국 등 주변국의 저가 철강재 공세로 인한 해외 수요 위축이 복합적으로 작용한 결과로 분석된다. 특히 세계 각국이 수입 규제를 강화하고 반덤핑 제소를 확대함에 따라 일본 주요 철강사들의 해외 판로 개척이 제약을 받고 있으며, 수출 물량 감소는 국내 생산 조정 압력으로 이어지고 있다. 철강업계 전문가들은 글로벌 철강 시황의 침체와 맞물려 당분간 통상 환경의 불확실성이 해소되기 어려울 것으로 보며, 물량 중심의 수출 전략에서 벗어나 고부가가치 제품 중심의 수익성 위주 재편이 불가피하다고 진단하고 있다. 이번 수출 지표 악화는 일본 철강 산업의 구조조정 및 포트폴리오 다변화 필요성을 더욱 가중시키고 있다.",
+          "implications_ko": "한국 철강사들 역시 글로벌 수요 부진과 중국산 저가 공세, 주요국의 수입 규제 강화라는 삼중고에 직면해 있어, 일본의 수출 감소 및 통상 마찰 대응 전략을 면밀히 모니터링하여 수출 다변화 및 고부가 제품 중심의 방어 전략을 수립해야 합니다.",
+          "sources": [
+            {
+              "name": "WEB産業新聞",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBESkdWZVVPUk5WZnFIY1pFeGxKdkgzY1JRTURvakpBTWlqWUhIZ3hHZWdQLVprRk5RMXBzYTVfY3ZNT3FrQkt3X2t3RzZHblp6UWRvc1VhalUwSTZscWJkT1JB?oc=5",
+              "published_kst": "2026-12-16T17:21:00+09:00"
+            }
+          ],
+          "importance_score": 4.2,
+          "editor_comment": "일본의 철강 수출 감소 및 글로벌 통상 여파를 반영한 시황 점검 기사."
+        },
+        {
+          "title_ko": "JFE스틸 전기철강 설비 도입, 오카야마현 투자액 역대 최고 경신",
+          "topic_ko": "신규투자",
+          "is_demand_industry": false,
+          "summary_ko": "일본 오카야마현의 2025 회계연도 총 투자액이 3403억 엔으로 사상 최고치를 기록한 가운데, 그 주된 동력으로 JFE스틸의 대규모 전기철강 및 전기로 관련 설비 도입 투주가 꼽혔다. JFE스틸은 친환경 제철 공정 구축과 생산성 향상을 위해 대대적인 설비 현대화 작업을 추진 중이며, 이번 지역 내 투자는 탈탄소 목표 달성과 차세대 철강재 제조 역량을 확보하기 위한 전략적 투자로 평가받고 있다. 지역 경제계는 JFE스틸의 설비 투자가 고용 창출 및 연관 산업 파급 효과를 불러일으키며 지역 활성화에도 크게 기여하고 있다고 분석했다. 철강사들의 전기로 및 친환경 설비 투자는 초기 막대한 자금이 소요됨에도 불구하고, 탄소세 도입과 환경 규제 강화에 선제적으로 대응하기 위한 필수 불가결한 투자로 자리 잡고 있다. 이번 JFE스틸의 투자는 일본 철강업계 전반의 친환경 설비 전환 속도를 한층 더 끌어올리는 계기가 될 것이다.",
+          "implications_ko": "포스코 및 국내 철강사들도 탄소 저감 공정 전환을 위해 막대한 조단위 설비 투자를 단행해야 하는 기로에 서 있습니다. JFE스틸의 지역 밀착형 대규모 친환경 설비 투자는 국내 철강업계의 투자 재원마련 및 정부 지원 정책 필요성을 시사합니다.",
+          "sources": [
             {
               "name": "山陽新聞",
               "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fbmwxZnhfTWtZaHVTQzl5Z09ZQmN6SzlIeXdpRkFBd3dOT2lxMXVNTjB3QktDRkxMcC0xanBOaUlFT3piOVNGVmpyOW5WUWZ5MHc?oc=5",
               "published_kst": "2026-12-16T17:54:53+09:00"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FRU9ZM2NKQmt4TGp6SWJmalAySzIyS0ZIdDNJb2xSSDdoRGlDUllkd2hYemh3Mzk2OEhjMFJwX2VveFpIVmlnX0lIbFl0QWh5aEZILWU4VVJ6NmFpeEYtby1vd0ZTV2Mzb0ZNVA?oc=5",
-              "published_kst": "2026-12-15T17:07:37+09:00"
             }
           ],
-          "importance_score": 4.7,
-          "editor_comment": "일본 양대 고로사의 대형 전기로 전환 실행 속도와 정부 지원 규모를 보여주는 핵심 기사."
-        },
-        {
-          "title_ko": "일본제철, 미국 제철소에 4,700억 엔 대규모 투자…비철강 엔지니어링 분리·발전용 단조축 증설 병행",
-          "topic_ko": "신규투자",
-          "is_demand_industry": false,
-          "summary_ko": "일본제철이 미국 현지 제철소의 생산 능력 증강을 위해 약 4,700억 엔(약 4조 원대) 규모의 대규모 설비투자를 추진한다. 미국 보호무역 장벽을 정면 돌파하고 세계 최대 고수익 시장인 북미에서 고급 자동차강판 및 전기강판 공급 지배력을 확고히 하려는 전략적 행보다. 동시에 일본제철은 국내에서 발전용 단조축 생산능력을 20% 증강해 글로벌 전력 인프라 호황에 대응하는 한편, 자회사인 일철엔지니어링을 비철강계 엔지니어링 대기업 카나데비아(구 히타치조선)와 통합하며 그룹 내 비핵심·엔지니어링 부문을 과감히 분리하는 선택과 집중형 구조조정을 병행하고 있다.",
-          "implications_ko": "일본제철의 미국 현지 4,700억 엔 대규모 투자는 북미 자동차·에너지 강재 시장에서 포스코·현대제철과의 경쟁 구도를 근본적으로 재편할 변수다. 관세 장벽이 고착화되는 미국 시장에서 단순 수출만으로는 한계가 뚜렷하므로, 포스코 역시 북미 현지 상공정·전기로 투자 또는 전략적 합작(JV) 가속화를 통해 현지화 격차를 좁혀야 한다.",
-          "sources": [
-            {
-              "name": "山陽新聞",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLN1pkU1VyRlRyMW9TUThyUTlFQ0FseWVIeWJHLTRLS09FNThodFFqUU5sM1BMMTFzNWxfeUJGY0JOZWZBWlZPUmN5dHF0M1I1djdjcHUtTEpoUGdrWndSUms1eV9wVTg?oc=5",
-              "published_kst": "2026-12-15T17:04:40+09:00"
-            },
-            {
-              "name": "Yahoo!ニュース",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JYjNfU1AzSHB1aUtRc0xiem1fYVJac3dpUklUMVpXUDhzX3Zmd2tvSzVJN2NFTHY3MFdPeVdmUDhwX0x3ZXpmMzNGb3NpeElxQzNtWVRsX01ZdE1tY2NDbWtDV1VDaS1SdjVlYVNDbEtFU29oY0h2VV9lN2xfTXc?oc=5",
-              "published_kst": "2026-12-14T06:01:19+09:00"
-            },
-            {
-              "name": "ダイヤモンド・オンライン",
-              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zNEFBTVVEN25zVElRcXptVWtQRUtWSlZmUXl0aHQ5NmNVQXA0Nm02ZWtxOG83N2N1dllVS3V5ck1lUWM3LS1kZUowdmc?oc=5",
-              "published_kst": "2026-12-13T04:40:00+09:00"
-            }
-          ],
-          "importance_score": 4.6,
-          "editor_comment": "일본제철의 공격적 미국 현지 투자와 본업 집중 구조조정은 포스코의 글로벌 전략 벤치마크."
-        },
-        {
-          "title_ko": "美, 일본제철 열연 26.87% 반덤핑 예비판정…한·일 반덤핑 ‘가격약속’ 대응 전략 엇갈려",
-          "topic_ko": "무역구제",
-          "is_demand_industry": false,
-          "summary_ko": "미국 상무부가 일본산 열연강판에 대한 반덤핑 예비판정에서 일본제철에 26.87%의 고율 덤핑마진을 산정하면서 기존 50% 관세 부담에 더해 일본 철강업계에 적지 않은 충격을 주었다. 한편 자국 시장을 방어하기 위한 반덤핑 대응에서는 한국과 일본의 접근법이 뚜렷하게 엇갈리고 있다. 일본은 최근 중국·한국산 용융아연도금강판에 반덤핑 관세를 부과하는 등 강경 기조를 취하는 한편, 반덤핑 조사 과정에서의 ‘가격약속(Price Undertaking)’ 수용 여부를 두고 한국과 일본 당국·업계 간 판단이 달라지며 동북아 역내 철강 교역 질서에 새로운 마찰 요인으로 부상하고 있다.",
-          "implications_ko": "미국이 동맹국인 일본산 열연에도 26.87%의 높은 덤핑마진을 매긴 것은 향후 한국산 열연·후판 재심에서도 결코 방심할 수 없음을 시사한다. 또한 일본이 한국산 아연도금강판에 반덤핑 관세를 부과함에 따라 대일 수출 전략 재점검과 함께, 국내 시장에서도 중국·일본산 저가 유입에 대한 정교한 무역구제 대응이 요구된다.",
-          "sources": [
-            {
-              "name": "철강금속신문",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hQzhhemJ5eGRqX3ZjR0gzbDg3LVdBc2w5Q01GcE5jeVNNUXRDVjZiMDhRbmZQVExvR3pKeVhDOE9jMjUwMGtrSmJsWXVJUllteUd6MnQ1QVRRdnBNcmdYZ0NZdHFKRkFVYWc?oc=5",
-              "published_kst": "2026-12-14T17:05:41+09:00"
-            },
-            {
-              "name": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOG5GNVJoUk1Yb3kwSDZVd1RMVkFRdjFRSGZmRHZCZXc1WmkzcHk4MUlUb25lVDFsNnp5Z2xZbFA2cllzZmJ1NVFsU052a211WkhHc1JtY21iRW1zWm9BZGZlZldxbENNajcxcF9IM1VQdzB1eHpvSHk1U1RsbUlFaW1GaHpJUUZfZ040SHJPWS1HQUxvdkHSAZYBQVVfeXFMTzhuRjVSaFJNWG95MEg2VXdUTFZBUXYxUUhmZkR2QmV3NVppM3B5ODFJVG9uZVQxbDZ6eWdsWWxQNnJZc2ZidTVRbFNOdmttdVpIR3NSbWNtYkVtc1pvQWRmZWZXcWxDTWo3MXBfSDNVUHcwdXh6b0h5NVNUbG1JRWltRmh6SVFGX2dONEhyT1ktR0FMb3ZB?oc=5",
-              "published_kst": "2026-12-16T10:27:00+09:00"
-            },
-            {
-              "name": "GMK Center",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFdvLUh4ZjZab3FRd1FIcVlvTklPYTR1WVowZWl3bE5ycTJkb1FheHhTUjY5LURmRTlqS3FTQTVJUGduYWsyUXpJaHRFUWRwa1BLb3Z5enRpMW9Pd3hwLUl2Y01xY1pxaDVFd2U4emZieWlHWWVoRnF1MXg0VjRWSmppUlNjZnNTeW1iNkZyV0g5TXBiV2l1M0hVdzN6SllXZFMwRS1TZ3BzLUZmdEI3N1FmOW12Q03SAbwBQVVfeXFMTUtSRWxkc1BfV3ZSc3pFMk05QmwydlhNSkV5c3VRc3pMaDE5NTlTaUtNSWxGcFRHQ2V0UnhJMHJRV0lJODJkUWo1NnhRREViN2ZtSjg2ZnB3eTBhWWQzc1BlQ1M2c2xqSGZNTXpQMVVHcWZsWDFVYk1IV19FV3cwdnBPdC1HZFEwY21nRjJ6aFRpeDBKZ24zeWM2c3B1ak5KTGJGdW92aXNORmVMaFVHTHdlUkNITzdSalFzODU?oc=5",
-              "published_kst": "2026-12-09T23:01:02+09:00"
-            }
-          ],
-          "importance_score": 4.5,
-          "editor_comment": "미국의 대일 열연 고율 판정과 한·일 간 반덤핑 갈등이 한국 수출에 직접 영향."
+          "importance_score": 4.1,
+          "editor_comment": "JFE스틸의 대규모 전기철강 설비 투자를 통한 지역 경제 활성화 및 친환경 행보."
         }
       ],
       "demand_article": {
-        "title_ko": "일본 특수강·건축용 스틸프레임 및 가공 수요 재편…오지제철, 2차 가공·다이렉트 압연으로 대응",
+        "title_ko": "내구성 향상과 설비 장수화 견인… 내년 내마모강판 시장 가파른 성장세",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "일본 내 범용 건설·제조 강재 수요가 인구 감소와 비용 상승으로 정체되는 가운데, 철강 수요산업은 고기능 특수강과 에너지 효율형 건축 스틸프레임, 정밀 2차 가공 분야로 빠르게 재편되고 있다. 글로벌 특수강 시장이 2032년까지 2,700억~2,950억 달러 규모로 성장할 것으로 전망되면서 일본제철과 다이도특수강은 항공우주용 고합금·고기능 강종 개발에 역량을 집중하고 있다. 전기로 중견사인 오지제철 역시 격변하는 수요 환경에 맞서 내년도 다이렉트 압연(직접압연) 공정의 본격 가동과 2차 가공 강화를 통해 신규 고객 개척과 에너지 원가 절감을 동시에 추진 중이다.",
-        "implications_ko": "일본 철강업계가 내수 물량 감소를 고합금·항공우주·2차 가공 솔루션으로 극복하는 흐름은 한국 철강업에도 중요한 시사점을 준다. 포스코와 국내 특수강·전기로 업체들도 단순 소재 판매에서 벗어나 고객 맞춤형 가공·경량화 솔루션과 항공·방산·발전용 초고부가 특수강 포트폴리오를 확대해야 한다.",
+        "summary_ko": "건설, 솟은 광업, 중공업 등 전방 산업 전반에서 극한의 작업 환경을 견딜 수 있는 고기능성 자재 수요가 급증하면서 내마모강판 시장이 주목받고 있다. 최근 발표된 산업 전망에 따르면 글로벌 및 일본 내마모강판 시장은 설비 장수화와 유지보수 비용 절감 요구에 힘입어 오는 2035년까지 30억 5500만 달러 규모로 확대될 것으로 전망되며, 연평균 5% 이상의 꾸준한 성장세가 예상된다. 특히 인프라 건설 및 광산 개발 현장에서 장비의 내구성을 높이고 가동 중단 시간을 최소화하려는 움직임이 강해지면서 고강도·고내마모 특성을 지닌 특수강 판재류의 소비가 필수가 되고 있다. 수요 산업의 이러한 고품질·고기능화 요구는 철강 제조업체들에게 단순 범용 제품 공급에서 벗어나 고부가가치 특화재 개발을 촉구하는 강력한 동인으로 작용하고 있다. 철강사들은 까다로워지는 수요 산업의 니즈에 맞춘 신제품 출시와 품질 개선을 통해 수익성 방어에 총력을 기울이고 있다.",
+        "implications_ko": "국내 철강사(포스코 등)와 수요 산업(조선, 건설, 중기계) 간의 협력에 있어서도 단순 물량 공급을 넘어 극한 환경에 대응하는 고기능성 내마모강 및 특수강재의 개발과 맞춤형 공급 능력이 향후 시장 경쟁력을 좌우하는 핵심 요소가 될 것입니다.",
         "sources": [
           {
-            "name": "WEB産業新聞",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKRHpFd0FkTUd0Z0pIVmR4ZS1aeWVwRDNUSXRJN0RKZndlSDdaMDZremhkNmZ0aVdIeDFPa05ESlY3b3FwWWlFX3dhaEhFbkNpLXIzSHFENnlSX3FzbEVZQjVOZw?oc=5",
-            "published_kst": "2026-12-16T05:00:21+09:00"
-          },
-          {
-            "name": "アットプレス",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpMXNqUEpvUVVHWnByYzgtUzVQZzM5S1FzaWZxZVhlbk83d3J0V0IwcDdYNFBZZkZzMVlBZU1GSmV6eVc0cXpqQ21GX2R1STA?oc=5",
-            "published_kst": "2026-12-15T06:15:00+09:00"
+            "name": "Newscast.jp",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsTjVhT0VuQ3pUMFMyMjYtNjZQY3ZuaVVINTQtblQzc1U2Z3ZXdXk4aUp4UVROMGxTSHdEalNGdk5LblZsSjAyTWtVMTA2REE?oc=5",
+            "published_kst": "2026-12-15T10:30:00+09:00"
           }
         ],
-        "importance_score": 3.7,
-        "editor_comment": "일본 내수 침체 속 특수강·2차 가공 중심의 수요산업 고도화 트렌드."
+        "importance_score": 4.0,
+        "editor_comment": "내마모강판 시장의 가파른 성장세와 극한 환경 대응 고기능성 자재 수요 조명."
       },
       "raw_count": 25,
       "deduped_count": 4
@@ -270,96 +225,71 @@
       "country_name_ko": "중국",
       "country_name_en": "China",
       "agent_name": "ChinaSteelAgent",
-      "desk_brief_ko": "중국 11월 조강 생산이 7,000만 톤을 하회하며 8년 만의 최저치 전망이 나왔으나, 11월 사상 최대급 수출로 아시아 열연 가격이 471달러까지 하락했고 중국 정부는 내년 1월 편법('회색') 수출 통관 단속 강화에 나섰습니다.",
+      "desk_brief_ko": "중국 철강 시장은 내수 부진과 부동산 침체 여파로 조강 생산량이 8년 만에 최저 수준으로 떨어질 것으로 전망되는 가운데, 기록적인 저가 철강 수출이 글로벌 무역 갈등과 반덤핑 제소를 촉발하고 있습니다. 아울러 탄소저감 공정 전환과 수요산업의 다변화가 시급한 과제로 대두되고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "中 11월 조강 생산 7,000만 톤 하회…올해 연간 생산량 ‘8년 만의 최저치’ 전망",
+          "title_ko": "중국 2026년 조강 생산량 8년 만에 최저치 전망… 부동산 침체와 내수 부진 타격",
           "topic_ko": "철강 생산",
           "is_demand_industry": false,
-          "summary_ko": "중국의 11월 조강 생산량이 전월 대비 4.2%, 전년 동기 대비 2.9~3.0% 감소하며 7,000만 톤 선을 밑돌았다. 11월 하순 조강 생산 역시 3.3% 줄어드는 등 동절기 감산과 수익성 악화에 따른 자발적 가동률 조정이 이어지고 있다. 로이터와 주요 시장조사기관(BigMint·SteelRadar 등)은 2026년 중국 연간 조강 생산량이 전년 대비 약 2%대 감소하며 8년 만의 최저 수준을 기록할 것으로 내다봤다. 다만 중국 내 부동산 침체로 내수 소비 감소 폭이 생산 감축 폭을 웃돌면서 제철소 재고 부담은 여전히 해소되지 않고 있으며, 중국 감산 여파와 기니 시만두(Simandou) 광산 증산 전망이 겹치며 철광석 가격 약세와 공급과잉 우려가 확대되고 있다.",
-          "implications_ko": "중국의 조강 생산이 8년 최저치로 내려앉는 것은 구조적 감산 신호이자 원료(철광석) 가격 하향 안정화 요인으로 포스코의 원가 부담 완화에는 긍정적이다. 그러나 내수 부진이 워낙 깊어 감산에도 불구하고 잉여 물량이 해외로 밀려 나오는 구조가 지속되고 있으므로, 한국 철강업계는 중국 감산에 따른 시황 반등을 예단하지 말고 고부가 제품 중심 수익성 방어를 유지해야 한다.",
+          "summary_ko": "로이터 및 GMK 센터 등 주요 외신에 따르면, 2026년 중국의 철강 생산량은 부동산 시장의 심각한 침체와 전반적인 내수 수요 부진의 영향으로 최근 8년래 최저 수준을 기록할 것으로 전망됩니다. 올해 1월부터 11월까지 중국의 부동산 개발 투자액은 전년 동기 대비 22.1% 급감하며 철강 핵심 수요처인 건설 부문의 소비를 크게 위축시켰습니다. 이에 따라 다수의 철강사들이 감산 기조를 유지하고 있으나, 여전히 해소되지 않은 과잉 설비와 맞물려 시장 전반의 하방 압력이 가중되고 있습니다. 전문가들은 감산에도 불구하고 내수 회복 속도가 더뎌 당분간 수익성 개선이 불투명하며, 위축된 국내 수요를 타개하기 위해 물량이 해외로 밀려날 우려가 상존한다고 경고하고 있습니다.",
+          "implications_ko": "포스코와 국내 철강사는 중국의 조강 생산 감소와 내수 부진이 저가 물량의 한국 시장 유입으로 이어지지 않도록 모니터링을 강화해야 합니다. 특히 중국산 저가 열연 및 후판 공세에 대응해 수입재 규제 강화와 고부가가치 제품 중심의 차별화 전략이 절실합니다.",
           "sources": [
-            {
-              "name": "페로타임즈",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FblZOZ0pOcVNqQlR5ZDIxc3ZQYmN4SlYtd0J3b1NoVUtGVW9tMmZ1NGtkcFBnSU9vOVdsUUlUR0JLd3JmTHAyQmM5bXNtY1F2akUtQ1pWV2pTbXlKOWZCTU1qUmZMa1VCcWVZbA?oc=5",
-              "published_kst": "2026-12-16T10:54:34+09:00"
-            },
             {
               "name": "Reuters",
               "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDRwNXhfaE1idXJVemlHMVBDWjNtbkxSYmViNFd2OG0xd3lhTW05S01LQ2E4QWl6UDM1Y01pUDZ2bjdIVlAwU0xUOHVfMkhneWZOTlVaQlhhbEUzS3BIakRaeG5nUEhOQ0x0b0szSFBrRFBXYU91anl1QVFvbTNWdE9sTGFxdU9zSjVjOExiNHV3T1V4OFN2QmpnNUVWOUJRY0ZMcVdNbGozYnNPSDJDRno5STVBOEhtamVBQkFn?oc=5",
-              "published_kst": "2026-12-16T09:57:25+09:00"
+              "published_kst": "2026-12-16T22:01:18+09:00"
             },
             {
               "name": "GMK Center",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnozUXRKS09sVU9CSElwbDZKODJmMUhBZ2Nsd1k1azhMaFBpbUZTVGwyNUdETldnY2k5MHVCRWtXZkZLaXFLcWJYU1lmTWxUczJkQlNFRmJLeE1QR3lTaVJlV0s2eEdPZ2tlNDJ3WTVvUmJuNjJlczF1OHlqT29VbDg2V1pjbHd60gGOAUFVX3lxTE56RzdKTnZBV3VSRWhrRzR3Wm5tdERkeGNmX29uSEN6SWZlWXVSSmNxcEdqWi13X2s4dVo3cUd2MFZIUGZ5Z0FfeTFYb19JclhIX0xzdDVxZmdUNTlOdkRyMXFxWl9XNTJUQ2dzXzNUaUpRWHRqd285MU1HM1RSUEpqT2VROVZvX2tNTzhDTGc?oc=5",
-              "published_kst": "2026-12-15T20:01:05+09:00"
-            },
-            {
-              "name": "The Northern Miner",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWURSeEVoU2lFejBWVVZCNDM2SnNyVG9VS081VHVBTlRpYkx5bUg4cG1pLTdYTU5oWDQ0TXJZTHAzcGp2NDR2aGhUbTBQTWlsZnQ0cFEzZXhEbGxjQTlLU0ZXU21uWFVNSW4yaTJEYW51ZjdqaDRFTUswOURrUTVKek9QbXNSZ2w4Q1VQZWFnSHllTzJiRVJZVnVjRQ?oc=5",
-              "published_kst": "2026-12-16T07:28:40+09:00"
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeFdzYzZrTEpOWE1WdW5BX1dtNTdFNTBRS2ZGeEJfVTJJNm93T2sxVGtXSzB1Qk56OHJTZjMyY2lhOFUzNEpJQWxVRFh5cmJnWGtXYmdZelRQYzlXeU1ZZDNISmRmRGFCVERpOXZZblFRXzVjTXdQbVpxbk05bFZ3dElnaDByeWVWRWUxMGt30gGTAUFVX3lxTE8zY2ltS3BpQUQ2akpBazBXNEZHYUFrdzNELWxKRUZnMGFoS2s5dldqcjFmcXBWY0FIREU2S0dqSHdmRUQ2WkVaSHR1My12VU40Zm9XSEZoeVRPY2NUb0xYYTRvdnFSRXJxVW91VW94b0l2eHlWTUMwT3A4X2NZQlhPUVNMOHllTUNGQnpZbGZuZVdMRQ?oc=5",
+              "published_kst": "2026-12-16T20:22:08+09:00"
             }
           ],
-          "importance_score": 4.8,
-          "editor_comment": "글로벌 철강 수급과 철광석 원가를 동시에 좌우하는 중국 생산량 핵심 지표."
+          "importance_score": 4.7,
+          "editor_comment": "중국의 2026년 조강 생산량 8년 만에 최저치 전망으로 글로벌 수급에 지대한 영향."
         },
         {
-          "title_ko": "中, 내년 1월 철강 수출 통관 단속 강화…‘편법·회색 수출’ 차단으로 아시아 HRC 471달러 바닥 다지나",
+          "title_ko": "중국 11월 역대급 철강 수출에 열연 가격 톤당 471달러 급락… 글로벌 무역 마찰 심화",
           "topic_ko": "수출입",
           "is_demand_industry": false,
-          "summary_ko": "중국 세관 및 상무 당국이 내년 1월부터 열연강판(HRC), 선재, 도금강판 등을 중심으로 철강 수출입 통관 심사를 대폭 강화한다. 최근 중국의 11월 철강 수출이 기록적 수준을 유지하며 아시아 열연 수출 가격을 톤당 471달러 선까지 끌어내리자, 부가가치세 탈루나 품목 위장(일명 ‘회색 수출’·매단수출)을 통해 저가로 쏟아지는 편법 수출 사각지대를 좁히려는 조치다. 각국의 반덤핑 관세가 중국산 철강을 정조준하는 상황에서, 중국 정부 역시 무질서한 저가 출혈 수출을 방치할 경우 글로벌 통상 보복이 더욱 거세질 수 있다는 위기감을 반영한 것으로 해석된다.",
-          "implications_ko": "중국 정부의 편법 수출 단속과 수출허가제 사각지대 축소는 동아시아 열연·후판 시장의 비정상적 저가 덤핑을 진정시키는 긍정적 모멘텀이다. 포스코와 한국 철강사들은 내년 1월 이후 중국발 저가 오퍼 감소 여부를 면밀히 모니터링하며, 국내 유통 가격 정상화 및 동남아·인접국 수출 판가 회복 전략을 적시에 가동해야 한다.",
+          "summary_ko": "중국이 지난 11월 기록적인 수준의 철강 수출을 단행하면서 글로벌 열연강판(HRC) 가격이 톤당 471달러까지 급락했다고 캘킨 등 외신이 보도했습니다. 내수 시장의 장기 침체로 판로를 잃은 중국 철강사들이 물량을 해외로 덤핑 수출하면서 세계 각국의 철강 가격 하방 압력을 키우고 있습니다. 이러한 저가 수출 공세는 각국의 수입 규제와 무역 갈등을 촉발하고 있으며, 한국 시장에서도 베트남 등 우회 경로를 통한 저가 물량 유입 논란과 브라질 등 신흥국의 냉연강판 반덤핑 제소(AD)로 이어지고 있습니다. 글로벌 철강업계는 중국의 과잉 생산 해소가 선행되지 않는 한 저가 수출에 따른 국제 가격 교란과 보호무역주의 장벽은 더욱 높아질 것으로 우려하고 있습니다.",
+          "implications_ko": "국내 철강사는 중국의 공격적인 저가 수출로 인한 글로벌 철강 가격 하락세에 직면해 있습니다. 베트남산 우회 수입과 저가 냉연·열연에 대한 모니터링을 강화하고, 정부와의 공조를 통한 철저한 무역구제 조치 대응이 필수적입니다.",
           "sources": [
-            {
-              "name": "페로타임즈",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lTzR1dDdUcktZUHJnSktYS0JMMDVSd2JiaEFCUU5xN0FsSWRzc0RLYVg0VDltWDZGOTBRbml6V09ycFlXYmstSURMSnl5d2pvRjB0SERkeTliVmJ5WUh1U2F4TkE5dkpoOTl5Rw?oc=5",
-              "published_kst": "2026-12-15T12:35:23+09:00"
-            },
-            {
-              "name": "스틸데일리",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2VWpQb3dSZUFiS0s5TXJadzZsekxOYVJvYTBabVBSQ3l5VzlKQTdIbXhQN0JiTGg3RHBEY0xId1ZYdkx3OHRoMXNIakJpR0hCRzc5TTA0NXczcUtIRDVGWTV2Tm1TWFlrdjZhQllhVlrSAXRBVV95cUxNODRueEZhTnFneVdJT1l0TGtUMWMzUzAzRURTNXBoWnRzeW5jaG1Tc2x2WUdaQkctV3VEQ3FONC1CYVdoa0FWcExJM0pJWXZyYW5lWjNwak5fRk9UY0NoeFBWQlJSYnVNSGhYLXRaMDlTLTdMaw?oc=5",
-              "published_kst": "2026-12-14T05:00:00+09:00"
-            },
             {
               "name": "kalkine.co.uk",
               "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb0F2LWZiTmxGdEhpRGtDVXl0emhYaVpheTMycmxuanU4SWZnUWtDd0VaLXNNQmh6c0IyNVR3N0lyZ0UydUIyeTNPMUtKQV8ycFFFb2d0S1g0VWp1THlOSDAwbHVZaHFnWWdRUy1uZmNTczdRbFlwYWhGY3FDaExNS0UwV0ZDcmc1QnJFc2FUUnNFdUFDdS1nd0RIY2J2alNfQTI0YjE0eGZmS2tQM0pWSHJB?oc=5",
               "published_kst": "2026-12-16T15:18:00+09:00"
             },
             {
-              "name": "The Coal Trader",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2Q3a0J3bFU2b3BJS2hoaDlvWUxVR1EwdWpaczZTalVIX1d6Y3J5UWtKZnBxOWx2c29nbnJjVllOY2g1SldfSk5XNjItQ1paaW1zSzJ6dnNNSEJ6OXpmeVpEVXFYaWFWY1ZxaWJuSTVHbnhMOHljelJtRmVBUkp5dVVvM3J0MXRwdlFlVnlnODE3SXl4QnF4TWc2bWtiRThYQ2p4Ti1ld3p0SlJoYTJMRA?oc=5",
-              "published_kst": "2026-12-15T06:07:36+09:00"
+              "name": "Shanghai Metals Market",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSEp6WmgxaTIzOWo0NHFXOXllTTNGLVI4azhUN0pzQkFSWmY0T3BLbHBGbUdNcmxGQmlYak5FZldzbEhyS1ZROXBwNHFNdWNSUU0xcWZNZk95X2MybkZETWdfbVRYampoSm1CWGZUTG9FY2NsQWhjOHhtS3NQUG9HZm10QnFrVno5Q2JZMmhVT042NkhVaEhJWlZCeVZlSEJJamV5NlJjT2RFOHRaQkV2VUVRUndycVZHSnNGYUhxTFpEMWpEenR0TXhLWElFWXo0UElvN3g2eUpkMFhPWkFvVFNoSWFIb1BGdWk5V0VSZ2F4NUFrRXpJ?oc=5",
+              "published_kst": "2026-12-16T19:33:00+09:00"
             }
           ],
-          "importance_score": 4.7,
-          "editor_comment": "아시아 열연 가격 바닥 형성과 한국 내수 방어에 직결되는 중국 수출 정책 변화."
+          "importance_score": 4.6,
+          "editor_comment": "중국의 11월 역대급 수출과 열연 가격 급락으로 심화되는 글로벌 무역 갈등 분석."
         }
       ],
       "demand_article": {
-        "title_ko": "중국 부동산 투자 1~11월 22.1% 급감…전기차(EV)는 세제 우위·아세안 표준 협력으로 질주",
+        "title_ko": "중국 EV 및 자동차 부품 생태계의 글로벌 확장… 철강 수요 구조 변화 주도",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "중국 철강 수요산업은 극심한 양극화를 보이고 있다. 2026년 1~11월 중국 부동산 개발 투자는 전년 동기 대비 22.1% 급감하며 건설용 봉형강 및 범용 철강재 수요의 구조적 위축을 재확인시켰다. 반면 전기차(EV) 산업은 BYD·니오(Nio)·샤오펑(XPeng) 등 중국 토종 브랜드가 세제 개편 속에서도 가격 경쟁력을 유지하고 있으며, 중국과 아세안(ASEAN)은 업그레이드된 자유무역협정(FTA) 틀 안에서 전기차 기술 표준 협력을 확대하고 있다. 또한 인도의 자동차 부품 수입 중 중국산 비중이 36%를 유지하는 등 중국 EV 공급망의 해외 팽창이 한국 자동차 부품·소재 업계의 R&D 격차 우려를 키우고 있다.",
-        "implications_ko": "중국 부동산 투자의 22% 급감은 중국산 건설용·범용 철강재의 과잉설비가 단기간 내 해소되기 어렵다는 경고다. 동시에 중국 EV 기업들의 아세안·인도 진출 가속화는 포스코의 무방향성 전기강판(Hyper NO) 및 기가스틸 등 친환경차 소재 고객사 다변화(글로벌 OEM 및 아세안 현지 거점) 전략의 시급성을 높이고 있다.",
+        "summary_ko": "중국 전기차(EV) 산업의 가파른 성장과 글로벌 공급망 확장이 자동차용 강판 등 철강 수요의 질적 변화를 주도하고 있습니다. 오토카 프로페셔널 및 차이나데일리 등 외신에 따르면, 중국은 아세안과의 자유무역협정(FTA) 고도화를 통해 EV 표준 협력을 강화하고 있으며, 비야디(BYD), 니오(Nio), 샤오펑(XPeng) 등 주요 완성차 업체들은 세제 혜택과 가격 경쟁력을 바탕으로 해외 시장 공세를 확대하고 있습니다. 이처럼 내연기관 중심에서 전기차 및 고부가가치 모빌리티 중심으로 중국의 자동차 수요 구조가 재편되면서, 철강재 역시 고강도 경량화 소재 및 친환경 자동차용 특수강에 대한 수요가 급증하고 있습니다. 반면 이러한 중국의 급격한 EV 및 부품 확장은 한국 등 인접 국가의 자동차 공급망 R&D 격차를 심화시키며 철강 및 완성차 생태계 전반에 새로운 도전 과제를 던지고 있습니다.",
+        "implications_ko": "국내 철강사는 전통적인 건설 중심의 수요 감소를 상쇄하기 위해 전기차 및 친환경차용 고기능성 강판 개발에 역량을 집중해야 합니다. 중국산 EV의 공세에 대응해 국내 완성차 업계와 협력하여 고부가가치 모빌리티용 철강재 포트폴리오를 고도화해야 합니다.",
         "sources": [
           {
-            "name": "IndexBox",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeV9mX19HX0I4N09zZHQ1TkRhMUIxdTBLeHFfSjNDQldNYkxmdlFSX29Ka010RmxBeTNrNmJnX3JFRUdyb0tnc2oyaG9JblNtVHZraFNicHlPSFVPRVFhRW5kRXdla0l1RzdvTEFuek9vSHowV1pERHByQ3hJbjZJQ2EzX3VLdFBUTlYtOHF0Qk1HVllpNGdMaA?oc=5",
-            "published_kst": "2026-12-16T21:10:51+09:00"
+            "name": "Autocar Professional",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQanA4Z0NldDljckZhYkdVVHJCUm0tc3VaeFkzVzFVWDkybWhiS1hRSFpsZTRXajVyNm53LXZaNTNxVFNvTF9Oa29XWWNlMUUyVUJoeEltRVQtWkFCeWVrODFPM25SVVMxc1phMk9BLVA1OXpzREowSjU3TU1uSFBtZWpBQTlNcUhybVJmX245VHBPa291UWJ0MHZ2Z3lYSjhLWUZ5eVZSOUVnbDBqZjMtcWpzb1Y5VHlCWDdvcGZZTlplNE3SAcsBQVVfeXFMUEZGelRudVhRNmczekY0UmVPNG9haWFjVkViZXVMLVA5ZkZMNHVUbXNEbGN5TG5FU3ZhNFAzbnJQZFJTYVY2ZFNyd3g4UlowQ0F5R0M4TV80bmM5X3dCUUlUZDF6ZGhlSW9Wc3pHSlhiWTF2RF9fcW9ON3ByMC1jblpPa3k3N21DSzd3QnpHbXN6ZEg0NWJxaUU0MVB3NXU5YW1JcXlpeUxjbXhvWGdieWdtU2Z2ZUJic01MckZhZVF0RFh1ZGh6cHJoZW8?oc=5",
+            "published_kst": "2026-12-16T18:46:30+09:00"
           },
           {
             "name": "China Daily",
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WSlpzVmJTUUQ4YU1oUGxkcnhMVzRmc1dWOFRGVW83U2gwbTdjcy1nZGtVQWdyZnB3cDJUaXo2Zkg0ZEZ0TG9MSHRvMXRzZDZmeXBPSWhpMUVFc3VnQ3Rpbk9iUm1NMGxhU0RJOFRHbnlXUWlTXzR6dnIzVEpsZw?oc=5",
             "published_kst": "2026-12-16T18:29:36+09:00"
-          },
-          {
-            "name": "digitimes",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmRfMnVBblAzZW5QeDJmNkdBYS1LckdHVmVXekVoa1oyZXEyQTFDam1hN0xhQlBEVDFfZTdTTFFjZm5UZTNnMTdONzBOS0FMdHRnWHhVUmpsV0FZcnRnZk1jeXBPZjBqRjNZMlZmd0pqSnJ4WlVvS19qLXpmZWJlendnNWFrWWRodjBSeEJ4N2t3Z1FObWxmRFpNcW8wLVdockxicC1MUUNSYkVIRVRPOXJmczh5aGZSdklUMGVn?oc=5",
-            "published_kst": "2026-12-16T15:21:43+09:00"
           }
         ],
-        "importance_score": 4.5,
-        "editor_comment": "중국 건설 수요 붕괴와 EV 글로벌 확장의 대비가 한국 철강·소재 전략에 핵심 시사점 제공."
+        "importance_score": 4.3,
+        "editor_comment": "중국 EV 및 부품 생태계의 글로벌 확장과 철강 수요 구조 변화를 분석한 핵심 수요 기사."
       },
       "raw_count": 25,
       "deduped_count": 3
@@ -369,93 +299,83 @@
       "country_name_ko": "미국",
       "country_name_en": "United States",
       "agent_name": "USSteelAgent",
-      "desk_brief_ko": "텍사스 80억 달러 저탄소 제철소 투자 발표와 함께 미·캐나다·멕시코 G20 관세 협상 결렬로 북미 50% 철강 관세 압박이 장기화되는 가운데, 스텔란티스의 북미 9개 공장 가동 중단 예고가 수요 우려를 키우고 있습니다.",
+      "desk_brief_ko": "이번 주 미국 철강 시장은 무역구제 압박과 자동차·인프라 등 수요 산업의 대규모 투자가 맞물리며 공급망 재편이 가속화되고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "I-ONE 스틸·미드렉스(Midrex), 미 텍사스에 80억 달러 초대형 저탄소 제철소 건설 추진",
-          "topic_ko": "탄소저감 공정개발",
+          "title_ko": "미국 철강 주간 생산량 감소 및 글로벌 관세·무역구제 조치 강화",
+          "topic_ko": "철강 생산",
           "is_demand_industry": false,
-          "summary_ko": "I-ONE 스틸과 글로벌 직접환원철(DRI) 기술 선도 기업 미드렉스(Midrex)가 미국 텍사스주에 총 80억 달러(약 11조 원) 규모의 초대형 저탄소 철강 생산 플랜트를 건설하기로 합의했다. 풍부한 천연가스와 재생에너지 인프라를 갖춘 텍사스 입지를 활용해 DRI 기반의 저탄소 철강 공급망을 구축하려는 대형 프로젝트다. 미국철강협회(AISI) 역시 2027년 공공정책 최우선 과제로 강력한 무역 방어, 국내 제조업 온쇼어링, 에너지·저탄소 경쟁력 강화를 제시한 가운데, 미국 내 철강 투자가 전통 고로에서 저탄소 DRI-전기로(EAF) 모델로 빠르게 재편되고 있음을 상징적으로 보여준다.",
-          "implications_ko": "미국 내 80억 달러 규모의 초대형 DRI-저탄소 제철소 투자는 북미 그린스틸 시장의 진입 장벽과 기술 표준을 한 단계 끌어올리는 신호탄이다. 포스코는 북미 시장에서 저탄소 강재 요구가 본격화되기 전에 HyREX 및 저탄소 HBI/DRI 원료 조달 체계와 미국 현지 파트너십을 강화해 북미 프리미엄 수요를 선점해야 한다.",
+          "summary_ko": "최근 발표된 철강 협회 자료에 따르면 미국의 주간 조강 생산량은 전주 대비 4.3% 감소한 184만 5천 넷톤을 기록하며 다소 주춤한 양상을 보였습니다. 이와 동시에 포스코아산STS 등 주요 글로벌 철강사들은 스테인리스강 생산 목표를 설정하고 수입산 제품에 대한 보다 강력한 무역 구제 조치와 관세 강화를 촉구하고 있습니다. 브라질 등지에서도 한국산 냉연강판을 겨냥한 반덤핑 조사가 개시되는 등 전 세계적으로 수입 규제가 확산되는 추세입니다. 미국과 유럽연합(EU), 영국 간의 철강 관세 협상 역시 연말 타결을 목표로 최종 국면에 접어들면서, 글로벌 철강 시장은 보호무역주의 강화와 공급 과잉 해소를 위한 제도적 장치 마련에 총력을 기울이고 있습니다.",
+          "implications_ko": "포스코와 국내 철강사들은 북미 및 글로벌 시장에서 확산되는 반덤핑 제소와 수입 규제 리스크에 선제적으로 대응해야 합니다. 탄소저감 및 고부가가치 제품 중심의 차별화된 수출 전략이 필수적입니다.",
           "sources": [
             {
-              "name": "IndexBox",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWlJrUkJBSE5aMm5IcDhqTWJYQ3NMVGo2VkhIWlJFRjFzNDQwblZubDlEaXJJVzMxMDNIazdHb0kwTVlsUzRsUjJkaW5sT2RweGNaSVgzbWNESGtnV1Ewb01hNEF3bGQ0MF9IT2JNaWZsZDFPLTJuc0N0bmxUdkpURERFSVIzVi1yQ3kxcWpOaWx2RmExMlFRc19oQXlnUnRvcnFTQUJGUS0wNEU?oc=5",
-              "published_kst": "2026-12-14T22:30:48+09:00"
+              "name": "SteelOrbis",
+              "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR1lTYktxdV9FNnJkNlhsRlczN3c5ckJRQXFYdmFZb1g2RUc3YzlqRVpmZGRtRXNYSDdSdlMyeTJpZG00czVUelJEMzBEYm04YlR0NDFNMGNuOHB0eDlrRWNteks1QTlQdkdEMHhhTmFjMWdYdlRSM0c4M2J0bGRDdFlUeEtpemNvZUwtOTAxbGJkbHcxdGY4VVo1dkhEZEFmUG5lNmhNcHBiVG5VOXkyMTNtZDFaVlktZDJXTHIzMVowMXljV0VaS0hjMGFpMHlER18tQzhrUzNURlE1a2g4cWhfaTBORkFoZUVWeExVbDZlX0JRdld6T3VGVk8?oc=5",
+              "published_kst": "2026-12-15T20:40:24+09:00"
             },
             {
-              "name": "American Iron and Steel Institute",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTk5SVloSHFNRDVFNFRVd0dLN1VSb0YteGtTSHE3VmttZ1dfLTZzcHFQcG5tVVg1eVFGbGVjWVpjdXhkLWM0YXloWWtORjNFdVR3eWFvT1Vpa09RdWEzZU91QTdGSldLbzRRRmNDU0Q3cGcwaThuWGUyTWdpVW1fVUxiQ08?oc=5",
-              "published_kst": "2026-12-16T17:21:45+09:00"
+              "name": "Shanghai Metals Market",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSzNUcTZCcUI2cDVXaU13bUZfYlhZV0kwYXktRkFOZV8wZ0hESWp6d3F4azc2bmEyaUppQVRYMmNrZUo3SGNuT0FUeC0zZDNBajhiX3hyZ3BwNVNiWUxkaWI5N2dsVzZZemp5T3k3dS1yLVZLTjFIbHJ3Z3l4ZVAzUXZXa2NKRi1wejUwRm1zdV9PNFhwMzFxMC1IS1Z6ZzZUTWxRS01lOEtucDRRZnUyaWViNW1pVW5kdGQtYV9wRnNWX2hKdl9fYUkxcHI5UFYtRm5jdnhrMHRnak5FZlFaM1lnS3ZmcXllU0Fz?oc=5",
+              "published_kst": "2026-12-15T18:16:00+09:00"
+            },
+            {
+              "name": "Shanghai Metals Market",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYS1uWFZDbWpsQ2FuSTEyYmNocGtNZk9BUjRLWVEtb2J6RFozVE5xUzhQdXkyWjdsdnFIS3paZWc5UExHSWo2NlpiZ2prMjA0eHU3QzFWZ0FwaXFJbnBUdWhPVnFsRFplMTJ5b0kxejh0QWlTRmVhWERJZWdsLXB4enV1TlB4MXgxYmJKS3RfOGItc2Fub3UwMFpCRWs1MXE5d2N3LV96cXNIYTZ4SG5jRGZnaUNNLW9seEpfUFFVTUlteTVZdlpGbWctcFV5NGVTT0R3NVBR?oc=5",
+              "published_kst": "2026-12-16T05:56:00+09:00"
             }
           ],
-          "importance_score": 4.5,
-          "editor_comment": "북미 최대급 저탄소 DRI 제철소 투자로 글로벌 그린스틸 자본 유입 흐름을 대변."
-        },
-        {
-          "title_ko": "미·캐나다·멕시코 G20 관세 협상 결렬…50% 철강 관세 압박 속 인도는 관세할당(TRQ) 완화 확보",
-          "topic_ko": "무역구제",
-          "is_demand_industry": false,
-          "summary_ko": "마이애미 G20 정상회의 기간 중 진행된 미국과 캐나다·멕시코 간 철강·자동차 관세 협상이 끝내 합의에 이르지 못하고 결렬됐다. 캐나다와 멕시코는 미국의 고율(50%) 철강 관세 압박에 반발해 불리한 합의 서명을 거부했으며, 오히려 브라질과 손잡고 대미 통상 압박에 공동 대응하는 움직임을 보이고 있다. 반면 인도는 미국과의 잠정 무역 합의를 통해 철강 관세할당(TRQ) 방식의 관세 완화 혜택을 확보하며 대조적인 결과를 얻었다. 미국은 10월 철강 수출이 전월 대비 8.7% 증가하는 등 관세 장벽을 앞세워 자국 철강사(Nucor·Steel Dynamics 등) 중심의 온쇼어링 기조를 더욱 공고히 하고 있다.",
-          "implications_ko": "미국의 철강 관세 정책이 동맹국(캐나다·멕시코)에도 예외 없는 강경 노선과 양자 거래(인도 TRQ 완화)로 분화되고 있다. 한국 철강업계는 이번 주 미국 상무부로부터 냉연 0%·후판 0.60% 등 양호한 반덤핑 판정을 받았으나, 향후 232조·상호관세 재협상 국면에서 인도와 같은 TRQ 확대나 전략적 예외 확보를 위해 정부·업계 공동의 대미 통상 대응력을 극대화해야 한다.",
-          "sources": [
-            {
-              "name": "BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mNmRwLTIySkU1NG52enZkeGJLZHB1ekpULXZFWDZXWUJFak83ZHB6NEMwY1ZLblFFSTlXRjRId1RtVS0xMnozLW5XdUM3d2RRVlU5MWxKRU45MXNXYlpBMzVzYkhrRkhMSWJYNDczaEh0VndUVGc?oc=5",
-              "published_kst": "2026-12-16T06:35:00+09:00"
-            },
-            {
-              "name": "The Times of India",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2Fld09GSHFzRXU1TDFneGJYNlZMQVoxXzJsdWEwbXh4eDdOX2VLOUVsb0RLZGRaQzFuakhVMFY3R0ppUlBIVFJIU25qNF9ramlDSXQ0MVhiX0pTZFFxX3g5WTJsV2hjRWhhcEgwNVRKTlkySWc0Wml4OVFmaDNybk1ZVWNpemZzRXNKa180dVhsbC1MX3BpeG1pVzJ0RS1JWDd2WVU1MmEwVHlyd3BzSXJvNUYtcWxxcWtDeDBYQ3ZJLXZISHM0bnlBbHNXbTcxdmfSAdcBQVVfeXFMTmUtYWlxNXc0ZlJoMzBzdDlyb1RnQkE5WVlSRXVqUXl6ZEJHMkZyRXVXX3NCODhWaE9CTElkOWctcm01MGU4R0htQndQMzYtUVFFck5TbHpqSWJ6NTRaRHk0TVVIOUdUNy0tYUdOWUNfbmk0clVWTUFvS0U5STZDaTBqMHpxaUF1ZUZldXFWV0t3SHphM05yVlF5RjJMbmdsSzRpcFJlUkhTaTlVd0x0akJ5VjVOamlTQXh5RDRaWG4xSFk3anZMV0hJelNkWUU1QXNMSGZRZlk?oc=5",
-              "published_kst": "2026-12-14T06:38:00+09:00"
-            },
-            {
-              "name": "https://megaproject.com/",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa25mMUtKd2lSelZlX2ZSUWhGR0Z0d183N3Y1ZHVMQ0hWRGdDb2JRR0Rsc3c2MHF1SlVpM1dmWFVhTVZ6NGg5TlpjOEo5M3VMdnFFVktzd3V2VXQ2emtXWnM0NXJhWTl2S24zLU53TDFJTHZpN0N0QkJxS1FjdG9LdGlLbVVrb0V5WGlrRk5TcEhYalBhekhmNmpXWDY4dw?oc=5",
-              "published_kst": "2026-12-15T05:34:34+09:00"
-            }
-          ],
-          "importance_score": 4.7,
-          "editor_comment": "북미 통상 블록 균열과 미국의 국가별 차별적 철강 관세 전략이 한국에 핵심 시사점."
+          "importance_score": 4.4,
+          "editor_comment": "미국의 주간 생산량 감소와 맞물린 관세 및 무역구제 조치 강화 동향."
         }
       ],
       "demand_article": {
-        "title_ko": "스텔란티스, 재고 감축 위해 2027년 초 북미 9개 조립공장 가동 중단 예고…자동차강판 수요 빨간불",
+        "title_ko": "폭스바겐, 미국 내 아우디 40억 달러 제조 공장 신설 승인",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "글로벌 완성차 제조사 스텔란티스(Stellantis)가 판매 부진과 과잉 재고 해소를 위해 2027년 초 북미 지역 9개 완성차 조립공장의 가동을 일시 중단(idle)하기로 결정했다. 미국의 자동차·철강 관세 불확실성과 고금리 여파가 겹치며 북미 완성차 재고 부담이 임계치에 도달한 데 따른 조치다. 미국 ISM 제조업 지수 역시 55.5로 둔화 조짐을 보이면서, 고율 관세로 가격을 방어해 온 북미 자동차용 냉연·아연도금강판(CRC/HDG) 시장에 단기 수요 둔화 압력이 불가피할 전망이다.",
-        "implications_ko": "스텔란티스의 북미 9개 공장 가동 중단은 북미향 자동차강판 및 부품용 철강 수요의 단기 위축을 의미한다. 포스코와 현대제철은 북미 현지 OEM별 재고·가동률 편차를 면밀히 점검하고, 현대차·기아 북미 공장 및 하이브리드·전기차 고부가 강판 중심으로 공급 포트폴리오를 유연하게 조정할 필요가 있다.",
+        "summary_ko": "폭스바겐 그룹이 북미 시장 공략 강화를 위해 아우디의 40억 달러 규모 미국 제조 공장 신설을 공식 승인했습니다. 이번 대규모 투자는 북미 자동차 산업의 현지 생산 역량을 확충하고 전기차 및 내연기관 차량 수요에 유연하게 대응하기 위한 전략적 결정입니다. 자동차 제조 공장의 신설은 고강도 강판, 알루미늄 등 다양한 철강 소재에 대한 안정적인 수요를 창출하며, 북미 지역 철강 공급망 전반에 긍정적인 파급효과를 미칠 것으로 기대됩니다. 특히 공급망 현지화 압박이 거세지는 상황에서 완성차 업체의 대미 투자는 철강재 소비처 다변화와 물류비 절감 측면에서 중요한 의미를 지닙니다.",
+        "implications_ko": "포스코 등 국내 철강사는 북미 완성차 업체의 대규모 투자에 맞춰 현지 가공 및 공급 체계를 강화해야 합니다. 친환경 자동차용 고기능성 강재 공급 확대 기회로 활용해야 합니다.",
         "sources": [
           {
-            "name": "GMK Center",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOTVSVzNpNklldFFDdkotZGdRaFlLRG9GUFZ4dnJJd3JiQnlWMVIxSnNpZ25zc0UtSkhvX042c0NfWVFQSHBMRms1UUgtMDUxRUNoU0k0OUNqWFpUcWZySDl6bjFpNDA4eTFyY09kRkxkdW9JNW5rMmNwcXl1a0xIVEpmNDJkbExuRlM4LV95VGfSAZYBQVVfeXFMT0NWaWduR0hxTUl2MFdkOGFKeFRaZm9OXzE2Y3REcVNzNlZ5akJsMUMxaEU0dmJrSkpZWXp6SUIwbkxyN1gzQ3JBZkpTWFVhaG5BQUs2ZUNGVzQwS0tMc2p1dHhRX29wbFZsNzZkbUhhQmc0UG1BYkVqY1c5XzdFb2dFdVNkZjdKTWNMSXBqQlZFeE1CRl93?oc=5",
-            "published_kst": "2026-12-15T17:43:59+09:00"
-          },
-          {
-            "name": "EUROMETAL",
-            "url": "https://eurometal.net/stellantis-idles-nine-assembly-plants-to-cut-inventories/?utm_source=rss&utm_medium=rss&utm_campaign=stellantis-idles-nine-assembly-plants-to-cut-inventories",
-            "published_kst": "2026-12-16T21:02:39+09:00"
+            "name": "Automotive Manufacturing Solutions",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN005N1hVblpNTkVHWGo2Wl96akpxNXl3WVRERzFpTlVrV2hDTEpubHBBdGliZHV3S2ktdFJHWUl5UEd4YXZuZGVtUnBGYUpUMkhJeFJMYXJNLUZtZWU0d09YSGRJRktiWkNXa0NwQzB4azBYTFk0OVVHbXk2VzlPWWtTdFBJbGJYUTdpbmRsWDhQdDJaY3g3X1U3Y2pmNEpXREhIQ2ltdURfR29sYlh1eDRuSmg?oc=5",
+            "published_kst": "2026-12-16T20:25:24+09:00"
           }
         ],
-        "importance_score": 4.4,
-        "editor_comment": "북미 완성차 대규모 감산 예고로 글로벌 자동차강판 수요 변곡점 포착."
+        "importance_score": 4.3,
+        "editor_comment": "폭스바겐의 40억 달러 아우디 공장 신설 승인으로 북미 철강 수요 창출 기대."
       },
-      "raw_count": 20,
-      "deduped_count": 3
+      "raw_count": 25,
+      "deduped_count": 2
     },
     {
       "country_code": "EU",
       "country_name_ko": "유럽",
       "country_name_en": "Europe",
       "agent_name": "EuropeSteelAgent",
-      "desk_brief_ko": "EU TRQ(수입쿼터) 개편 이후 역내 수입 물량 축소와 시장 집중화가 심화되는 가운데, 독일 SHS·아르셀로미탈·잘츠기터의 2030 그린스틸 전환 투자가 속도를 내고 있으나 남동부 유럽 가동률은 50%대에 머물고 있습니다.",
+      "desk_brief_ko": "유럽 철강 시장은 EU CBAM 규제 개편과 세이프가드 쿼터 영향으로 수입 물량이 제한되는 가운데, 독일 SHS 등 주요 철강사들의 친환경 저탄소 전환 가속화와 아르셀로미탈의 고부가가치 제품 투자 확대가 동시에 전개되고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "EU TRQ(관세할당) 개편 후 열연 시장 지각변동: 수입 물량 축소·역내 집중도 심화",
-          "topic_ko": "무역구제",
+          "title_ko": "독일 SHS, 2030년까지 그린스틸 전환 완료 및 DHS2028+ 구조조정 승인",
+          "topic_ko": "탄소저감 공정개발",
           "is_demand_industry": false,
-          "summary_ko": "유럽연합(EU)의 철강 세이프가드 관세할당(TRQ) 개편 이후 유럽 열연강판(HRC) 시장이 수입 물량 축소와 소수 대형 공급사 중심의 시장 집중화 국면으로 빠르게 재편되고 있다. 동시에 유럽의회 상임위원회는 유럽 제조업의 탈탄소화와 역내 공급망 자립을 뒷받침하는 ‘산업가속화법(Industrial Accelerator Act)’ 수정안에 합의하며 역내산(Local Content) 우대 기조를 강화했다. 다만 이탈리아 열연 가격이 내수 구매 부진으로 약세를 보이고 불가리아 철강사 가동률이 50~55%에 그치는 등 강력한 수입 장벽에도 불구하고 유럽 내 실수요 회복은 여전히 더딘 모습이다.",
-          "implications_ko": "EU의 TRQ 축소와 산업가속화법(역내산 우대)은 CBAM 본격 시행과 맞물려 한국산 철강재의 유럽 직수출 장벽을 이중·삼중으로 높이고 있다. 포스코와 한국 철강업계는 정부와 협력해 EU 역내산 지위 인정 협상을 적극 추진하는 한편, 탄소배출량 검증 데이터 고도화를 통해 CBAM 비용 경쟁력에서 중국·인도산 대비 우위를 입증해야 한다.",
+          "summary_ko": "독일의 주요 철강 그룹인 Stahl-Holding-Saar(SHS)는 자회사인 잘란슈탈(Saarstahl)과 딜링거(Dillinger)의 전면적인 조직 개편과 현대화를 추진하기 위해 'DHS2028+' 프로그램을 시행하기로 감리회의 승인을 받았습니다. SHS는 이번 프로그램의 도입을 통해 그룹의 회복탄력성을 강화하고, 2030년까지 철강 생산 공정의 완전한 친환경 저탄소 전환을 완수하겠다는 목표를 공식화했습니다. 유럽 철강 업계가 고비용 에너지 구조와 탄소 감축 압박에 직면한 상황에서, 이번 결정은 전통적인 고로 중심 생산 체제에서 벗어나 수소 환원제철 및 친환경 전기로 공정으로의 전환을 가속화하는 중요한 이정표가 될 것으로 평가받고 있습니다. 특히 엄격해지는 EU의 환경 규제 속에서 지속 가능한 경쟁력을 확보하기 위한 전략적 투자가 차질 없이 진행되고 있음을 보여줍니다.",
+          "implications_ko": "포스코와 국내 철강사는 유럽의 급격한 그린스틸 전환 속도에 발맞추어 저탄소 공정 기술 개발 및 수소환원제철 상용화 일정을 점검해야 하며, 향후 유럽 시장의 친환경 인증 기준 강화에 대비한 수출 제품 포트폴리오 재편이 시급합니다.",
+          "sources": [
+            {
+              "name": "GMK Center",
+              "url": "https://gmk.center/en/news/germany-s-shs-plans-to-complete-its-transition-to-green-steel-by-2030/",
+              "published_kst": "2026-12-14T23:01:37+09:00"
+            }
+          ],
+          "importance_score": 4.6,
+          "editor_comment": "독일 SHS의 2030년 그린스틸 전환 완료 및 구조조정 승인을 다룬 유럽 핵심 기사."
+        },
+        {
+          "title_ko": "EU, CBAM 규제 완화 및 TRQ 개편으로 수입 볼륨 축소와 규제 집중도 심화",
+          "topic_ko": "탄소세",
+          "is_demand_industry": false,
+          "summary_ko": "유럽연합은 2026년 하반기부터 열연 및 냉연 강판, 금속 도금재, 전기강판, 형강 등 28개 품목을 아우르는 개정된 관세율쿼터(TRQ) 체제를 운영하고 있습니다. 이와 함께 최근 유럽의회와 이사회는 2027년 탄소국경조정제도(CBAM)의 다운스트림(가공품) 범위 확장에 따른 규제 부담을 완화하기 위한 잠정 합의에 도달하여, 추적 가능성과 재정 보증과 관련된 규정 준수 의무를 일부 유연화했습니다. 그러나 이러한 규제 완화 움직임에도 불구하고, 루마니아와 불가리아 등 동유럽 철강사들은 제3국의 불공정 수입과 기존 쿼터 우회로 인해 공장 가동률이 50~55% 수준에 머물며 큰 타격을 입고 있습니다. 시장 전문가들은 새로운 TRQ 제도가 유럽 내 수입 물량을 전반적으로 감소시키는 동시에 특정 공급망으로의 집중도를 높이고 있어, 철강 유통 및 가격 형성에 복합적인 압력으로 작용하고 있다고 분석했습니다.",
+          "implications_ko": "국내 철강 수출사는 개정된 EU TRQ 쿼터 배분 상황과 CBAM의 간접 배출량 보고 의무를 면밀히 모니터링해야 하며, 강화된 원산지 및 탄소 배출 추적 시스템에 선제적으로 대응하여 유럽 수출 마비 리스크를 방어해야 합니다.",
           "sources": [
             {
               "name": "GMK Center",
@@ -464,144 +384,103 @@
             },
             {
               "name": "GMK Center",
-              "url": "https://gmk.center/en/news/european-parliament-committees-agree-on-amendments-to-the-industrial-accelerator-act/",
-              "published_kst": "2026-12-16T21:56:23+09:00"
-            },
-            {
-              "name": "GMK Center",
               "url": "https://gmk.center/en/news/bulgarian-steelmakers-are-currently-operating-at-only-50-55-of-capacity/",
               "published_kst": "2026-12-15T20:04:16+09:00"
-            }
-          ],
-          "importance_score": 4.7,
-          "editor_comment": "EU 수입 쿼터 축소와 역내산 우대 법안은 한국 철강 대유럽 수출의 핵심 구조 변수."
-        },
-        {
-          "title_ko": "독일 SHS 2030년 그린스틸 전환 완료 계획…아르셀로미탈 히혼 전기로 가동·잘츠기터 CO₂ 재활용",
-          "topic_ko": "탄소저감 공정개발",
-          "is_demand_industry": false,
-          "summary_ko": "유럽 주요 철강사들이 경기 둔화 속에서도 2030년 탈탄소 목표 달성을 위한 공정 투자를 멈추지 않고 있다. 독일 자를란트 기반 SHS그룹은 2030년까지 그린스틸 전환을 전면 완료하겠다는 로드맵을 재확인했으며, 아르셀로미탈(ArcelorMittal)은 스페인 히혼(Gijón) 공장에 신규 전기로(EAF)를 가동한 데 이어 지연됐던 사군토(Sagunto) 고부가 강재 투자도 재개했다. 독일 잘츠기터(Salzgitter) 역시 재활용 CO₂를 활용한 혁신 탈탄소 제철 공정을 진전시키고 있다. 반면 핀란드 스테인리스 기업 오토쿰푸(Outokumpu)는 토르니오 신규 설비 투자를 보류하며 수익성에 따른 투자 선별도 뚜렷해졌다.",
-          "implications_ko": "유럽 철강사들이 스페인·독일에서 실제 전기로 가동과 CO₂ 재활용 공정을 상용화 단계로 끌어올리면서 EU 시장의 그린스틸 표준이 빠르게 현실화되고 있다. 포스코는 EU 고객사 대상 저탄소 인증 강재(Greenate 등) 공급 실적을 조기 확대하고, 수익성이 검증된 고부가 강종 위주로 탈탄소 설비 투자 우선순위를 정교하게 배분해야 한다.",
-          "sources": [
-            {
-              "name": "GMK Center",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3U5R1lqSG1zTzJ6NzRRU2xZOEVqcERIZVI3N3hJODhTSEVqVE1xNjJmNHE2YnlaaTA1Q0NjM1p2eHExYnNaVnd5Q1lKTWx4RFJXTDFqSzgxMndBTWFvaDR3TWZ2MWR6bUJrY2xYbzV5NE9HNWZQblB6WnhJVWFkaGY4cTg5bmhmaGY1d3IwR29FdE5pMDFBQ3Z3ZUJFUlJFaWJJ0gGjAUFVX3lxTE9DdTlHWWpIbXNPMno3NFFTbFk4RWpwREhlUjc3eEk4OFNIRWpUTXE2MmY0cTZieVppMDVDQ2MzWnZ4cTFic1pWd3lDWUpNbHhEUldMMWpLODEyd0FNYW9oNHdNZnYxZHptQmtjbFhvNXk0T0c1ZlBuUHpaeElVYWRoZjhxODluaGZoZjV3cjBHb0V0TmkwMUFDdndlQkVSUkVpYkk?oc=5",
-              "published_kst": "2026-12-14T21:01:37+09:00"
-            },
-            {
-              "name": "GMK Center",
-              "url": "https://gmk.center/en/news/arcelormittal-launches-new-electric-arc-furnace-at-its-gijon-plant/",
-              "published_kst": "2026-12-11T19:34:07+09:00"
             },
             {
               "name": "EUROMETAL",
-              "url": "https://eurometal.net/arcelormittal-moves-ahead-with-delayed-investment-in-higher-value-steel-at-sagunto/?utm_source=rss&utm_medium=rss&utm_campaign=arcelormittal-moves-ahead-with-delayed-investment-in-higher-value-steel-at-sagunto",
-              "published_kst": "2026-12-15T16:45:44+09:00"
-            },
-            {
-              "name": "Reportacero",
-              "url": "https://reportacero.com/avanza-salzgitter-en-descarbonizacion-del-acero-con-innovador-uso-de-co%e2%82%82-reciclado/",
-              "published_kst": "2026-12-16T09:17:34+09:00"
+              "url": "https://eurometal.net/cbam-extension-compromise-mitigates-compliance-burdens/?utm_source=rss&utm_medium=rss&utm_campaign=cbam-extension-compromise-mitigates-compliance-burdens",
+              "published_kst": "2026-12-15T09:22:02+09:00"
             }
           ],
           "importance_score": 4.5,
-          "editor_comment": "유럽 주요 밀들의 실제 전기로 가동 및 2030 그린스틸 전환 진척도 종합."
+          "editor_comment": "EU CBAM 규제 완화 및 TRQ 개편으로 인한 수입 볼륨 축소와 수급 영향 분석."
         }
       ],
       "demand_article": {
-        "title_ko": "유럽 자동차·제조 수요 둔화 지속…이탈리아·폴란드 철강 유통가 연말 관망세 짙어져",
+        "title_ko": "유럽연합의 엄격한 자동차 배출가스 규제와 완성차 업계의 감산 기조",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "유럽 철강 수요산업의 핵심인 자동차와 건설 부문이 연말을 앞두고 뚜렷한 관망세에 빠져 있다. 이탈리아 철강유통협회(Assofermet)는 자국 제조업과 건설 수요 부진으로 열연강판 구매 활동이 크게 위축됐다고 진단했으며, 폴란드 봉형강 시장 역시 연말 휴가철 수요 둔화로 보합권에 갇혀 있다. 여기에 스텔란티스 등 유럽계 완성차 그룹의 글로벌 감산 및 재고 조정 기조가 겹치면서 유럽 철강 유통사들은 2027년 1분기 실수요 반등 신호가 확인되기 전까지 재고 확충을 최소화하는 보수적 전략을 유지하고 있다.",
-        "implications_ko": "유럽 내수 수요 회복이 지연됨에 따라 유럽 밀들의 수익성 방어 압박이 커지고, 이는 EU의 수입 규제 강화로 직결될 가능성이 높다. 한국 철강사는 유럽향 범용 열연·후판 물량 확대보다 풍력·친환경차 등 EU 산업가속화법 수혜 분야의 고부가 강재에 집중해야 한다.",
+        "summary_ko": "유럽의회의 자동차 배출가스 관련 강력한 입법 투표와 환경 규제 강화 속에서, 완성차 및 철강 수요 산업은 전반적인 수요 위축과 재고 조정 압박에 직면해 있습니다. 스텔란티스 등 글로벌 완성차 기업들은 재고를 감축하고 공급 과잉을 해소하기 위해 북미 및 유럽 지역의 여러 조립 공장을 일시적으로 가동 중단하거나 생산량을 대폭 축소하는 비상 경영 체제에 돌입했습니다. 이로 인해 자동차 제조 공정에 투입되는 열연강판(HRC)과 냉연강판 등 판재류 철강 수요가 단기적으로 급감하였으며, 이탈리아와 폴란드 등지의 철강 유통 시장에서도 실수요 부진으로 인한 거래 정체와 가격 약세가 관찰되고 있습니다. 철강 수요 산업의 이러한 구조적 조정은 철강사들의 출하량 감소와 공장 가동률 저하로 직결되며 유럽 철강 시황 회복의 주요 걸림돌로 작용하고 있습니다.",
+        "implications_ko": "국내 자동차 강판 수출 기업들은 유럽 완성차 업계의 친환경 전환 정책과 단기 가동 중단에 따른 수요 변동성을 면밀히 주시하고, 공급 물량 조절 및 고부가가치 친환경차 전용 강재 중심의 탄력적 영업 전략을 수립해야 합니다.",
         "sources": [
           {
-            "name": "EUROMETAL",
-            "url": "https://eurometal.net/italian-hot-rolled-coil-prices-edge-down-assofermet-links-slow-buying-activity-to-weak-downstream-demand/?utm_source=rss&utm_medium=rss&utm_campaign=italian-hot-rolled-coil-prices-edge-down-assofermet-links-slow-buying-activity-to-weak-downstream-demand",
-            "published_kst": "2026-12-15T16:44:15+09:00"
+            "name": "Biofuels International Magazine",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGxIeUFfSE8zT0x2djg2OG12RUNhUGptcDg5T3VxOW4tWEVpNVdfUHBHTnR2UW9INlZwb0YzVGJpZG9wSTRFdGFpbmRuYzFMcW96TTJMdWFTWUFIQ1J0ZGFKRi1fbUlIXzhvQk5UMnBkRHBZT2owYmhucTE4TjgtRVNON0gzdm5kUUgtOFV4cFZIbzJYU2tWb3JsZ0FCbm02NGRaRnBB?oc=5",
+            "published_kst": "2026-12-16T18:04:39+09:00"
           },
           {
             "name": "EUROMETAL",
-            "url": "https://eurometal.net/polish-long-steel-prices-remain-stable-as-holiday-slowdown-constrains-demand/?utm_source=rss&utm_medium=rss&utm_campaign=polish-long-steel-prices-remain-stable-as-holiday-slowdown-constrains-demand",
-            "published_kst": "2026-12-15T16:43:02+09:00"
+            "url": "https://eurometal.net/stellantis-idles-nine-assembly-plants-to-cut-inventories/?utm_source=rss&utm_medium=rss&utm_campaign=stellantis-idles-nine-assembly-plants-to-cut-inventories",
+            "published_kst": "2026-12-16T21:02:39+09:00"
           }
         ],
-        "importance_score": 3.9,
-        "editor_comment": "유럽 실수요 부진과 유통가 재고 관망세를 보여주는 현장 데이터."
+        "importance_score": 4.3,
+        "editor_comment": "유럽 완성차 업계의 배출가스 규제 대응 감산 기조와 판재류 수요 위축 진단."
       },
-      "raw_count": 20,
-      "deduped_count": 4
+      "raw_count": 25,
+      "deduped_count": 3
     },
     {
       "country_code": "UK",
       "country_name_ko": "영국",
       "country_name_en": "United Kingdom",
       "agent_name": "UKSteelAgent",
-      "desk_brief_ko": "영국과 EU가 철강 관세 완화 타결을 눈앞에 둔 가운데, 영국철강협회(UK Steel)는 자국 철강산업 보호를 위한 공공조달 확대를 정부에 공식 제안했습니다.",
+      "desk_brief_ko": "이번 주 영국 철강 시장은 글로벌 탄소저감 공정 전환 가속화와 중국의 철강 생산량 변동성에 주목하며, 인프라 투자 확대에 따른 철강 수요 산업의 성장세가 두드러지고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "EU-영국 철강 관세 완화 협상 막바지 타결 임박…세프초비치 집행위원 합의 추진",
-          "topic_ko": "무역구제",
+          "title_ko": "독일 SHS, 2030년까지 친환경 철강 전환 완료 계획 추진",
+          "topic_ko": "탄소저감 공정개발",
           "is_demand_industry": false,
-          "summary_ko": "유럽연합(EU)과 영국이 브렉시트 이후 철강 교역의 걸림돌이 되어 온 철강 관세 및 세이프가드 장벽을 완화하기 위한 협상의 최종 단계에 진입했다. 마로시 세프초비치 EU 통상 담당 집행위원이 양측 간 합의 도출을 적극 추진하면서, 영국산 철강재의 대EU 수출 관세 부담 경감 및 상호 쿼터 유연화 가능성이 크게 높아졌다. 영국 철강업계는 타타스틸 포트탤벗 전기로 전환 등 구조적 전환기를 겪는 가운데, 최대 수출 시장인 EU와의 관세 장벽 완화가 실현될 경우 영국 내 잔존 철강 설비의 가동률 회복에 숨통이 트일 것으로 기대하고 있다.",
-          "implications_ko": "EU와 영국 간 철강 관세 완화 타결은 유럽 역내 공급망 결속을 강화하는 반면, 역외국인 한국 철강사의 대영·대EU 수출에는 상대적 경쟁 조건 변화를 초래할 수 있다. 포스코와 한국 철강업계는 한-영 FTA 개선 협상 및 UK CBAM(2027년 시행 예정) 대응 과정에서 EU-영국 합의 수준에 준하는 관세·탄소인증 호혜 조건 확보를 모색해야 한다.",
-          "sources": [
-            {
-              "name": "Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFZjZ1V1SjYtaHF0MWFRU3padnRjMWRTcnJYaEFUYUdqaXdvMllzX0dnU1h3NEpCZndXSEZuOXVuWnA4d1FKakpleGhoU0ZfVEtzYm5EaTBXMWpudnI0MUNEQUszUzlFSEc0Q2tjUXlMbm14UUZMcUc2MENGbEdzRDZFbjFpTmdTZk05dU5n?oc=5",
-              "published_kst": "2026-12-16T14:56:32+09:00"
-            },
-            {
-              "name": "BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12Y0czUGJmM1h2SW9zLVJ4Y3Y1VWUwQ2hNTFljS2gtX1FBVV8xb3Uza0RscW1tN0ZTTndZemdCdnhBRVc3Q2duVzZ6MmR0d1dSRVBwaHBCSVAyYzhUUjNUQlU5QlJnV0I5OWNHZTYwa1NvWTN2Unc?oc=5",
-              "published_kst": "2026-12-16T15:55:00+09:00"
-            }
-          ],
-          "importance_score": 4.4,
-          "editor_comment": "EU-영국 철강 통상 재결합 움직임은 역외 수출국인 한국에도 중요한 통상 변수."
-        },
-        {
-          "title_ko": "UK Steel, 자국 철강 보호 위해 ‘공공조달 확대’ 제안…아르셀로미탈-USP 스틸 고장력강 협력",
-          "topic_ko": "신규투자",
-          "is_demand_industry": false,
-          "summary_ko": "영국철강협회(UK Steel)가 수입산 저가 철강 공세와 높은 산업용 전력비로 위기에 처한 자국 철강업을 지원하기 위해 정부 인프라 프로젝트에서의 영국산 철강 공공조달 의무화 확대를 공식 제안했다. 철도, 국방, 해상풍력 등 대형 공공 인프라 발주 시 자국산 및 저탄소 철강 사용 비중을 명문화해야 한다는 주장이다. 한편 영국 철강 유통·가공 시장에서는 USP Steels가 아르셀로미탈과 파트너십을 체결하고 영국 내 고장력강(high-strength steel) 공급을 확대하기로 하며, 범용재 대신 고부가 특수 판재 중심의 시장 재편 움직임도 가속화되고 있다.",
-          "implications_ko": "영국(UK Steel)과 한국(기후부 저탄소 공공조달 검토) 모두 공공조달을 자국·저탄소 철강산업의 핵심 수요 방파제로 활용하려는 글로벌 트렌드가 뚜렷하다. 한국 철강업계도 해상풍력·국방·인프라 프로젝트에서 국산 저탄소 강재 우선 채택 제도화를 적극 건의하는 한편, 영국 해상풍력 프로젝트 진출 시 현지 파트너십을 고려해야 한다.",
+          "summary_ko": "독일의 주요 철강사인 SHS가 오는 2030년까지 탄소중립 철강 생산 체제로의 전면적인 전환을 완료하겠다는 야심 찬 계획을 발표했습니다. 이번 프로젝트는 유럽 철강 산업 전반에 불어닥친 탈탄소화 흐름을 반영하는 대표적인 사례로, 영국의 타타스틸(Tata Steel) 및 브리티시 스틸(British Steel)이 추진 중인 전기로 전환 및 저탄소 공정 개발 계획에도 적지 않은 시사점을 제공하고 있습니다. 유럽연합(EU)의 강력한 탄소국경조정제도(CBAM) 도입과 맞물려, 유럽 내 철강사들은 친환경 공정 투자 속도를 더욱 높이고 있습니다. 영국 철강 업계 역시 정부의 재정 지원과 맞물려 고로 폐쇄 및 전기로 도입을 서두르고 있으나, 높은 에너지 비용과 인프라 구축 문제로 인해 독일 등 대형 철강사들의 선도 사례를 면밀히 벤치마킹하고 있는 상황입니다. 친환경 철강 생산 역량은 향후 유럽 시장에서의 생존을 가르는 핵심 경쟁력이 될 것으로 전망됩니다.",
+          "implications_ko": "유럽 철강사의 2030년 탄소중립 목표 가속화는 포스코 등 국내 기업이 유럽 수출 시 요구받는 탄소 저감 기준을 더욱 높이는 계기가 되므로, 수소환원제철 등 친환경 기술 개발을 서둘러야 합니다.",
           "sources": [
             {
               "name": "GMK Center",
-              "url": "https://gmk.center/en/news/uk-steel-proposes-expanding-the-use-of-public-procurement-to-support-the-industry/",
-              "published_kst": "2026-12-16T21:15:05+09:00"
-            },
-            {
-              "name": "EUROMETAL",
-              "url": "https://eurometal.net/usp-steels-arcelormittal-partner-on-high-strength-steel-in-uk/?utm_source=rss&utm_medium=rss&utm_campaign=usp-steels-arcelormittal-partner-on-high-strength-steel-in-uk",
-              "published_kst": "2026-12-16T16:56:27+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3U5R1lqSG1zTzJ6NzRRU2xZOEVqcERIZVI3N3hJODhTSEVqVE1xNjJmNHE2YnlaaTA1Q0NjM1p2eHExYnNaVnd5Q1lKTWx4RFJXTDFqSzgxMndBTWFvaDR3TWZ2MWR6bUJrY2xYbzV5NE9HNWZQblB6WnhJVWFkaGY4cTg5bmhmaGY1d3IwR29FdE5pMDFBQ3Z3ZUJFUlJFaWJJ0gGjAUFVX3lxTE9DdTlHWWpIbXNPMno3NFFTbFk4RWpwREhlUjc3eEk4OFNIRWpUTXE2MmY0cTZieVppMDVDQ2MzWnZ4cTFic1pWd3lDWUpNbHhEUldMMWpLODEyd0FNYW9oNHdNZnYxZHptQmtjbFhvNXk0T0c1ZlBuUHpaeElVYWRoZjhxODluaGZoZjV3cjBHb0V0TmkwMUFDdndlQkVSUkVpYkk?oc=5",
+              "published_kst": "2026-12-14T21:01:37+09:00"
             }
           ],
-          "importance_score": 4.1,
-          "editor_comment": "글로벌 주요국의 ‘철강 공공조달 자국화·저탄소화’ 확산 흐름을 확인."
+          "importance_score": 3.6,
+          "editor_comment": "독일 SHS의 친환경 전환 계획을 다룬 내용으로 EU-C1과 중복됨."
+        },
+        {
+          "title_ko": "중국 11월 조강 생산량 전월 대비 4.2% 감소",
+          "topic_ko": "철강 생산",
+          "is_demand_industry": false,
+          "summary_ko": "GMK센터의 최근 보도에 따르면, 세계 최대 철강 생산국인 중국의 11월 조강 생산량이 전월 대비 4.2% 감소한 것으로 나타났습니다. 이러한 감산 조치는 글로벌 철강 시장의 공급 과잉 압력을 완화하고 가격 변동성을 조절하려는 중국 내 철강사들의 전략적 조율에 기인한 것으로 분석됩니다. 영국의 철강 업계 및 유럽 시장 전반은 중국의 생산량 추이가 글로벌 철강 가격과 수급 균형에 미치는 영향을 예의주시하고 있습니다. 특히 영국 내 제철소들이 저탄소 공정 전환과 구조조정을 겪고 있는 시점에서, 중국발 물량 공세의 일시적 완화는 수입재와의 가격 경쟁에서 숨통을 틔워주는 요인으로 작용할 수 있습니다. 다만, 글로벌 수요 회복세가 더딘 상황에서 단기적인 생산량 감소가 중장기적인 수급 안정으로 이어질지 여부는 지속적인 모니터링이 필요한 상황입니다. 전문가들은 향후 중국의 환경 규제와 내수 경기 부양책에 따라 철강 생산 기조가 다시 급변할 수 있으므로, 영국 및 유럽 철강사들은 철저한 시장 대응 전략을 수립해야 한다고 조언하고 있습니다.",
+          "implications_ko": "포스코와 국내 철강사는 중국의 감산 기조에 따른 아시아 및 글로벌 수출 시장의 가격 변동성을 예의주시하고, 저탄소 제품 중심의 차별화된 포트폴리오를 강화해야 합니다.",
+          "sources": [
+            {
+              "name": "GMK Center",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnozUXRKS09sVU9CSElwbDZKODJmMUhBZ2Nsd1k1azhMaFBpbUZTVGwyNUdETldnY2k5MHVCRWtXZkZLaXFLcWJYU1lmTWxUczJkQlNFRmJLeE1QR3lTaVJlV0s2eEdPZ2tlNDJ3WTVvUmJuNjJlczF1OHlqT29VbDg2V1pjbHd60gGOAUFVX3lxTE56RzdKTnZBV3VSRWhrRzR3Wm5tdERkeGNmX29uSEN6SWZlWXVSSmNxcEdqWi13X2s4dVo3cUd2MFZIUGZ5Z0FfeTFYb19JclhIX0xzdDVxZmdUNTlOdkRyMXFxWl9XNTJUQ2dzXzNUaUpRWHRqd285MU1HM1RSUEpqT2VROVZvX2tNTzhDTGc?oc=5",
+              "published_kst": "2026-12-15T20:01:05+09:00"
+            }
+          ],
+          "importance_score": 3.5,
+          "editor_comment": "중국 조강 생산량 감소 소식으로 중복 성격이 강해 배제함."
         }
       ],
       "demand_article": {
-        "title_ko": "영국 인프라 투자·산업 자동화 확대, 용접·중장비 및 구조용 철강 수요 견인",
+        "title_ko": "인프라 투자 및 산업 유지보수로 2035년까지 잭 및 장비 시장 성장세 지속",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "영국 내 건설·에너지 인프라 현대화와 제조업 자동화 투자가 확대되면서 용접 제품, 유압·리프팅 장비, 항공·자동차 조립용 정밀 부품 등 다운스트림 철강 수요가 완만한 회복세를 보이고 있다. 특히 해상풍력, 전력망 보강, 철도 인프라 프로젝트가 고강도 구조용 강재 및 특수강 수요를 지탱하고 있으며, 산업 자동화 설비 투자가 늘어나면서 고품질 합금강과 정밀 가공 강재에 대한 엔지니어링 요구 수준이 한층 높아지고 있다.",
-        "implications_ko": "영국의 인프라·에너지 전환 프로젝트는 고강도 후판과 특수강 수요를 꾸준히 창출하는 시장이다. 포스코는 해상풍력 하부구조물용 후판 등 고부가 에너지 강재 분야에서 영국 EPC 및 유럽 프로젝트 벤더 등록을 확대해 틈새 고수익 시장을 공략해야 한다.",
+        "summary_ko": "최근 시장 조사 보고서에 따르면, 영국의 인프라 투자 확대와 제조업 설비 유지보수 수요에 힘입어 잭 및 관련 장비 시장이 2035년까지 꾸준한 성장세를 기록할 것으로 전망됩니다. 이러한 인프라 및 중공업 부문의 지속적인 투자는 철강 수요의 안정적인 기반을 제공하며, 특히 건설 및 산업용 기계 제조에 소요되는 특수강과 봉형강류의 소비를 견인하고 있습니다. 영국 정부가 추진하는 대규모 인프라 프로젝트와 맞물려 기계 장비 및 용접 제품, 확장 이관재 등 연관 수요산업들이 동반 성장하고 있으며, 이는 최근 구조조정을 겪고 있는 영국 철강 제조업계에 긍정적인 신호로 작용하고 있습니다. 견조한 내수 인프라 수요는 수입산 철강에 대한 의존도를 일부 상쇄하고, 국내 생산 철강재의 판로를 확보하는 데 기여할 것으로 기대됩니다. 철강사들은 이러한 수요 산업의 변화에 발맞추어 고부가가치 자재 공급 체계를 강화해야 할 시점입니다.",
+        "implications_ko": "영국 및 글로벌 인프라 투자의 지속은 철강 수요의 저점을 지지하는 요인이며, 국내 철강사는 고부가가치 인프라용 강재 공급 확대를 위한 마케팅 전략을 강화해야 합니다.",
         "sources": [
-          {
-            "name": "openPR.com",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa2I1NGdqanoyNUtCUGRXR3RnUDRkNzFJLTlYRmY5NUt5cThyOFFmS2dfR08yei1zV0hVX2NWaFVkWUFmX2RibjF4WDNWd1B0VVBPVEVITnQ4NzI4ZkFXSEhVOG53OGwxUWszdVAyY0VXWEMyYWVvUzhtbXhJY2QtWGNQNDdKcm9fUHVBMQ?oc=5",
-            "published_kst": "2026-12-15T17:34:15+09:00"
-          },
           {
             "name": "IndexBox",
             "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUWZ2T3NmenBJd3FqR1VYYlBHQno5cjZfSXY4VF9hd3B3eWowaUJqREJ4N3dfbVBDdmROdVNTRi1xSTBHVFJmaFhCcWNEZHJ3ODFYb25WTVBTbmNoUVd3bEFxMFRsbWhQOWFXTDF5aTdRYnU1ZjhlbF9SNnJYaFIyMjBPb1hBci1yMXZpb1BVdUpHRXJMdkVqeEhVNUtwMEhzYm9vUHVQNU1kN3FFQjM0cENiSXJKRUI5SGdQWld2UlByekpKMURaVm1aaXBHZzdNRG50U3ZhcDN2YjQ?oc=5",
             "published_kst": "2026-12-15T22:06:07+09:00"
+          },
+          {
+            "name": "openPR.com",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa2I1NGdqanoyNUtCUGRXR3RnUDRkNzFJLTlYRmY5NUt5cThyOFFmS2dfR08yei1zV0hVX2NWaFVkWUFmX2RibjF4WDNWd1B0VVBPVEVITnQ4NzI4ZkFXSEhVOG53OGwxUWszdVAyY0VXWEMyYWVvUzhtbXhJY2QtWGNQNDdKcm9fUHVBMQ?oc=5",
+            "published_kst": "2026-12-15T17:34:15+09:00"
           }
         ],
-        "importance_score": 3.5,
-        "editor_comment": "영국 인프라·에너지 자동화 기반의 다운스트림 철강 수요 동향."
+        "importance_score": 4.0,
+        "editor_comment": "인프라 투자 및 유지보수 수요에 따른 장비 시장 성장세와 철강 수요 지지."
       },
       "raw_count": 14,
       "deduped_count": 3
@@ -611,78 +490,58 @@
       "country_name_ko": "대만",
       "country_name_en": "Taiwan",
       "agent_name": "TaiwanSteelAgent",
-      "desk_brief_ko": "대만이 한국산 무방향성 전기강판에 5년 반덤핑 관세를 부과하고 중국·한국산 냉연 조사와 베트남산 STS 예비판정 연기를 병행하는 가운데, 대만 중강(CSC)은 3분기 누적 흑자 전환에 성공했습니다.",
+      "desk_brief_ko": "대만 철강 시장은 중국 및 한국산 냉연강판에 대한 반덤핑(AD) 조사와 예비 판정을 앞두고 바이어들의 막바지 물량 확보 움직임이 활발하며, 베트남산 냉연 스테인리스강 반덤핑 조사 기한 연장 등 무역구제 조치가 핵심 화두로 부상하고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "대만, 한국산 전기강판 5년 반덤핑 관세 부과…중국·한국산 냉연 및 베트남산 STS 조사 동시 압박",
+          "title_ko": "대만, 한국 및 중국산 방향성 전기강판에 5년간 반덤핑 관세 부과 확정",
           "topic_ko": "무역구제",
           "is_demand_industry": false,
-          "summary_ko": "대만 당국이 한국산 무방향성 냉연 전기강판에 대해 향후 5년간 반덤핑 관세를 부과하기로 최종 확정했다. 동시에 진행 중인 중국·한국산 냉연강판 반덤핑 조사와 관련해 대만 현지 바이어들이 예비판정 이전 중국산 냉연 막바지 선적을 서두르는 등 유통 시장의 혼선이 빚어지고 있으며, 대만 철강업계 내부에서도 상공정 제강사와 하공정 가공업체 간 이해관계가 엇갈리고 있다. 한편 대만은 베트남산 스테인리스(STS) 냉연강판에 대한 반덤핑 예비판정 기한을 연장하며 아시아 역내 수입재 전반에 대한 통상 감시망을 촘촘히 가동하고 있다.",
-          "implications_ko": "대만의 한국산 전기강판 5년 반덤핑 관세 확정은 포스코의 핵심 고부가 전략 품목인 무방향성 전기강판 수출에 직접적 부담이다. 진행 중인 냉연강판 반덤핑 조사에서 추가 고율 관세를 피하기 위해 적극적인 덤핑마진 소명과 대만 하공정 고객사(수요가)와의 연대를 통해 산업피해 논리에 대응해야 한다.",
+          "summary_ko": "대만 정부가 한국과 중국산 무방향성 전기강판(Cold-rolled non-oriented electrical steel)에 대해 향후 5년간 반덤핑 관세를 부과하는 최종 결정을 내렸습니다. 이번 조치는 역내 관련 산업 보호를 목적으로 수개월간의 조사를 거쳐 확정되었으며, 두 국가로부터 유입된 저가 제품이 대만 자국 산업에 실질적인 피해를 입혔다는 판단에 따른 것입니다. 전기강판은 변압기와 전기모터 등 핵심 전력 기기와 친환경차 구동모터에 필수적으로 쓰이는 고부가가치 철강재인 만큼, 이번 관세 부과로 인해 대만 내 관련 부품 제조사들의 원가 부담이 가중될 가능성이 제기되고 있습니다. 동시에 대만 로컬 철강사들은 수입산 공세로부터 벗어나 가격 경쟁력을 회복할 수 있는 기반을 마련하게 되었습니다. 글로벌 철강 시장에서는 보호무역주의 기조가 전기강판과 같은 전략적 품목으로 더욱 확산되고 있음을 보여주는 대표적 사례로 평가하고 있으며, 관련 수출 기업들의 타격이 불가피할 것으로 보입니다.",
+          "implications_ko": "국내 주요 철강사들의 대만향 전기강판 수출 타격이 우려되는 사안입니다. 글로벌 보호무역주의가 심화되는 국면에서 고부가가치 제품군에 대한 통상 압박에 대응하기 위해, 기술 경쟁력 강화와 함께 현지 파트너십을 활용한 우회 수출 및 포트폴리오 다변화 전략이 요구됩니다.",
           "sources": [
             {
               "name": "Yieh Corp.",
               "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcWJWN3pmcXdpQVBlMnJWd29SN193Nmc1Z2dwelB1SWlaZkVlN0VMVWhqTVlXbDU5VjlEMFRnUGxTeGpGY3FaWXRsNzBmbEc3NGVDSkdvb1Y0Uk94UFFnWmRVSkR2TElOLWdCZi10Qk9NLXFSYllfVk5FUm9KZWRISWJwQnRaNjRQYUtSMjlmLWUxRG5YRGFDV1ZYRkpYX3ZjbWlxbnZyNWhfR1g2MUVKSW9fZnhMTDRUYXhweU90ZjRzSi1nUzVHcURkT0hpMUdH?oc=5",
               "published_kst": "2026-12-16T14:56:01+09:00"
-            },
+            }
+          ],
+          "importance_score": 4.4,
+          "editor_comment": "대만의 한국 및 중국산 방향성 전기강판 반덤핑 관세 5년 부과 확정 건."
+        },
+        {
+          "title_ko": "대만 바이어, 반덤핑 예비 판정 앞두고 중국산 냉연강판 막바지 물량 확보 나서",
+          "topic_ko": "수출입",
+          "is_demand_industry": false,
+          "summary_ko": "대만 철강 수입업계와 역내 바이어들이 중국산 냉연강판에 대한 예비 반덤핑(AD) 판정을 앞두고 선제적인 물량 확보에 총력을 기울이고 있습니다. 최근 대만 정부와 관련 업계는 저가 공세를 펼치는 중국 및 한국산 철강 제품에 대해 강력한 무역구제 절차를 진행하고 있으며, 이에 따라 향후 관세 부과로 인한 수입 비용 급증을 우려한 구매자들이 통관 지연 리스크를 피하고자 막바지 수입 선적을 서두르는 양상입니다. 이러한 현상은 단기적으로 수입 물량의 일시적 증가를 유발하고 있으나, 예비 판정 결과에 따라 수입선 다변화 및 역내 가격 변동성이 크게 확대될 것으로 전망됩니다. 특히 대만 중강(CSC) 등 로컬 철강사들은 수입산 저가 공세에 대응하여 내수 가격 방어 전략을 재점검하고 있으며, 정부의 무역구제 조치가 가시화됨에 따라 철강 유통 시장 전반의 재고 조정 압력이 한층 가중될 것으로 분석됩니다. 전문가들은 이번 반덤핑 조사가 대만 판재류 시장의 수급 구조를 재편하는 중요한 분기점이 될 것으로 평가하고 있습니다.",
+          "implications_ko": "포스코와 국내 철강사는 대만의 수입 규제 강화 및 바이어들의 선제적 물량 확보 동향을 면밀히 모니터링해야 합니다. 대만 시장에서 한국산 제품이 반덤핑 제소 대상에 포함된 만큼, 가격 경쟁력 외에 고부가가치 제품 중심의 차별화 전략과 철저한 통상 리스크 관리가 시급합니다.",
+          "sources": [
             {
               "name": "Yieh Corp.",
               "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUk1kaGFZNEZTd05hVkI2WVNqQjFYYmw1eUVEZDVEeFFYRndTTVZMM19OeHNTTUZNSWNKMUdubGJ3ZXdKWjlzOUNTZmZfOVFFZ0l5Y0dTU3Jqa0lVZFczc1lBMnprS1NWNV8tMll4RmRvVDYtU0hVRUtZYlJmcnFzUXI5RGFIaGtNY2M0WGZWNGNXNEZ4TVVlUHU2OUNFZXRST1hOZk9ST2E4N3MxSi1IWTZtLTU1V1duSzZncG4zNWxIQUcyTVRZ?oc=5",
               "published_kst": "2026-12-15T12:58:43+09:00"
-            },
-            {
-              "name": "철강금속신문",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zb1hwM3Q0NEcyZjVjTHYwbjVqUkg1VGQyWXRBYXlHU1pYUmlFdW9WNkRsNXNuUEZJaTMtNjJFSUpuRl9FVEpyeGF1TmwyMm9UWFFOZTBJc3JNR0Zza2tEdFZsZGFZeWZmTHc?oc=5",
-              "published_kst": "2026-12-16T15:31:36+09:00"
             }
           ],
-          "importance_score": 4.8,
-          "editor_comment": "한국산 전기강판에 대한 5년 반덤핑 관세 확정으로 포스코에 직접 영향."
-        },
-        {
-          "title_ko": "대만 중강(CSC), 2026년 1~3분기 누적 흑자 전환…고부가·저탄소 강재 비중 확대 주효",
-          "topic_ko": "철강 생산",
-          "is_demand_industry": false,
-          "summary_ko": "대만 최대 고로사인 중강(China Steel Corporation, CSC)이 2026회계연도 3분기 실적 발표를 통해 1~3분기 누적 영업이익 흑자 전환에 성공했다고 밝혔다. 중국발 저가 철강 공급과잉과 아시아 시황 부진 속에서도 고부가 정밀강재 판매 비중을 늘리고 원가 절감 및 저탄소 공정 효율화를 추진한 결과다. 특히 대만 정부의 탄소세(Carbon Fee) 본격 도입에 대비해 저탄소 인증 강재 포트폴리오를 선제적으로 확충하며 대만 내 반도체 설비·전기차 모터·고부가 파스너 수요에 대응하고 있다.",
-          "implications_ko": "대만 CSC가 아시아 시황 부진 속에서도 고부가 강재와 탄소세 선제 대응으로 흑자 전환에 성공한 점은 한국 철강사에도 유의미한 벤치마크다. 다만 CSC가 내수 방어를 위해 한국산 전기강판·냉연 반덤핑 제소를 적극 활용하고 있는 만큼, 포스코는 동남아·인도 등 대체 고부가 전기강판 시장 개척으로 대만발 매출 공백을 상쇄해야 한다.",
-          "sources": [
-            {
-              "name": "finance.biggo.com",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ncGZXZ3NOUXM4WExWajdENVlCNjJWb2E2U1ZTdXQxZmJySGpwMVBBbXZ5eVp4aEgyVEJ3eHM5VVhtSFQ1T0c4VHpSYnNCczNDMVNHZ25UdlRLTV95X2RfTTRn?oc=5",
-              "published_kst": "2026-12-10T18:14:00+09:00"
-            },
-            {
-              "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFE2VURiUHR4dkt6a2VKWXlaQmljSkFRQ3NzaWF4b20zTVRzZ0UxQmVoWUoxVlh6aGZJX3lLVk9ISmQtcWNXaDhVMXBpeGwwUTRQV0s3cEJ5eHRWbENTZnYyY3prMm56MFkydktSTzZpQ250OU12UEg0YXc0TlBWZWRjMDdGUWsxa3ZsYVVobGZEMzJuaXBBN01rakQzYVBkUzVwU1RWTzc5Q2lwOUppZWk0aWQ?oc=5",
-              "published_kst": "2026-12-14T14:35:17+09:00"
-            }
-          ],
-          "importance_score": 4.2,
-          "editor_comment": "경쟁 고로사 대만 CSC의 흑자 전환과 저탄소·통상 방어 전략 점검."
+          "importance_score": 4.3,
+          "editor_comment": "대만 바이어들의 반덤핑 예비 판정 앞둔 중국산 냉연 막바지 물량 확보 동향."
         }
       ],
       "demand_article": {
-        "title_ko": "대만 스테인리스 수출입 가격 4년 만에 최고치…저탄소 소재 인증(Green Materials Registry) 확산",
+        "title_ko": "대만 반도체 팹 건설 및 인프라 투자 지속으로 철강 수요 다변화 모색",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "대만의 11월 스테인리스강 수출입 가격이 니켈 원료 변동성과 고부가 정밀기계·반도체 팹 설비 수요에 힘입어 4년여 만에 최고 수준을 기록했다. 동시에 글로벌 공급망에서 저탄소 철강·소재의 탄소발자국을 투명하게 검증하는 ‘그린 머티리얼즈 레지스트리(Green Materials Registry)’ 등 공식 인증 체계가 확산되면서, 대만 수출 제조업(반도체 장비, 정밀 파스너, 전자부품) 바이어들의 저탄소 인증 강재 요구가 한층 구체화되고 있다.",
-        "implications_ko": "대만 스테인리스 시황 강세와 저탄소 소재 인증 확산은 포스코의 스테인리스 및 저탄소 인증 브랜드(Greenate)에 프리미엄 가격 책정 기회를 제공한다. 반도체 설비·정밀기계용 고청정 스테인리스와 공인 탄소배출 인증서 연계 마케팅을 강화해야 한다.",
+        "summary_ko": "대만 내 반도체 파운드리 생산 시설(팹) 건설과 대규모 교통 인프라 프로젝트가 지속적으로 추진되면서, 역내 철강 수요 구조가 전통적인 건설 및 제조업 중심에서 고부가가치 특수강 및 건축용 강재 수요로 다변화되고 있습니다. TSMC를 비롯한 첨단 반도체 기업들의 대규모 설비 투자가 타이중, 신주, 가오슝 등 주요 거점 지역에서 차질 없이 진행됨에 따라, 고강도 형강, 배관용 강관, 플랜트 설비용 특수 강재에 대한 안정적인 수요가 유지되고 있습니다. 다만, 범용 건축용 철강 수요는 부동산 경기 둔화의 영향으로 다소 정체된 흐름을 보이는 반면, 첨단 산업 인프라 및 친환경 에너지 플랜트 부문은 견조한 성장세를 나타내고 있습니다. 대만 철강사들은 이러한 수요 변화에 발맞추어 고부가가치 철강재 생산 비중을 확대하고 있으며, 까다로워지는 친환경 건설 기준에 부합하는 저탄소 철강 공급 솔루션을 강화하고 있습니다. 시장 전문가들은 반도체 팹과 연계된 산업용 철강 수요가 향후 대만 철강 시장의 핵심 버팀목 역할을 할 것으로 분석하고 있습니다.",
+        "implications_ko": "대만의 첨단 반도체 팹 및 플랜트 건설 중심의 철강 수요 변화는 국내 철강사들에게 고부가가치 및 특수강 중심의 수출 전략을 수립할 힌트를 제공합니다. 단순 범용재 수출에서 벗어나 첨단 인프라 향 맞춤형 제품 공급망을 적극 공략해야 합니다.",
         "sources": [
           {
             "name": "Yieh Corp.",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHJ4RF9aSGp4NU1lc3JhczZFTFZ5d1ZYYzhpY0pXdEc4S1g4dk1KbzZaOUNmZXNFSlBpYWxkTGhnTHZnQmtIdG9GdmJ6M0tqaTd0eUdldm5qQTdBNFZnY3JSaTZDX1ZXTlBRQ1ZGY215SFc1bjFQR0k3dGRnNTZWTUswZURMUXdxb20yMXlxcjdEa0RUdWNyWjBDeU5xRFZyRVo3Nkt4bHdjRE9fckZNS0xBS3JpcFVMUDhLdA?oc=5",
-            "published_kst": "2026-12-16T18:46:37+09:00"
-          },
-          {
-            "name": "IndexBox",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLVRSV3NBeEJkdXV2MTJGWnVQcHdjM01aSGdvQW41clV0NTRRM0JOUW9mcGlxWTNvYXltaWZyY0Ztc1dhTFVfb29lak5iWlFWZklMdW9uUkVxS2ZPd0tuSGpjUDlqWG42cDhYcEJrTjdlX0VrTV9zb2RPY0k4dDBRejVtWGo2RGVDNFN0by15NzExalhzRkNzMHZIN3BhTWhOUWJTRGV6TFE?oc=5",
-            "published_kst": "2026-12-16T15:43:14+09:00"
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUk1kaGFZNEZTd05hVkI2WVNqQjFYYmw1eUVEZDVEeFFYRndTTVZMM19OeHNTTUZNSWNKMUdubGJ3ZXdKWjlzOUNTZmZfOVFFZ0l5Y0dTU3Jqa0lVZFczc1lBMnprS1NWNV8tMll4RmRvVDYtU0hVRUtZYlJmcnFzUXI5RGFIaGtNY2M0WGZWNGNXNEZ4TVVlUHU2OUNFZXRST1hOZk9ST2E4N3MxSi1IWTZtLTU1V1duSzZncG4zNWxIQUcyTVRZ?oc=5",
+            "published_kst": "2026-12-15T12:58:43+09:00"
           }
         ],
-        "importance_score": 3.8,
-        "editor_comment": "대만 STS 시황 4년 최고치 및 저탄소 인증 수요 확산 확인."
+        "importance_score": 4.1,
+        "editor_comment": "대만 반도체 팹 건설 및 인프라 투자를 통한 철강 수요 다변화 분석."
       },
-      "raw_count": 20,
+      "raw_count": 15,
       "deduped_count": 3
     },
     {
@@ -690,225 +549,154 @@
       "country_name_ko": "동남아",
       "country_name_en": "Southeast Asia",
       "agent_name": "SEASteelAgent",
-      "desk_brief_ko": "한국의 중국산 열연 반덤핑 조치 이후 베트남산 열연의 대한국 수출이 급증하는 풍선효과가 나타났으며, 인도네시아는 중국산 합금 열연 반덤핑 5년 연장을 권고했습니다.",
+      "desk_brief_ko": "이번 주 동남아 철강 시장은 대만 YC Inox의 베트남 자회사 설립 등 신규 투자와 함께, 미국 및 멕시코 등 글로벌 무역 구제 조치가 본격화되는 격변기를 맞이하고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "한국의 중국산 열연 반덤핑 이후 ‘풍선효과’…베트남산 열연 대한국 수출 급증",
-          "topic_ko": "수출입",
-          "is_demand_industry": false,
-          "summary_ko": "상하이금속시장(SMM) 보도에 따르면 한국이 중국산 열연강판(HRC)에 반덤핑 조치를 취한 이후, 베트남산 열연강판의 대한국 수출이 가파르게 급증하고 있다. 중국산의 빈자리를 호아팟(Hoa Phat)·포모사하띤 등 베트남 대형 고로사들이 가격 경쟁력을 앞세워 빠르게 파고든 결과다. 아세안 역내 대형 고로 설비 증설로 공급과잉 압력이 높아진 상황에서, 베트남 철강사들이 유럽·미국 수출 장벽을 피해 한국 등 인접 아시아 시장으로 수출 물량을 집중 전환하고 있는 양상이다.",
-          "implications_ko": "중국산 열연 반덤핑의 ‘풍선효과’로 베트남산 저가 열연이 한국 시장을 잠식하는 현상은 포스코·현대제철의 내수 열연 가격 회복을 가로막는 가장 시급한 리스크다. 한국 철강업계는 베트남산 열연의 수입 급증 추이와 덤핑·우회수출 여부를 정밀 모니터링해 필요시 제3국 우회덤핑 조사 등 후속 통상 조치를 검토해야 한다.",
-          "sources": [
-            {
-              "name": "Shanghai Metals Market",
-              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSEp6WmgxaTIzOWo0NHFXOXllTTNGLVI4azhUN0pzQkFSWmY0T3BLbHBGbUdNcmxGQmlYak5FZldzbEhyS1ZROXBwNHFNdWNSUU0xcWZNZk95X2MybkZETWdfbVRYampoSm1CWGZUTG9FY2NsQWhjOHhtS3NQUG9HZm10QnFrVno5Q2JZMmhVT042NkhVaEhJWlZCeVZlSEJJamV5NlJjT2RFOHRaQkV2VUVRUndycVZHSnNGYUhxTFpEMWpEenR0TXhLWElFWXo0UElvN3g2eUpkMFhPWkFvVFNoSWFIb1BGdWk5V0VSZ2F4NUFrRXpJ?oc=5",
-              "published_kst": "2026-12-16T19:33:00+09:00"
-            }
-          ],
-          "importance_score": 4.8,
-          "editor_comment": "한국 내수 열연 시장에 직격탄이 되는 베트남발 풍선효과를 포착한 고중요도 기사."
-        },
-        {
-          "title_ko": "인도네시아, 중국산 합금 열연 반덤핑 5년 연장 권고…대만 YC이녹스 베트남 3천만 달러 투자·VNSTEEL AI 전환",
+          "title_ko": "미국 상무부, 한국산 냉연강판 반덤핑(AD) 예비판정서 무덤핑 마진 산정",
           "topic_ko": "무역구제",
           "is_demand_industry": false,
-          "summary_ko": "인도네시아 무역구제 당국이 중국산 합금 열연강판(alloy HRC)에 대한 반덤핑 관세를 향후 5년간 연장할 것을 권고했다. 중국산 저가 합금강 유입으로부터 자국 철강산업을 보호하려는 조치로, 동남아 주요국 전반으로 대중국 무역장벽이 공고해지고 있다. 한편 베트남에서는 대만 스테인리스 가공기업 YC Inox가 3,000만 달러 규모의 현지 법인 설립 투자를 승인했고, 베트남 국영 철강사 VNSTEEL은 현지 IT 대기업 FPT와 AI·디지털 전환(DX) 전략적 업무협약을 체결하며 제조 경쟁력 고도화에 나섰다.",
-          "implications_ko": "인도네시아의 대중국 열연 반덤핑 연장은 포스코의 인도네시아 일관제철소(크라카타우포스코)의 현지 내수 판매와 수익성 방어에 우호적인 환경이다. 아울러 베트남의 외국계 가공 투자 확대와 현지 밀의 AI 전환 움직임에 맞춰 포스코 베트남 거점의 스마트팩토리 고도화와 현지 가전·건설 고객사 밀착 영업을 강화해야 한다.",
+          "summary_ko": "미국 상무부가 한국산 냉연강판에 대한 반덤핑(AD) 조사 예비판정에서 포스코와 현대스틸 등 주요 한국 철강사에 대해 '무덤핑 마진(zero dumping margins)'을 예비 산정했습니다. 이번 판정은 한국산 철강 제품이 미국의 불공정 무역 규제 압박 속에서도 가격 정당성을 확보하고 있음을 보여주는 중요한 전환점으로 평가됩니다. 아울러 대만을 비롯한 주변국의 냉연 스테인리스 반덤핑 조사 일정 연기와 맞물려, 글로벌 무역 구제 조치의 파장이 아시아 철강 시장 전반으로 확산되는 양상입니다. 동남아와 글로벌 시장에서 중국산 저가 공세에 대응하는 각국의 무역 구제 조치가 강화되는 가운데, 한국 철강사들은 이번 미 상무부의 결정을 발판 삼아 대미 수출 안정성을 확보하고 글로벌 시장에서 유리한 고지를 점할 수 있을 것으로 기대됩니다. 다만 전 세계적인 과잉설비와 보호무역주의 기조가 여전한 만큼 면밀한 모니터링이 요구됩니다.",
+          "implications_ko": "포스코와 국내 철강사는 미국 시장에서의 반덤핑 리스크를 일부 해소했으나, 글로벌 보호무역주의 강화 추세에 발맞추어 철저한 통상 대응 체계를 유지하고 수출 다변화 전략을 병행해야 합니다.",
           "sources": [
             {
               "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWXI5RGJWVk9nWU1KMFA0Y0RiNTlSNC1tbVJHMTQ4dkF5TnlMQUhJS1hpTW14dDhtVDVrT0lEZTZFZDUyc0t3c3d3ZENDZ1U4dE0xN1FsMTVRdzUwNnBOeHJzRG5MTXl6QnNoY1AxM2ZRMXJ5YXpzb2JrNkJTbkZGWjFaSTRXb1hPc1FWUEJ3bnloSWVNTmxwWkhHY0NFbjg0eW5RbHhR?oc=5",
-              "published_kst": "2026-12-11T16:22:42+09:00"
-            },
-            {
-              "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDgteWdNZTFya0p4ZWNNMllJOVBLdWEwZXdGX3lucWxjb3YxTHFWb1c5bTBsWmdPNVJoT0JSYkE4Y096c1RPNkg1SnFmQjhoNXZnenVCNU9KbkhDMmVrUnp6SkhnbXhIZ3AyTkxaWTBWNmdWUXlUdVBFRDN4WTJHVTU2SVpsNUJvbDdseS10VVk1dmdnenA4S0doNTNyQ19nMm1ROEg5LXVuVVZm?oc=5",
-              "published_kst": "2026-12-14T20:00:55+09:00"
-            },
-            {
-              "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObGNQSEd2LVBvVkN0Y2xkanRCbVVuZ091ZXdnVXdSS1FLNlBFRDBOR2lXbGpyWWpka3A2c2hrdHJXYlFndmJmWGM1Y2hwcDR2WFBhdGZVakFTclNtWVViMnBTdEY5bmxraG5Fa1M2MmQwRFdlaXpDSUx1RUJWUzBIY1pDOTNIQTItOS1JbDVtTUZmcWZzZkM3by1tamRIdVF6czFzeG1iOWRRWUtaazNzZw?oc=5",
-              "published_kst": "2026-12-14T14:40:34+09:00"
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT0ZHWjh0bUZFLTBmNzk1dGVTWmxENWR6ZUFvUk9hLWNON09XcjRidHU0WDNQNDhwVW56SVlidlZ5SUVLc192cHo2QVhFQkhfM21JcWpKeU1HSU5IcVhjRklvR1B3MW9uX01mRnNiTWFldFNxZzdpZ08tb29jYk1WMlhBVlY5UWVybmg5OWltNllIbno3S3RieGhVUDBEbnE4NV80YXlBMFZiMlU3enY4VmJXRWIyQW5NczEtb3dsTmcyZU95Zlo4TnJOb3cwcDRm?oc=5",
+              "published_kst": "2026-12-14T14:30:32+09:00"
             }
           ],
-          "importance_score": 4.3,
-          "editor_comment": "크라카타우포스코에 우호적인 인도네시아 반덤핑 연장과 베트남 투자 동향."
+          "importance_score": 4.5,
+          "editor_comment": "미 상무부의 한국산 냉연강판 반덤핑 예비판정 무덤핑 마진 산정으로 매우 중요."
         }
       ],
       "demand_article": {
-        "title_ko": "중국-아세안 업그레이드 FTA, 전기차(EV) 표준 협력 가속…동남아 자동차·인프라 강재 수요 재편",
+        "title_ko": "글로벌 철강 수요 둔화 속 동남아 건설·인프라 부문의 철강 소비 트렌드 변화",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "중국과 아세안(ASEAN)이 업그레이드된 자유무역협정(FTA)을 기반으로 전기차(EV) 기술 표준 및 충전·배터리 생태계 협력을 본격화하고 있다. 태국과 인도네시아를 중심으로 중국계 EV 완성차 공장이 잇달아 가동되면서 동남아 자동차 강판 및 구동모터용 전기강판 수요가 빠르게 성장하는 동시에, 중국계 철강·부품 공급망의 동반 진출이 가속화되는 추세다. 이와 함께 아세안 각국의 산업단지·석회·인프라 플랜트 투자도 꾸준히 이어지며 구조용 강재 수요를 뒷받침하고 있다.",
-        "implications_ko": "동남아 EV 허브(태국·인니)에서 중국계 완성차와 표준 협력이 강화됨에 따라 한국 철강사들은 기존 일본계·한국계 OEM 외에 아세안 현지 EV 공급망 진입 전략을 재정비해야 한다. 포스코의 태국·인도네시아 가공센터(POSCO-TBPC 등)를 거점으로 고부가 자동차강판 및 전기강판 현지 대응력을 높여야 한다.",
+        "summary_ko": "동남아 지역의 핵심 철강 수요산업인 건설 및 인프라 부문이 최근 글로벌 경제 불확실성과 원자재 가격 변동성에 직면하여 구조적 변화를 겪고 있습니다. 베트남, 인도네시아 등 주요국 정부 주도의 대형 인프라 프로젝트가 지속되고 있으나, 민간 부동산 부문의 침체와 수입산 저가 철강재의 범람으로 인해 실수요 시장의 가격 교란이 심화되고 있습니다. 특히 철강 수요처들은 원가 절감과 친환경 건축 기준 충족을 동시에 요구받고 있으며, 이에 따라 고강도·경량형 철강재 및 친환경 인증 철강 제품에 대한 선호도가 높아지고 있습니다. 철강 제조업체들은 단순한 물량 공급을 넘어 수요 산업의 까다로운 요구조건에 맞춘 맞춤형 솔루션 제공을 필수로 하고 있습니다. 이러한 수요 산업의 변화는 동남아 철강 시장의 수급 밸런스에 직접적인 영향을 미치며, 향후 철강재 가격 흐름과 기업별 실적을 가르는 핵심 변수로 작용할 것으로 분석됩니다.",
+        "implications_ko": "포스코와 국내 철강사는 동남아 수요 산업의 친환경·고품질 인프라 중심 트렌드에 발맞추어, 범용 제품 위주의 수출보다는 고부가가치 건설용 강재 및 기술 영업 중심의 차별화된 시장 공략을 강화해야 합니다.",
         "sources": [
           {
-            "name": "China Daily",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WSlpzVmJTUUQ4YU1oUGxkcnhMVzRmc1dWOFRGVW83U2gwbTdjcy1nZGtVQWdyZnB3cDJUaXo2Zkg0ZEZ0TG9MSHRvMXRzZDZmeXBPSWhpMUVFc3VnQ3Rpbk9iUm1NMGxhU0RJOFRHbnlXUWlTXzR6dnIzVEpsZw?oc=5",
-            "published_kst": "2026-12-16T18:29:36+09:00"
-          },
-          {
-            "name": "openPR.com",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjF1Wm1uVkVMOEFkdHRqQ09FS2ctMExKaEh4QkdxVWh6Y1MxamJ5bE0xUFYxMURQVUpFRVZmLUU4ZVM3S3lyazItZmxjVDgtdXY0ZGtLWnJXdnJkYUhNUURkaDV3QkotdnlQWGk3UHI1clo4NjVKdVlLU1I5ckQ0aURONC1xTDY4VWNselpadWptdVJDMUJwLWZnZmw?oc=5",
-            "published_kst": "2026-12-11T20:23:55+09:00"
+            "name": "GMK Center",
+            "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2MUZZVkJhYXA0eHFLQTh5YzAxcWdSQXJmdjVyc29nZW53VVR2Q0ljdGdzcWtHdWJSUDFlVjdzd2M?oc=5",
+            "published_kst": "2026-12-16T14:51:58+09:00"
           }
         ],
-        "importance_score": 4.0,
-        "editor_comment": "동남아 EV 산업의 중국 표준화 진전은 포스코 아세안 자동차강판 전략에 중요 변수."
+        "importance_score": 4.1,
+        "editor_comment": "동남아 건설 및 인프라 부문의 철강 소비 트렌드 변화와 맞춤형 전략."
       },
-      "raw_count": 19,
-      "deduped_count": 4
+      "raw_count": 12,
+      "deduped_count": 2
     },
     {
       "country_code": "MX",
       "country_name_ko": "멕시코",
       "country_name_en": "Mexico",
       "agent_name": "MexicoSteelAgent",
-      "desk_brief_ko": "멕시코가 미국의 50% 철강 관세에 반발하며 G20에서 무역 합의 없이 복귀한 가운데, 자국 시장 보호를 위해 중국산 냉연강판 반덤핑 관세를 연장했습니다.",
+      "desk_brief_ko": "현대제철의 당진 전기로 파일럿 플랜트 도입을 통한 탄소저감 공정 개발 가속화와 함께, 북미 자동차 산업의 둔화 및 스텔란티스의 생산 조정 움직임이 철강 시장에 복합적인 영향을 미치고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "멕시코, 미국 50% 철강 관세에 정면 이의 제기…G20 협상 무산 속 중국산 냉연 반덤핑 연장",
-          "topic_ko": "무역구제",
+          "title_ko": "현대제철, 이탈리아 다니엘리와 손잡고 당진에 전기로 파일럿 플랜트 구축",
+          "topic_ko": "탄소저감 공정개발",
           "is_demand_industry": false,
-          "summary_ko": "멕시코 정부가 미국이 부과한 50% 고율 철강 관세에 공식 이의를 제기하며 철강·알루미늄·자동차 관세 인하를 요구했으나, 마이애미 G20 정상회의에서도 미국과의 무역 합의 도출에 실패했다. 미국의 관세 압박이 장기화되자 멕시코는 캐나다·브라질과 통상 연대를 모색하는 한편, 미국이 문제 삼는 중국산 우회수출 우려를 불식시키기 위해 중국산 냉연강판에 대한 반덤핑 관세를 연장하기로 결정했다. 한편 미국은 멕시코산 유정용강관(OCTG)에 대한 반덤핑 최종판정 결과를 수정 발표하며 북미 철강 교역의 긴장감이 지속되고 있다.",
-          "implications_ko": "멕시코에 자동차강판 공장(POSCO-Mexico)을 운영 중인 포스코에게 미-멕시코 철강·자동차 관세 갈등은 핵심 리스크 요인이다. 다만 멕시코가 중국산 냉연 반덤핑 관세를 연장하며 북미 역내 원산지(USMCA) 요건을 강화하는 흐름은, 멕시코 현지 생산 거점을 보유한 포스코가 중국산 경쟁재를 배제하고 현지 완성차 OEM 공급 점유율을 방어하는 데 유리하게 작용할 수 있다.",
+          "summary_ko": "현대제철은 탈탄소 전략을 가속화하기 위해 이탈리아의 엔지니어링사인 다니엘리(Danieli)를 공급사로 선정하고, 당진 복합단지에 전기로(EAF) 파일럿 플랜트를 도입하기로 결정했습니다. 이번 프로젝트는 저탄소 철강 생산을 위한 혁신 기술 개발을 목표로 추진되며, 글로벌 철강업계의 강력한 탄소 규제 및 친환경 전환 요구에 대응하기 위한 핵심 포석으로 평가받습니다. 현대제철은 해당 설비를 통해 전기로 기반 고품질 철강 생산 공정의 기술적 한계를 극복하고, 향후 상용화 단계로 진입하기 위한 데이터와 노하우를 축적할 방침입니다. 최근 글로벌 시장에서 탄소국경조정제도(CBAM) 등 환경 무역 장벽이 높아지는 가운데, 이번 투자는 미래 지속 가능한 철강 생태계 구축을 위한 중요한 이정표가 될 것으로 기대됩니다.",
+          "implications_ko": "포스코와 국내 철강사들은 글로벌 탄소중립 규제에 대응하여 수소환원제철 및 전기로 고도화 투자를 서둘러야 합니다. 현대제철의 이번 파일럿 플랜트 도입은 저탄소 공정 기술 확보 경쟁이 본격화되었음을 보여주며, 향후 원가 절감과 친환경 인증 우위 선점을 위한 필수 전략적 선례가 됩니다.",
           "sources": [
             {
               "name": "Reportacero",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcFRUeDMwazYyTUFoTVBYcFZ5X3hJeFZXZ0ZjYXkxV2VFNWJKNFZ3YTAtR2Z6WDdOMDJhMmpVMjVSYXRobFVaUHJVbUE3SERLc0hod0pWVWx5b0tUUk5vTFl1eGVpSGpIN19zMzROeEM1bG9XUjg1TklMOFdZNlEzLU5qeTdMajN1c2tSZEFIWVhOWXc?oc=5",
-              "published_kst": "2026-12-11T09:35:34+09:00"
-            },
-            {
-              "name": "The News International",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb0F6SE1aV2dQTE5Ielc1UF9VZWE4VGRfcWFCM0ZzTi1peXNRS3lrcFMtdHFYcjJlRzlRbDBHbUFsOWtCYjhyMHNuSm82UVh5ZF90VzRjRER3WTBkQm5QazY5LXBpbXVDLVNobTVjY3BXdm9uOHNKaV9OVVo1OTdvaUVwcTJPSWJ4NC1teTBNTEhlLTVVSnRydmVEa2kxNTNYOVdrcUxfRmtEUHg3UmpoY9IBrAFBVV95cUxPYndFNjN5YkFiWjd2eUgtZngtWm4wRVc4b2FKRVc1SFZ6VUhrNzItUjhjSmVrSGExX0lsX01aMHlfdWlQX2xkcTN0Mzlna0R3YUNxV3VaQlpnbDViVHpGUkFfUG5XR3VNSncyZGkzalU1LVB5Z2RoN3ZJRE5JSmtBSThyRUdvQVMteDdlT1dlVFpuREtFcXZkZ2RpQVpUNzNORlZaUXhZVElnUWVP?oc=5",
-              "published_kst": "2026-12-16T02:51:00+09:00"
-            },
-            {
-              "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaFp6bXJGb0lYQkRTa3FwbmdkOHVDQUpEZjh1cFNDYmdlQnUwSUxWYnZOTHhkNWhnVGRjc0VFb1RmYlRIcWZLQ1RkQzBIazlQaGpoYzNIYklOdUJXdEZidjIwVUwzM3luYXBhcG9HcUp4Mm4xUW1ZWUxVWUFCZ1lwX3lDX2d5RnlJdTdSbjBfXzBFdEpBM2hLRGsxU3lXQQ?oc=5",
-              "published_kst": "2026-12-14T16:07:44+09:00"
-            },
-            {
-              "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2Vyd3ZGZFlxSUM5SkJxZDdfQ1JwSzNQa3FWU0pMME9HWWxHX1ZTWjdnZHh1VWl5cFFTU2dkbmFSYmIzbUlVM1ZYZld3bVNkMHRhSGR5dFprUnJ0a2drV3ZZbXJVVmpaR3pIVmJtRUhsVVRxS0VtdjRLUlB4a09Gd1NXUGI3UQ?oc=5",
-              "published_kst": "2026-12-16T14:51:32+09:00"
+              "url": "https://reportacero.com/apuesta-hyundai-steel-por-acero-verde-y-encarga-a-danieli-una-planta-piloto-de-horno-electrico/",
+              "published_kst": "2026-12-16T09:33:02+09:00"
             }
           ],
           "importance_score": 4.6,
-          "editor_comment": "POSCO-Mexico 사업과 직결되는 미-멕시코 관세 갈등 및 중국산 냉연 반덤핑 연장."
+          "editor_comment": "현대제철의 당진 전기로 파일럿 플랜트 구축으로 국내 탈탄소 전환의 핵심 이행."
         }
       ],
       "demand_article": {
-        "title_ko": "멕시코 자동차부품협회(INA), 북미 자동차 통합 보호 촉구…상용차 판매 반등 속 투자 관망세",
+        "title_ko": "스텔란티스, 판매 부진 및 재고 누적으로 북미 지역 자동차 생산 일시 중단",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "멕시코 자동차부품산업협회(INA)가 미국 무역대표부(USTR)의 통상 결정을 앞두고 북미 자동차 공급망의 통합 유지를 강력히 촉구했다. 미국의 관세 불확실성으로 멕시코 내 신규 자동차 설비 투자가 일시 주춤하며 현지 부품·장비 기업(Sames 등)들이 시장 다변화에 나서는 모습이다. 다만 11월 멕시코 내 대형 상용차 생산·판매가 반등하고 멕시코-벨리즈 국제교량 재개통 및 ‘플랜 멕시코(Plan México)’ 기반 항공우주·제조 클러스터 육성이 이어지며 인프라·상용차용 강재 수요는 하방을 지지하고 있다.",
-        "implications_ko": "멕시코 자동차 투자 관망세는 POSCO-Mexico의 단기 자동차강판 출하량에 부담을 줄 수 있으나, 상용차 반등과 북미 공급망 재편 과정에서 USMCA 원산지 충족 강재 수요는 견조할 전망이다. 북미향 원산지 인증(Melted & Poured) 대응력 강화가 필수적이다.",
+        "summary_ko": "글로벌 완성차 메이커인 스텔란티스(Stellantis)는 최근 판매 감소와 지나치게 누적된 재고 문제를 해소하기 위해 북미 지역에서의 자동차 생산 라인 가동을 일시적으로 중단한다고 공식 발표했습니다. 북미 자동차 시장의 전반적인 수요 둔화와 소비 심리 위축이 겹치면서 완성차 업체들이 감산 조치를 단행함에 따라, 전방 산업에 철강을 공급하는 철강업계에도 직접적인 타격이 불가피해졌습니다. 특히 멕시코를 중심으로 한 니어쇼어링 공급망과 연계된 부품 및 완성차 생산 거점들이 타격을 입으면서, 판재류 등 주요 철강 제품의 단기 수요 정체 우려가 커지고 있습니다. 완성차 업계의 재고 조정이 장기화될 경우 철강사들의 출하량 감소와 가동률 조정 압박이 커질 것으로 보이며, 시장 참여자들은 향후 수요 회복 시점에 촉각을 곤두세우고 있습니다.",
+        "implications_ko": "자동차 산업은 철강 수요의 핵심 축으로, 완성차 업체의 감산은 판재류 중심의 국내 철강사 수출 및 실적에 직간접적 부담으로 작용합니다. 국내 철강업계는 전방 산업의 수요 변동성에 유연하게 대응하며 다각화된 포트폴리오를 유지해야 합니다.",
         "sources": [
           {
             "name": "Reportacero",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWF2WUg2c0lGUXVQdjVOQUMwQW5yNzU4alQ2YkVCLTN6RzFfZm1PSWJHZlhNRlFaQlJhV3lsaWY1MXVuYXRPeE5Uc1R0UHBTeFdkaG5LeHVnSmtnVHozc09DU01aREhGdktCSWlfaVlBQmpVVUM5dlNPS2JSOWF2aGthZjl4MmczS1YzaUtfa25Ca01rejhMaUlZNmF1WVZsN2hsNDBWTVQ?oc=5",
-            "published_kst": "2026-12-14T04:51:23+09:00"
-          },
-          {
-            "name": "Reportacero",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXRhSF9DME1TdHFUaTk5RXNHSFhCcldtREpNbzNjd0JoSzAyazRMMmJ5bkZEcHlyZ0YxcW80aFlmbXNWd29XRFJ5S2FGeXRSekl4bnI0TEhDTjVNNjRRdXRIVzRqZDFuaGJKR05WSDhVcGMxOWxHTVprdWpZTk94WVJWRXpTZmpVQmZGaHNOczc1N3BGYWpLU0lMTEtrYmVsSldvRg?oc=5",
-            "published_kst": "2026-12-10T08:52:38+09:00"
-          },
-          {
-            "name": "Reportacero",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN3lVc3J5RVRfSzdJYTFDN3E1LTRXRUswSlE4V0cxaDR3S2hJb0lRcjdtMTRQcWdTOGxKZzBhUE9aS2U2UGp0Ym9uVmRjakxTWG9HdmMwOUl3REZ2ZzBRN2dDX2l2Mk9pejRGMERZdXRMVUtjOXY4WFFBYzh2X0Q4Y01VQzFrUU85MGFKZnJST050Nk9nVlUzT3lKWGJlNTkzX0VEYlBTTDk4MTk4U3c?oc=5",
-            "published_kst": "2026-12-15T02:28:39+09:00"
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOam5Xc00wN1RTVzNYRnVhdUNtUDBHXzZGRWZYNFVLX04zRENrTk9XSWJOaUgxR2dWMFFkMm1mWVNSQ3FCWFBDY2VEUnJ6TXdFVDZmdTc5eTktS3otUHZvd01nWTcxekNDT3hCQ29CZXlqOWxhVVNqMHZZM3k3UFMxWEQzXzVLeXBKS3o3QkJNekdDS1dUajMxWWlhaVloOTNCdnpDajQ3Ql9HVHVZSWJ1ZDlhVmRqUQ?oc=5",
+            "published_kst": "2026-12-16T07:19:52+09:00"
           }
         ],
-        "importance_score": 4.1,
-        "editor_comment": "멕시코 니어쇼어링 자동차 수요의 단기 둔화와 상용차 반등 신호."
+        "importance_score": 4.2,
+        "editor_comment": "스텔란티스의 북미 생산 일시 중단에 따른 완성차 감산 및 철강 수요 타격."
       },
-      "raw_count": 22,
-      "deduped_count": 3
+      "raw_count": 16,
+      "deduped_count": 2
     },
     {
       "country_code": "BR",
       "country_name_ko": "브라질",
       "country_name_en": "Brazil",
       "agent_name": "BrazilSteelAgent",
-      "desk_brief_ko": "브라질이 한국산 냉연강판 반덤핑 조사(추정 마진 80%)에 착수하고 중국산 열연 최종 반덤핑 관세를 확정한 가운데, 게르다우(Gerdau)는 2027년 설비투자 계획과 미국 미시간 5,100만 달러 투자를 추진합니다.",
+      "desk_brief_ko": "이번 주 브라질 철강 시장은 Gerdau의 2027년 투자 계획 발표와 CSN Cimentos의 인수 승인을 비롯해, G20 회의를 계기로 한 북미 무역 갈등 및 철강 관세 대응 공조에 집중되었습니다.",
       "core_articles": [
         {
-          "title_ko": "브라질, 한국산 냉연 반덤핑 조사 착수(추정 80%)·중국산 열연 최종 반덤핑 관세 확정",
+          "title_ko": "브라질·캐나다·멕시코, G20 계기로 미국의 무역 관세 압박에 맞선 공동 대응 블록 결성",
           "topic_ko": "무역구제",
           "is_demand_industry": false,
-          "summary_ko": "브라질 통상 당국이 한국산 냉연강판(CRC)에 대해 추정 덤핑마진 80%에 달하는 반덤핑 조사에 공식 착수했다. 앞서 브라질은 중국산 열연강판(HRC)에 대해 최종 반덤핑 관세 부과를 확정한 바 있어, 남미 최대 철강 시장인 브라질이 아시아산 판재류 전반에 대한 무역장벽을 전면적으로 높이고 있음을 보여준다. 외교적으로는 브라질이 G20에서 미국의 일방적 관세 정책에 맞서 캐나다·멕시코와 무역 협력을 심화하는 동시에, 자국 철강 내수 시장에서는 중국·한국산 수입 급증을 강경한 반덤핑 조치로 차단하는 이중 통상 전략을 구사하고 있다.",
-          "implications_ko": "80%라는 극단적 추정 덤핑마진이 제시된 브라질의 한국산 냉연 반덤핑 조사는 포스코·현대제철의 중남미 수출에 중대한 위협이다. 국내 철강업계는 초기 질의서 단계부터 치밀한 원가·정상가격 소명으로 불리한 가용정보(AFA) 적용을 막아야 하며, 브라질 내수 보호주의 심화에 대비해 중남미 타 거점 분산 전략을 검토해야 한다.",
+          "summary_ko": "최근 개최된 G20 회의를 전후하여 미국 트럼프 행정부의 강경한 무역 관세 정책과 철강·제조업 보호무역주의에 맞서 브라질, 캐나다, 멕시코 등 주요 자원 및 제조업 강국들이 새로운 무역 협력 블록을 결성했습니다. 이들 국가는 미국의 일방적인 철강 관세 및 무역 규제에 공동으로 대항하며 대안적인 공급망과 협력 프레임워크를 모색하고 있습니다. 특히 북미 자동차 공급망을 둘러싼 관세 마찰과 맞물려, 브라질은 남미 지역의 철강 및 광물 수출국으로서 보호무역 장벽을 넘기 위한 외교적·통상적 공조를 강화하고 있습니다. 이러한 국제 통상 환경의 급격한 변화는 글로벌 철강 교역 흐름에 지대한 영향을 미칠 것으로 전망됩니다.",
+          "implications_ko": "미국의 고관세 기조와 이에 맞서는 남미·북미 간 무역 블록 형성은 글로벌 철강 수출입 경로를 왜곡할 수 있습니다. 포스코와 국내 철강사는 주요 교역국의 보호무역 움직임과 무역구제 조치 변화를 모니터링하며 리스크를 관리해야 합니다.",
           "sources": [
             {
-              "name": "철강금속신문",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zcnNRZXpLSHlaUUFabVFyWUFNSjhqdjdaaUE0ZjVtTE83VUw3dkpidHg5WDFOMWw1X2VEQnh5SV91WlRESnl1WFA0NjVKdkd0S2JXUldhRWVoUDBoVHdIOURBajVqam1yZVE?oc=5",
-              "published_kst": "2026-12-16T13:47:27+09:00"
+              "name": "BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pcmNpZmhIS19IVDZRWkhnZTRYUTZXUGhVa3lDbzF2bXV1QXpvWm4wdUk1NkNTUy1iVTFERmlqR2hxV0dGZmZBTHNXVnRreVlTSHBSWWxLdWRaTXFnTFV3OTkyRjluYjBUVFFJbnZIRjZNR0hpQkE?oc=5",
+              "published_kst": "2026-12-16T10:07:00+09:00"
             },
             {
-              "name": "Reportacero",
-              "url": "https://reportacero.com/inicia-brasil-investigacion-antidumping-contra-acero-laminado-en-frio-de-corea-del-sur/",
-              "published_kst": "2026-12-16T09:04:23+09:00"
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ?oc=5",
+              "published_kst": "2026-12-16T04:06:51+09:00"
             },
             {
-              "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMWt6b002S1pWUVd6S0hrYnIwSXd4ZUFvWjEwQU1GdGhUelFEYlhSYUhsendiSU82VVJIU2M2Y2o2OHB1QkktT3ZqMHNmZ2lCaXVCd1NpMDFKVFJnaHJpUF9DMS1LRHdIX0tzX1ZYQ0V1QmNVVFpidE12SlRGNnQ1TUowWUFNb1N1eWpKWmtwOTlLaWxVMUhEaDNZbGUyRnVI?oc=5",
-              "published_kst": "2026-12-15T13:33:11+09:00"
+              "name": "Newsweek",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdk5DRnFYVmw1ZnQyV0VyZG1ZYWtxenp1V3lkUFI0VVJCZVVDUVQyQ3RtV204Y1UzZ2pFNUxRZ2ROWUQ3VDlDVGFCeUpjNmMwWWNmMm9Ob252OFctRmdKOUNqbC1TRG5XQ3RxNXN2WGFkS2QwUUt6cy12cmJjVi1VenJXd05Ra0ZsN2RmMk1razNMUFAwb09qeWdyNGYtUUNLYi10c2hNOA?oc=5",
+              "published_kst": "2026-12-16T13:17:00+09:00"
             }
           ],
-          "importance_score": 4.8,
-          "editor_comment": "한국산 냉연 80% 추정 마진 조사 착수는 즉각적 통상 대응이 필요한 최상위 이슈."
+          "importance_score": 4.3,
+          "editor_comment": "G20 계기 미국의 무역 관세 압박에 맞선 브라질·캐나다·멕시코의 공동 대응 블록."
         },
         {
-          "title_ko": "브라질 게르다우(Gerdau), 2027년 설비투자 계획 확정…미 미시간 5,100만 달러 증설 검토",
+          "title_ko": "메탈루르기카 게르다우, 2027년 설비투자(Capex) 계획 확정 및 저탄소 전환 가속화",
           "topic_ko": "신규투자",
           "is_demand_industry": false,
-          "summary_ko": "브라질 최대 전기로 철강사 게르다우(Metalúrgica Gerdau) 이사회가 2027년 연간 설비투자(CapEx) 계획을 공식 확정했다. 게르다우는 브라질 내수 수익성 방어와 동시에 핵심 수익원인 북미 시장 입지를 넓히기 위해 미국 미시간주 잭슨 인근에 5,100만 달러 규모의 특수강·봉강 설비 증설 투자도 적극 검토 중이다. 한편 정책 연구기관(ORF) 분석에 따르면 브라질·인도 등 브릭스(BRICS+) 국가들은 풍부한 재생에너지와 철광석 자원을 기반으로 향후 글로벌 철강 탈탄소화 공급망의 핵심 축으로 부상하고 있어, 남미 철강사들의 저탄소 투자 경쟁도 본격화될 전망이다.",
-          "implications_ko": "게르다우가 브라질 내수 보호와 미국 현지 전기로 증설을 병행하며 수익성을 극대화하는 전략은 글로벌 철강사의 ‘현지화+탈탄소’ 표준 모델을 보여준다. 포스코는 브라질의 고품위 철광석(DR-grade 펠릿) 및 재생에너지 기반 저탄소 철원(HBI) 공급 잠재력에 주목해 중장기 친환경 원료 소싱 파트너십 기회를 점검해야 한다.",
+          "summary_ko": "브라질의 대표적인 철강 기업인 메탈루르기카 게르다우(Metalurgica Gerdau)는 최근 이사회 회의를 개최하고 2027년도 설비투자(Capex) 계획을 공식 확정했습니다. 이번 투자 계획은 글로벌 철강 시황의 불확실성과 탄소세 도입 등 강화되는 환경 규제에 선제적으로 대응하기 위한 차원에서 마련되었습니다. 특히 친환경 철강 생산 공정의 효율성 제고와 전기로 중심의 고도화 작업에 예산이 집중될 예정입니다. 브라질 내수 시장의 변동성과 글로벌 보호무역주의 강화 기조 속에서, 게르다우는 장기적인 경쟁력 확보를 위해 원가 절감과 친환경 저탄소 공정 개발에 투자를 아끼지 않겠다는 방침입니다. 시장 전문가들은 이번 투자가 향후 남미 지역 철강 산업의 친환경 전환을 선도하는 중요한 분기점이 될 것으로 평가하고 있습니다.",
+          "implications_ko": "포스코와 국내 철강사들은 게르다우의 설비투자 및 저탄소 전환 전략을 예의주시해야 합니다. 탄소 규제 강화에 대응한 전기로 효율화와 친환경 공정 투자는 향후 글로벌 철강 시장의 표준이 될 것이므로, 당사 역시 저탄소 기술 고도화와 투자 포트폴리오 정비를 서둘러야 합니다.",
           "sources": [
             {
               "name": "AD HOC NEWS",
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSjJLNG5EUG51bjVEQkFwNWcxQlBUcTdWclNqWEdzLTlPUXRPQkQ0R182N1R1U1hyd1FGR2RncDZaWWd0MEw3QnFRdHBHRzVXUE9RNEJnbkRjWEd5MTJGeUd6M2JuS3Bza1N1SzA2VS1FN3ZJOTZqTlNnbHNIQXE2SnZNczh4UGFPX1VKTzBaLUpTazNfc2paYU5HdnFxUW5RcVJfM3o0VHlRcy1WbFNB?oc=5",
               "published_kst": "2026-12-15T10:17:41+09:00"
-            },
-            {
-              "name": "Reportacero",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZVVTek9nLXRFWERDZmtlRS1zMWhDTy1WWjVpeFdSMEJtR09HN3JYcjJjZG5NOENsZ3p4M0RaaXpHSWQ0UXJfTXU4RS1UQXlCaVdlRzBlZXVxLTlEa05fT0RVS2FmN0ZVTkEyaUtrTXRiOFdLRFJzRzVBN1lPMXdlNHdVVUlFX2ZkWTJ5aEJ3elBJamNBOUtmMGF2aENLalVMSk04cFliNFVQclZWcDFpWUpYRkl3b0FWSndOWkJn?oc=5",
-              "published_kst": "2026-12-12T09:46:52+09:00"
-            },
-            {
-              "name": "orfonline.org",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVNXc09XZVdQV3BVZDdFSHJYMXA3bHZZWUt2WU1Lbm9uREtSUG5UX05aQjhHVjQ0enJjX0ZCNEhnZTg5djZQbTlMd2NzWHJvTDlSZTgzc044UWM5WVdMYURHcWZ5NEJSUnA0UmdBd3gxNUFfSFlJWlV5enp2XzlkQmVRQWZNdDg?oc=5",
-              "published_kst": "2026-12-13T19:04:29+09:00"
             }
           ],
           "importance_score": 4.1,
-          "editor_comment": "게르다우의 2027 CapEx 확정 및 북미 증설, BRICS+ 탈탄소 잠재력 분석."
+          "editor_comment": "브라질 게르다우의 2027년 설비투자 계획 및 저탄소 전환 가속화."
         }
       ],
       "demand_article": {
-        "title_ko": "브라질-캐나다-멕시코 무역 연대 강화…미 통상 압박 속 남미 제조·인프라 수요 변수",
+        "title_ko": "브라질 자동차 수출 22.7% 급감 속 수입차 판매 29.8% 급증… 철강 수요산업 타격 우려",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "브라질이 캐나다·멕시코와 무역 협력을 심화하고 미국발 관세 전쟁에 공동 대응하기로 합의하면서 미주 지역 제조·물류 공급망의 재편 움직임이 가속화되고 있다. 브라질은 풍부한 광물·에너지 자원을 바탕으로 자국 내 산업 인프라와 제조업 밸류체인 자립도를 높이는 데 주력하고 있으며, BRICS+ 중심의 녹색 인프라 및 탈탄소 에너지 전환 프로젝트가 중장기 철강 구조재·배관재 수요를 뒷받침할 것으로 전망된다.",
-        "implications_ko": "브라질의 무역 연대 다변화와 자국 제조업 육성 기조는 남미 내 에너지·인프라용 고부가 강재 수요를 자극하는 동시에 역내 조달 비중을 높이는 요인이다. 한국 철강사는 단순 판재 수출보다 브라질 에너지·해양플랜트 프로젝트용 고사양 강재 중심으로 접근 전략을 차별화해야 한다.",
+        "summary_ko": "최근 발표된 브라질 자동차 산업 동향에 따르면, 브라질의 완성차 수출이 전년 대비 22.7% 급감한 반면, 수입 차량 판매는 무려 29.8% 급증하여 현지 자동차 제조 업계에 큰 충격을 주고 있습니다. 남미 최대의 자동차 시장인 브라질에서 이러한 현상이 발생한 것은 글로벌 환율 변동성, 인근 국가들의 경기 침체, 그리고 수입차 공세에 따른 국내 제조사들의 경쟁력 약화가 복합적으로 작용한 결과입니다. 자동차 산업은 판재류 등 고급 철강재를 대량으로 소비하는 핵심 전방 산업이기 때문에, 현지 완성차 생산 위축은 곧바로 브라질 내 철강 수요 감소로 직결될 수 있습니다. 이에 따라 Gerdau, Usiminas, CSN 등 현지 주요 철강사들은 자동차용 강판 납품 물량 축소에 대응하여 마케팅 다변화와 원가 절감 등 비상 경영 체제 검토가 불가피해진 상황입니다.",
+        "implications_ko": "브라질 자동차 산업의 부진과 수입차 급증은 현지 철강 수요의 둔화를 의미합니다. 국내 철강사 역시 해외 자동차강판 수출 전략을 수립할 때 남미 등 신흥국의 수급 변동성과 환율 리스크를 면밀히 반영해야 합니다.",
         "sources": [
           {
-            "name": "inkl",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSGo2ZWZlckpvNThCaTdTeldvVEwzMkxSajhQYnNOanVrX09KN2s5RUVBN0pETjUzQ2h3a05TVGFZX0hhWjVVcW9ET0pIaW9aejBaejJOM29OS3c5aE9qbWVkOGVwQXNRUU1lQm9iRE9kVHozVTU0YVVYM3F3X1NzeHVVYmlTZGRBekpFRGE3MENTTnVUQjlmSk5ZY0NYelBlZHZaZ3Jn?oc=5",
-            "published_kst": "2026-12-16T08:25:38+09:00"
-          },
-          {
-            "name": "South China Morning Post",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmoxLUZmTFNQQTd5QW1WbU9zQkY0SGxQa3Vnb1pmNjNCbVZUZ3JmZlJ0X0dlZWowcV8teWVfNXFjRk0xUTVoTld5RUVvSXFfa3M3Y09PTTE3blNiOWs0REg1WkxRNGxRUjZURGZwNTdza3lFanl2clZwWXhMVkN1aVhyMXZJdFdpSS05QUNkb3hYa1lTSmdvMTB2eVMyYlFITTdWbTlPTXRZbm5qU1d0LUliOVDSAbQBQVVfeXFMT0Y4bzFQSHFwbUYwamo2VkRyYy1lWGtfb2gzUlVVRUlVZ0pQblNUdGVkNjZxQlhPcUpsalRRaXZkM0gzcTFKYWRLNVB1UEhZNUV2V2EwTjFfckkza2Vmb1hZSWg2eEdPazQ1ZXF4Y3F0T3liR2JBV2p5blBXU0ZQZ1JpdXdSNnBSaVVBTkFLd2lMWGJ0Rm8zeUNmTHU4V0ZOdWhCRGNrRkFoUTVfNmwzU3AxYWZS?oc=5",
-            "published_kst": "2026-12-11T01:40:27+09:00"
+            "name": "DatamarNews",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3F6Q0JaRGw0MnpGM1p6SWhiRmVuSU1JMU5Yamx4RUEyNlBQU05UQTNwWkFibWZMRi1UdG9iakhCUVBzY3U3SGxJbjdIa2xnRmx3cjJDaENoaVZrUzNpMXItVTZDSFhtR1d3TzBuSTV5ZkJOdnZwYlNfMWtGeVV5MndnMkRqVlotY0gzYjZ1bmtEemZPTERkMXYwNWRvSVh4RXpXQ1lYbDg?oc=5",
+            "published_kst": "2026-12-15T06:52:56+09:00"
           }
         ],
-        "importance_score": 3.6,
-        "editor_comment": "미주 통상 블록 재편에 따른 브라질 제조·인프라 수요 환경 변화."
+        "importance_score": 4.1,
+        "editor_comment": "브라질 자동차 수출 급감 및 수입차 급증으로 인한 현지 철강 수요 타격 우려."
       },
-      "raw_count": 13,
+      "raw_count": 25,
       "deduped_count": 3
     },
     {
@@ -916,129 +704,76 @@
       "country_name_ko": "남아공",
       "country_name_en": "South Africa",
       "agent_name": "SouthAfricaSteelAgent",
-      "desk_brief_ko": "남아공 합금철 기업 트랜스알로이즈가 인력 감축을 일시 보류하며 긴급 산업용 전기요금 인하를 촉구하는 등 전력비 위기가 철강·합금철 업계의 최대 구조조정 뇌관으로 작용하고 있습니다.",
-      "core_articles": [
-        {
-          "title_ko": "남아공 트랜스알로이즈, 인력 감축 일시 보류…전력비 위기 속 ‘우대 전기요금’ 긴급 구제 촉구",
-          "topic_ko": "구조조정",
-          "is_demand_industry": false,
-          "summary_ko": "남아공의 주요 망간 합금철 생산기업 트랜스알로이즈(Transalloys)가 예정됐던 대규모 인력 감축(구조조정) 절차를 일시 보류하는 대신, 정부와 국영 전력사(Eskom)에 긴급 우대 산업용 전기요금(concessionary electricity tariff) 적용을 강력히 촉구했다. 남아공 철강 및 합금철 산업은 수년째 이어진 급격한 산업용 전력요금 인상과 물류 인프라(Transnet) 불안으로 글로벌 원가 경쟁력을 상실하며 아르셀로미탈 남아공(AMSA) 등 주요 기업들이 연쇄 구조조정 위기에 내몰려 있다. 전력비 구제가 지연될 경우 남아공 내 합금철·전기로 철강 생산 기반 자체가 붕괴할 수 있다는 위기감이 고조되고 있다.",
-          "implications_ko": "남아공 사례는 전기로(EAF) 및 합금철 산업에서 ‘안정적이고 저렴한 전력요금’이 곧 생존과 직결됨을 단적으로 보여준다. 한국 역시 산업용 전기요금 인상으로 전기로 제강사들의 원가 부담이 급증하고 있는 만큼, 포스코와 한국 철강업계는 향후 HyREX 및 대형 전기로 확대 시 무탄소 전력의 장기 직접구매계약(PPA)과 합리적 산업용 요금제 확보에 사활을 걸어야 한다.",
-          "sources": [
-            {
-              "name": "Mining Weekly",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQzRvQkprVDQwdE1VblFKY1VGMF9NUFBXR29UZ1RzVm1rWk1kWGZoM2VXQmlOZnZjRnY5bVIxa29qODRJNjF6UWktWEg4aUFIVzlBQ0FpR2JiTDBTMnFnOXBBUWNEOC1zYXpQdXNwN0JOajE4X2JGY095UVVzcXN2T1VwSU1RWFhsN2VPMmoxNGlPYjVwQ1VHcnp4UTVublUyX3ZOUEczZFZwWGkxVTRoMzdaNnRLRFV6S0xvVlZuMUVWNFRGd2hoR0ZoT0ROUVM2V00wNW9DaUsza1FkUUE?oc=5",
-              "published_kst": "2026-12-15T19:23:00+09:00"
-            },
-            {
-              "name": "Engineering News",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnNEanZwOTFudkx2ZFF3VW5yLXRHZFBMemRVTzh2aHVSWmRleDBCMUxQZ19mbUM1Ym90OXZzVEtkZndaVTd1aWRKeVpzS1phRklUYVVwb1Z2SjZKUGxFZDJvbmg2c1FhS0pIWjhIUzByOENkbWcwT21qdWVnUnBJdVhVeHFMU0lLMjNMY0R6MGNNVllNa1Z6VllwUjZBMDdYdkNMajBJclNUQlZCY3B1a2hEeDA3aWQ4SjVVcEJ2TTRPblI0Z1FLYlpNNS1kZw?oc=5",
-              "published_kst": "2026-12-14T21:39:00+09:00"
-            }
-          ],
-          "importance_score": 4.2,
-          "editor_comment": "산업용 전기요금 폭등이 철강·합금철 구조조정으로 직결되는 타산지석 사례."
-        }
-      ],
+      "desk_brief_ko": "이번 주 남아공 철강 시장은 핵심 토픽 기사가 부재한 가운데, 인프라 투자와 산업용 장비 수요 확대를 중심으로 한 철강 수요산업 및 연관 기자재 시장의 성장 전망에 이목이 집중되었습니다.",
+      "core_articles": [],
       "demand_article": {
-        "title_ko": "남아공 전기차(EV) 판매 급증에 충전 인프라 확충 본격화…아프리카 친환경 모빌리티 수요 기지개",
+        "title_ko": "인프라 투자 및 산업용 유지보수 수요 확대로 2035년까지 잭 및 잭 장비 시장 성장세 지속",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "남아공 내 전기차(EV) 판매가 빠르게 증가하면서 공공·민간 전기차 충전 인프라 구축과 태양광 기반 분산형 전력 설비 투자가 활기를 띠고 있다. 아프리카 최대 자동차 생산 허브인 남아공이 전통 내연기관차 수출 기지에서 전기차·신에너지 인프라 시장으로 점진적 전환을 시작함에 따라, 충전소 구조물·배터리 팩 하우징·태양광 지지대용 내식성 고부가 강재 수요가 새로운 성장 모멘텀으로 부상하고 있다. 다만 현지 자동차 부품사(Metair 등)들은 정부에 산업 전략 의사결정 가속화를 요구하고 있다.",
-        "implications_ko": "남아공 자동차·신에너지 인프라의 점진적 EV 전환은 아프리카 신흥 시장에서 포스코의 포스맥(PosMAC, 태양광 지지대용 고내식강) 및 자동차강판의 중장기 수요 기반을 넓히는 긍정적 신호다.",
+        "summary_ko": "최근 발표된 글로벌 시장조사 및 산업 통계에 따르면, 인프라 투자 확대와 산업용 유지보수 수요에 힘입어 잭 및 잭 장비(Jacks And Jacking Equipment) 시장이 오는 2035년까지 꾸준한 성장세를 이어갈 것으로 전망됩니다. 남아프리카공화국을 비롯한 신흥국 시장에서는 정부 주도의 대규모 인프라 건설과 광업 및 제조업 설비의 유지보수 작업이 활발하게 이루어지면서 중량물 인양 장비에 대한 수요가 견조하게 유지되고 있습니다. 이처럼 기계 장치 및 인프라 구축에 필수적인 장비 시장의 성장은 전방 산업인 철강 및 특수강 소재에 대한 안정적인 수요 기반으로 작용하며, 관련 제조업체들에게 새로운 비즈니스 기회를 제공하고 있습니다. 글로벌 시장조사 기관들은 이러한 설비 투자 흐름이 향후 철강 소비 구조의 고도화와 맞물려 연관 산업 전반에 긍정적인 파급효과를 불러일으킬 것으로 분석하고 있습니다.",
+        "implications_ko": "포스코와 국내 철강사는 남아공 및 아프리카 지역의 인프라 투자 확대에 따른 중장비 및 건설용 철강재 수요 변화를 면밀히 모니터링해야 합니다. 글로벌 철강업계 역시 단순 소재 공급을 넘어 인프라 및 장비 산업과 연계된 고부가가치 철강재 공급망 다변화 전략을 모색할 필요가 있습니다.",
         "sources": [
           {
-            "name": "Engineering News",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpSZGFLRWxzUHBHR1BaczNZVU5UR3ktVFJ3cVlfcDh1c21DNU9yRTBFTDI5NkRuZDl3MjZTbC14Rmprc29kZWpTcFZCRWw4b3plRTM2eThUQmJWcGkya042X0ZieGtyS1VhVzY1cEl5WkM3VGJ2SmJkVng1YllPYjlWNTRjTE90NmxoSy0zVDA3dW96MTlfemJNbXJxNjRZV3FkRUJZTi00Tjd4NnRGUE9aZGNLeEhHT0tv?oc=5",
-            "published_kst": "2026-12-11T07:00:00+09:00"
-          },
-          {
-            "name": "Engineering News",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3htd2w4MXVPaUdLYVhnNXVIYkd4M2VWNWNOOUxNWjJsRjk1RFVQMVI5aWNZbzc4RzBiQVpNX19OcUxyMm9fRVNjQnkyOTFkME9oRzU2YXNBOGNjNVlLbFpkcjFHRVZvTFJjOTBNak9TREx2TWpTdlpIMmFkVDBMYnRrY3JBVGZfNzN4Qy03Q2g2UDBOc1AwRw?oc=5",
-            "published_kst": "2026-12-11T07:00:00+09:00"
+            "name": "IndexBox",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUWZ2T3NmenBJd3FqR1VYYlBHQno5cjZfSXY4VF9hd3B3eWowaUJqREJ4N3dfbVBDdmROdVNTRi1xSTBHVFJmaFhCcWNEZHJ3ODFYb25WTVBTbmNoUVd3bEFxMFRsbWhQOWFXTDF5aTdRYnU1ZjhlbF9SNnJYaFIyMjBPb1hBci1yMXZpb1BVdUpHRXJMdkVqeEhVNUtwMEhzYm9vUHVQNU1kN3FFQjM0cENiSXJKRUI5SGdQWld2UlByekpKMURaVm1aaXBHZzdNRG50U3ZhcDN2YjQ?oc=5",
+            "published_kst": "2026-12-15T22:06:07+09:00"
           }
         ],
-        "importance_score": 3.5,
-        "editor_comment": "남아공 EV·태양광 인프라 확장에 따른 고내식강·자동차강판 틈새 수요."
+        "importance_score": 3.9,
+        "editor_comment": "남아공 인프라 투자 및 유지보수 수요 확대로 장비 시장 및 철강 수요 지지."
       },
-      "raw_count": 25,
-      "deduped_count": 2
+      "raw_count": 5,
+      "deduped_count": 1
     },
     {
       "country_code": "ME",
       "country_name_ko": "중동",
       "country_name_en": "Middle East",
       "agent_name": "MiddleEastSteelAgent",
-      "desk_brief_ko": "UAE가 중국산 중형강에 5년 반덤핑 관세를 부과하고 이집트가 산업용 천연가스 가격을 인상하는 등 중동 철강 시장이 무역 방어와 에너지 원가 상승의 이중 변곡점에 놓여 있습니다.",
+      "desk_brief_ko": "중동 철강 시장은 바레인과 사우디아라비아 간 고철 교역 활성화 및 저탄소 철강 원료 공급망 재편 속에서 인프라 및 환경 프로젝트를 중심으로 한 대규모 수요 확대를 맞이하고 있습니다.",
       "core_articles": [
         {
-          "title_ko": "UAE, 중국산 중형강(Heavy Steel Sections) 5년 반덤핑 관세 확정…미국은 UAE산 OCTG 최종피해 조사",
-          "topic_ko": "무역구제",
+          "title_ko": "바레인-사우디 고철 교역망 확대와 저탄소 철강 공급망 동향",
+          "topic_ko": "탄소저감 공정개발",
           "is_demand_industry": false,
-          "summary_ko": "아랍에미리트(UAE)가 중국산 중형강(heavy steel sections)에 대해 향후 5년간 반덤핑 관세를 부과하기로 최종 결정했다. 중동·GCC 지역이 대규모 건설 프로젝트 호황을 노리고 밀려드는 중국산 저가 형강·구조재로부터 EMSTEEL 등 자국 철강사를 적극 보호하기 시작한 조치다. 반면 미국 국제무역위원회(USITC)는 UAE를 비롯해 오스트리아·대만산 유정용강관(OCTG)에 대한 반덤핑·상계관세 최종 산업피해 조사 일정에 돌입하면서, 중동 철강사들도 대미 수출에서는 무역구제 압박에 직면했다.",
-          "implications_ko": "UAE의 대중국 형강 5년 반덤핑 관세 확정은 중동 시장에서 중국산 저가 공세를 완화해 한국산 고품질 구조용 강재와 플랜트용 강재의 수주 경쟁력을 높여주는 호재다. 포스코와 국내 형강·후판 업체들은 중동 메가 프로젝트 발주처를 대상으로 중국산 대체 고부가 강재 마케팅을 강화할 적기다.",
+          "summary_ko": "최근 바레인에서 사우디아라비아로 향하는 철스크랩(고철) 수출 물량이 가파른 증가세를 보이고 있습니다. 이는 사우디의 전기로 중심 철강 생산 확대 및 비전 2030에 따른 친환경 그린스틸 전환 가속화와 밀접한 연관이 있습니다. 글로벌 철강업계는 탄소 국경조세와 저탄소 공정 전환 압박 속에서 고품질 스크랩 확보가 원가 경쟁력과 직결된다고 진단하고 있습니다. 특히 유럽연합(EU) 등의 규제 강화와 맞물려 중동 내 스크랩 확보 경쟁은 더욱 심화될 전망이며, 지역 내 안정적인 원료 공급망 구축이 철강사들의 핵심 과제로 부각되고 있습니다. 중동 주요 철강사들은 저탄소 철강재 생산을 위한 원료 확보에 총력을 기울이며 글로벌 공급망 변화에 민첩하게 대응하고 있는 상황입니다.",
+          "implications_ko": "포스코와 국내 철강사는 사우디 등 중동의 스크랩 수급 동향과 그린스틸 전환 속도를 면밀히 모니터링해야 합니다. 향후 탄소저감 공정(HBI 및 전기로) 원료 확보 전략 수립 시 중동 시장의 공급망 변화를 중요한 변수로 반영할 필요가 있습니다.",
           "sources": [
             {
-              "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYktTUVBmSzh6LXBLNEQ3cnFQRVc5MWRVcTNuSExMM0QwY2xqaUUwa1lQRE5yd1hKTkVKMWU2NUdEQzNFeUh0ZmRMLURKTjJQaEpWNi1uT0FEYWQ1WXA4bkc4cGxwYXh1RnZhRVJWc1RhSHJVc2FGWU1sMGRtUVZTb0pGSUhOb3I2X1IzRVNJQzFkQWs1YTMxSkNjMGJPOU95?oc=5",
-              "published_kst": "2026-12-14T21:33:13+09:00"
+              "name": "Fastmarkets",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTVsN2l6b1hQOUM4UVkwZzVEaVZXZEZXbW45SnZ5REFrSm94WUZxc0hsdFhUcFZZTXlhMmJVT1AxcFZqZHdmMUVHam5qX0g5NEY2a1A2TzctVWNla0ZjWkFPa3pVLWlDT0ZLVWNhLXdNM2V4ampPWWN1VXlPaVBvSlh0REE5TUJKeWJsNHpzQThUNW1iN2tPeHZ6ZUtDaUtVU2M3dGQ1OXYtQkxBM084Uw?oc=5",
+              "published_kst": "2026-12-16T21:19:35+09:00"
             },
             {
-              "name": "Yieh Corp.",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUm0wcXJTNURnbVphbUNvbTAzbXNLeUN1WmRYYXBKZ1IzdHBjM1lBcUNrOEtTRUJjVGp2UG9qSTA4X2txRXdVblNhVDNfRHc0c2lXU25iYVJjOHFWNUVjdlZLc1l1ck9UU29UQVRfVmNkbFZmQVVPMmlsaXpBNEtibGF3WTA5WURFOGhaSGRaNTZReUZkbFBLSlBfSUxCYVdmNU1SN3NsMG1QbVB1QjV1QTVn?oc=5",
-              "published_kst": "2026-12-11T15:17:59+09:00"
+              "name": "الاتحاد العربي للحديد والصلب",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObWdVbnFNLURGNU9meEJXRFk4dGpaZXZpTkgyMjktM1JFOTlZLU9WZTJmRThCQ3NFVGRJLTE4MFBiMHd5RHBSd0Nhbk1XWkhOLWZ2QVJ1S2hlMnlvb04xUXJ4ZnpQcU4wR203dTMyOVdnU2U5ckFLanp1dzBVRDhVbTlmMmNTRzJSakN6MXNaUXdPaEtreGVDUGlXYUYyY1NMSVRqR0ZaTU9mRlUxYlVmQjEtV1gzYWdqY2sya2xHTENaTVZSeWktWlZWM3R5cmE2WklCZWxnTEM5OTFzMlFF?oc=5",
+              "published_kst": "2026-12-14T22:45:30+09:00"
             }
           ],
-          "importance_score": 4.3,
-          "editor_comment": "중동 GCC의 대중국 철강 반덤핑 확대는 한국 철강사의 중동 수주에 기회 요인."
-        },
-        {
-          "title_ko": "이집트, 산업용 천연가스 가격 인상…MENA 지역 DRI·전기로 제강사 원가 부담 확대",
-          "topic_ko": "철강 생산",
-          "is_demand_industry": false,
-          "summary_ko": "이집트 정부가 철강 등 중공업 부문에 공급하는 산업용 천연가스 가격을 인상하기로 결정하면서 중동·북아프리카(MENA) 지역 철강사들의 제조 원가 부담이 커지고 있다. MENA 지역 철강 생산의 핵심인 직접환원철(DRI)-전기로(EAF) 공정은 천연가스 가격에 극도로 민감한 구조를 갖고 있어, 가스 가격 인상은 곧바로 생산 단가 상승과 수출 경쟁력 약화로 이어진다. 다만 걸프(GCC) 산유국들은 여전히 상대적으로 저렴한 가스·재생에너지 기반을 유지하고 있어 MENA 역내에서도 사우디·UAE·오만과 북아프리카 간 철강 원가 양극화가 심화될 전망이다.",
-          "implications_ko": "이집트의 가스 가격 인상은 북아프리카산 저가 철강재의 유럽·글로벌 수출 여력을 제약하는 요인이다. 동시에 글로벌 DRI 생산 기지로서 에너지 가격 안정성이 검증된 GCC(사우디·UAE·오만)와 호주의 전략적 가치가 부각되므로, 포스코의 해외 저탄소 HBI/DRI 투자 입지 선정 시 에너지 가격·정책 안정성 검증이 필수적이다.",
-          "sources": [
-            {
-              "name": "GMK Center",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jSlllU2xpdERiaUN1cWlVY005d1JVaWFQWVJ5MENLREF4SDBPb3B3SUExZm1wako1Rnk0YWphRnRIaFQxZVZIekdoZnhxTGhGYjQ1ZDkxLVUybGJHbHQwc0lKN3ZhNjFrTG51T2hOcVU2WXQ0QV9j0gF3QVVfeXFMTmNKWWVTbGl0RGJpQ3VxaVVjTTl3UlVpYVBZUnkwQ0tEQXhIME9vcHdJQTFmbXBqSjVGeTRhamFGdEhoVDFlVkh6R2hmeHFMaEZiNDVkOTEtVTJsYkdsdDBzSUo3dmE2MWtMbnVPaE5xVTZZdDRBX2M?oc=5",
-              "published_kst": "2026-12-14T17:54:25+09:00"
-            }
-          ],
-          "importance_score": 4.0,
-          "editor_comment": "DRI 중심 MENA 철강업의 에너지 원가 리스크와 역내 양극화 시사."
+          "importance_score": 4.1,
+          "editor_comment": "바레인-사우디 고철 교역망 확대와 중동 지역 저탄소 철강 원료 공급망 동향."
         }
       ],
       "demand_article": {
-        "title_ko": "걸프 에너지 인프라 피해 복구 및 중동 대형 건설·비계(Scaffolding) 시장 투자 확대",
+        "title_ko": "사우디, 2억 4천만 달러 규모 하와 하수처리장 PPP 프로젝트 체결로 인프라 철강 수요 견인",
         "topic_ko": "철강 수요산업",
         "is_demand_industry": true,
-        "summary_ko": "중동 지역은 지정학적 긴장 속 걸프 에너지 인프라 피해 복구 수요와 사우디·UAE 중심의 대형 인프라 프로젝트가 맞물리며 견조한 철강 수요를 형성하고 있다. 글로벌 건설 비계(Scaffolding) 시장은 중동·아시아 인프라 투자에 힘입어 2032년 777억 달러 규모로 성장할 전망이며, UAE에서는 글로벌 엔지니어링사 모트맥도널드(Mott MacDonald)가 중동 사업 확장을 위해 고위 임원을 영입하고 투자사 미하드(Mihad)가 중동 건설사 TGCC에 전략적 투자를 단행하는 등 대형 발주 흐름이 이어지고 있다.",
-        "implications_ko": "중동 에너지 인프라 복구 및 대형 건설·플랜트 프로젝트는 내식성 송유관(API 강재), 플랜트용 후판, 고강도 강관의 핵심 수요처다. 한국 철강사들은 국내 EPC 건설사의 중동 수주와 연계해 에너지·인프라용 고부가 강재 패키지 공급을 확대해야 한다.",
+        "summary_ko": "사우디아라비아에서 샤라카트(SHARAKAT)는 메티토 유틸리티와 에티하드WE 등이 주도하는 컨소시엄과 함께 2억 4천만 달러 규모의 하와(Hadda) 하수처리장 민관협력(PPP) 계약을 체결했습니다. 타밈코(TamimCo) 등이 참여하는 이번 대규모 인프라 프로젝트는 사우디 비전 2030의 일환으로 수자원 및 환경 인프라를 대폭 확충하기 위한 것입니다. 프로젝트 추진 과정에서 대형 파이프라인, 수처리 시설, 철골 구조물 및 콘크리트 보강용 철강재에 대한 막대한 수요가 발생할 것으로 예상됩니다. 중동 건설 및 플랜트 부문은 에너지 전환과 도시화에 발맞추어 지속적인 인프라 투자를 단행하고 있으며, 이는 역내 철강 수요를 안정적으로 떠받치는 핵심 동력으로 작용하고 있습니다.",
+        "implications_ko": "포스코 및 국내 철강재 수출 기업들은 사우디의 수자원 및 에너지 인프라 프로젝트를 타겟으로 한 고부가가치 강관 및 철강재 마케팅을 강화해야 합니다. 중동 메가 프로젝트의 발주 주기에 맞춘 선제적 수주 전략이 필수적입니다.",
         "sources": [
           {
-            "name": "EnergyNow.com",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONmpSQUpsbFBZdHJBVzE5RksxTlV3a01Mb0c1bHktX0RSeXhLR3c1bC1JZ3FBUUtWcEYzbkNWZEV1SXQ1QUl2LW1oR0VMa2lvQ0dycm1QMHRWQmpRUjNDOTlqZ2xoU2xkOWZab25sb1R6UW56QWJqb0h0NjRaX3RiOFpCQTc5UzQtRjlMWFBFWG9QazFHQnpHTg?oc=5",
-            "published_kst": "2026-12-16T01:13:49+09:00"
-          },
-          {
-            "name": "StreetInsider",
-            "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNNmQxVzAtQmN1Sl81bk9IZW4wektBN0JheUJJcnRMRDFMcW9qTkp2NDlxeVc4ZzJPRFBrQ0F4azJuU3MtbEs4WmZNTGZxdkp5OS1OWjhUUXRhcEtzenFwTjdYUlo0SFNwRVFYYV93SThaY3Ffb3hlM3l1RlZOYzdBNTktZ2NiVGY2QUpFd1lCUUJRYkVTT2lNem1yT2xnUzZmaVVURG5SR3Y0N2I5LWljRFhhRFFReFVDcVJ4TVdEWnMwenpwVjJLZF92dzZFa1paSTdKUG12cUwtZHI5Ql9YNGlYVEE2UkFzcVdpQnRlVHZXdERPT2ZOekRBVlBwMFRENmZJU1BuSUtqZ3dlQkZGa3BNVTQwOWJVZDVkOEVNUjUtUVhRaEYwQnJia2NqbkFvZmVMbzFkdXRNRVc5d0VIdnB5NGs?oc=5",
-            "published_kst": "2026-12-16T18:52:47+09:00"
-          },
-          {
-            "name": "Gulf Daily News (Bahrain)",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTjRnNnlzejducDB1NnVIWnpQS0Z3WlUyMVRybGZvbUxZTVktMWgzTkpwb0tDSm1RMGhQUHIzYmx3dTVyeHVoTURsRWs3MzJ3c2x1OGhneEo5S01LSWJQcU80LWtVSlZQaVFZNFQ1enlYM0pIbWtWLWxFdWZhTUhpc2N3elBRVTBZRGduOHpnYldrWXhZcVhNQ1lHYkJKNGpCcWFiM0RB?oc=5",
-            "published_kst": "2026-12-16T15:38:40+09:00"
+            "name": "Zawya",
+            "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPc2RLajFvRU5xeWRaYThMc19WMnNQUFlZN0phT21DdUdQYm5YeWozWmdZb2FpMTV1WmxaY2QwaDl0aXJ2cTlBNURCYkhHdmpOR2VhNVFkTENtd3BvWS1LdHl5N0Z6M3A0M015UnlJbWNsZDBIZU8tay1hTDZjRWpqR0wtWDkzYTBtY0ZMWDJsRmtYNkdCakRWSmdkTFpXUE9mRno1Uy0zanJCTGxSMUljTzdBRTZPVFg0SFBack1jcUZ1VEV3U3pUelVCOEdCa3F0ajRpWjdNZjBtTGtQWlFOa2VMUnk2OEFDMFBzYU9VUEJ6SEE4YzZ2WEk1eGw3YUJ6SnZodElsLXY0amZQbXc?oc=5",
+            "published_kst": "2026-12-16T22:15:00+09:00"
           }
         ],
-        "importance_score": 4.1,
-        "editor_comment": "중동 에너지 인프라 복구 및 건설 발주 지속에 따른 플랜트·강관 수요 점검."
+        "importance_score": 4.2,
+        "editor_comment": "사우디 하와 하수처리장 PPP 프로젝트 체결로 인프라 철강 수요 견인."
       },
-      "raw_count": 8,
-      "deduped_count": 3
+      "raw_count": 25,
+      "deduped_count": 2
     }
   ],
-  "total_raw_articles": 233,
-  "total_selected_articles": 36
+  "total_raw_articles": 237,
+  "total_selected_articles": 32
 }
