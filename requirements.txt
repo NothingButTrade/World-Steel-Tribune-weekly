@@ -1,0 +1,12 @@
+# World Steel Tribune - Dependencies
+requests>=2.32.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+feedparser>=6.0.11
+googlenewsdecoder>=0.1.7
+PyYAML>=6.0.1
+python-dateutil>=2.9.0
+python-dotenv>=1.0.0
+tzdata>=2024.1
+pydantic>=2.0.0
+google-generativeai>=0.8.0

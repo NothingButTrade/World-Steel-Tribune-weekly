@@ -1,0 +1,382 @@
+# World Steel Tribune - Free Steel News Sources & Topics Configuration
+# Focus: Non-paywalled / free-access steel specialist sites + regional associations + site-scoped Google News RSS
+
+edition:
+  name: "World Steel Tribune"
+  subtitle: "Weekly Global Steel Intelligence & Strategic Briefing"
+  timezone: "Asia/Seoul"
+  publish_day: "Saturday"
+  publish_hour: 10
+  window_start_day: "Saturday"
+  window_start_hour: 9
+
+topics:
+  core:
+    - id: "production"
+      ko: "철강 생산"
+      en: "Steel Production"
+      keywords_en: ["crude steel", "steel production", "steel output", "blast furnace", "EAF", "mill output", "capacity utilization"]
+      keywords_ko: ["조강 생산", "철강 생산", "생산량", "가동률", "고로", "전기로", "감산", "증산"]
+    - id: "trade"
+      ko: "수출입"
+      en: "Imports & Exports"
+      keywords_en: ["steel exports", "steel imports", "shipments", "HRC exports", "customs data", "export volume", "import surge"]
+      keywords_ko: ["철강 수출", "철강 수입", "수출량", "수입량", "통관", "수출 확대", "수입 급증"]
+    - id: "overcapacity"
+      ko: "과잉설비"
+      en: "Overcapacity"
+      keywords_en: ["overcapacity", "excess capacity", "oversupply", "glut", "capacity cut", "idle capacity"]
+      keywords_ko: ["과잉설비", "공급과잉", "설비 과잉", "생산능력 감축", "가동 중단", "유휴 설비"]
+    - id: "investment"
+      ko: "신규투자"
+      en: "New Investment"
+      keywords_en: ["investment", "new plant", "new mill", "expansion", "joint venture", "capex", "new furnace", "modernization"]
+      keywords_ko: ["신규 투자", "설비 투자", "증설", "합작", "신공장", "착공", "준공", "투자 확대"]
+    - id: "trade_remedy"
+      ko: "무역구제"
+      en: "Trade Remedies"
+      keywords_en: ["anti-dumping", "antidumping", "tariff", "safeguard", "countervailing", "quota", "Section 232", "trade probe", "duty"]
+      keywords_ko: ["반덤핑", "관세", "세이프가드", "무역구제", "상계관세", "쿼터", "덤핑 조사", "무역장벽"]
+    - id: "restructuring"
+      ko: "구조조정"
+      en: "Restructuring"
+      keywords_en: ["restructuring", "merger", "acquisition", "M&A", "bankruptcy", "layoff", "closure", "shutdown", "consolidation", "spin-off"]
+      keywords_ko: ["구조조정", "인수합병", "M&A", "매각", "폐쇄", "셧다운", "희망퇴직", "사업재편", "통합"]
+    - id: "decarbonization"
+      ko: "탄소저감 공정개발"
+      en: "Decarbonization & Green Steel"
+      keywords_en: ["green steel", "decarbonization", "hydrogen", "DRI", "HyREX", "low-carbon", "CCUS", "carbon capture", "net zero", "electric arc"]
+      keywords_ko: ["탄소저감", "그린스틸", "수소환원제철", "하이렉스", "HyREX", "탈탄소", "저탄소", "전기로 전환", "CCUS", "탄소중립"]
+    - id: "carbon_tax"
+      ko: "탄소세"
+      en: "Carbon Tax & CBAM"
+      keywords_en: ["CBAM", "carbon border", "carbon tax", "ETS", "emissions trading", "carbon pricing", "carbon credit"]
+      keywords_ko: ["탄소세", "CBAM", "탄소국경조정제도", "탄소국경세", "배출권거래제", "ETS", "탄소가격"]
+  demand:
+    id: "demand_industry"
+    ko: "철강 수요산업"
+    en: "Steel Demand Industries"
+    keywords_en: ["automotive", "auto sales", "EV", "shipbuilding", "construction", "infrastructure", "real estate", "appliances", "wind turbine", "energy pipeline"]
+    keywords_ko: ["자동차", "전기차", "조선", "수주", "건설", "부동산", "인프라", "가전", "풍력", "플랜트"]
+
+countries:
+  - code: "KR"
+    name_ko: "국내 (한국)"
+    name_en: "South Korea"
+    agent_name: "KoreaSteelAgent"
+    language: "ko"
+    google_news_hl: "ko"
+    google_news_gl: "KR"
+    google_news_ceid: "KR:ko"
+    free_sites:
+      - name: "스틸데일리"
+        domain: "steeldaily.co.kr"
+        rss_urls: []
+      - name: "철강금속신문"
+        domain: "snmnews.com"
+        rss_urls: ["https://www.snmnews.com/rss/allArticle.xml"]
+      - name: "페로타임즈"
+        domain: "ferrotimes.com"
+        rss_urls: ["http://www.ferrotimes.com/rss/allArticle.xml"]
+      - name: "스틸프라이스"
+        domain: "steelprice.co.kr"
+        rss_urls: []
+    search_queries:
+      - "site:steeldaily.co.kr OR site:snmnews.com OR site:ferrotimes.com OR site:steelprice.co.kr 철강 생산 OR 수출 OR 반덤핑 OR 투자 OR 구조조정 OR 탄소"
+      - "포스코 OR 현대제철 OR 동국제강 철강 관세 OR 감산 OR 수소환원제철 OR CBAM OR 구조조정"
+    demand_queries:
+      - "한국 자동차 OR 조선 수주 OR 건설경기 철강 수요"
+
+  - code: "JP"
+    name_ko: "일본"
+    name_en: "Japan"
+    agent_name: "JapanSteelAgent"
+    language: "ja"
+    google_news_hl: "ja"
+    google_news_gl: "JP"
+    google_news_ceid: "JP:ja"
+    free_sites:
+      - name: "일간철강신문"
+        domain: "japanmetaldaily.com"
+        rss_urls: []
+      - name: "일간산업신문"
+        domain: "japanmetal.com"
+        rss_urls: []
+      - name: "금속산업신문"
+        domain: "neji-bane.jp"
+        rss_urls: []
+      - name: "일간시황통신"
+        domain: "mrj.jp"
+        rss_urls: []
+    search_queries:
+      - "site:japanmetaldaily.com OR site:japanmetal.com OR site:neji-bane.jp 鉄鋼 OR 粗鋼 OR 日本製鉄 OR JFE"
+      - "日本製鉄 OR JFEスチール OR 神戸製鋼 粗鋼生産 OR 投資 OR 脱炭素 OR 関税 OR 構造改革"
+    demand_queries:
+      - "日本 自動車生産 OR 造船 OR 建設 鋼材需要"
+
+  - code: "CN"
+    name_ko: "중국"
+    name_en: "China"
+    agent_name: "ChinaSteelAgent"
+    language: "en"
+    google_news_hl: "en"
+    google_news_gl: "US"
+    google_news_ceid: "US:en"
+    free_sites:
+      - name: "Mysteel Global"
+        domain: "mysteel.net"
+        rss_urls: []
+      - name: "SMM Metal.com"
+        domain: "metal.com"
+        rss_urls: []
+      - name: "SteelHome"
+        domain: "steelhome.cn"
+        rss_urls: []
+      - name: "Yieh Corp (China)"
+        domain: "yieh.com"
+        rss_urls: []
+    search_queries:
+      - "China steel exports OR production"
+      - "China steel tariff OR overcapacity OR green steel"
+      - "site:mysteel.net OR site:metal.com China steel"
+    demand_queries:
+      - "China automotive EV OR shipbuilding OR construction"
+
+  - code: "US"
+    name_ko: "미국"
+    name_en: "United States"
+    agent_name: "USSteelAgent"
+    language: "en"
+    google_news_hl: "en"
+    google_news_gl: "US"
+    google_news_ceid: "US:en"
+    free_sites:
+      - name: "Steel Market Update"
+        domain: "steelmarketupdate.com"
+        rss_urls: []
+      - name: "SteelOrbis US"
+        domain: "steelorbis.com"
+        rss_urls: []
+      - name: "AISI (미국철강협회)"
+        domain: "steel.org"
+        rss_urls: []
+      - name: "Yieh Corp (US)"
+        domain: "yieh.com"
+        rss_urls: []
+    search_queries:
+      - "US steel tariff OR Nucor OR Cleveland-Cliffs"
+      - "US steel production OR investment OR anti-dumping"
+      - "site:steelmarketupdate.com OR site:steelorbis.com steel"
+    demand_queries:
+      - "US automotive sales OR infrastructure construction"
+
+  - code: "EU"
+    name_ko: "유럽"
+    name_en: "Europe"
+    agent_name: "EuropeSteelAgent"
+    language: "en"
+    google_news_hl: "en"
+    google_news_gl: "DE"
+    google_news_ceid: "DE:en"
+    free_sites:
+      - name: "GMK Center"
+        domain: "gmk.center"
+        rss_urls: ["https://gmk.center/en/feed/"]
+      - name: "EUROMETAL"
+        domain: "eurometal.net"
+        rss_urls: ["https://eurometal.net/feed/"]
+      - name: "marketSTEEL"
+        domain: "marketsteel.com"
+        rss_urls: []
+      - name: "Siderweb"
+        domain: "siderweb.com"
+        rss_urls: []
+    search_queries:
+      - "site:gmk.center OR site:eurometal.net OR site:marketsteel.com Europe steel CBAM OR safeguard OR green steel OR restructuring"
+      - "EU steel CBAM OR safeguard quota OR ArcelorMittal Europe OR Thyssenkrupp restructuring OR DRI hydrogen"
+    demand_queries:
+      - "Europe automotive industry OR EU construction wind energy"
+
+  - code: "UK"
+    name_ko: "영국"
+    name_en: "United Kingdom"
+    agent_name: "UKSteelAgent"
+    language: "en"
+    google_news_hl: "en"
+    google_news_gl: "GB"
+    google_news_ceid: "GB:en"
+    free_sites:
+      - name: "Steel Times International"
+        domain: "steeltimesint.com"
+        rss_urls: []
+      - name: "UK Steel"
+        domain: "uksteel.org.uk"
+        rss_urls: []
+      - name: "GMK Center (UK)"
+        domain: "gmk.center"
+        rss_urls: []
+    search_queries:
+      - "site:steeltimesint.com OR site:uksteel.org.uk OR site:gmk.center UK steel OR British Steel OR Tata Steel UK"
+      - "UK steel industry CBAM OR EAF Port Talbot OR British Steel restructuring OR tariff"
+    demand_queries:
+      - "UK automotive manufacturing OR UK construction infrastructure steel demand"
+
+  - code: "TW"
+    name_ko: "대만"
+    name_en: "Taiwan"
+    agent_name: "TaiwanSteelAgent"
+    language: "en"
+    google_news_hl: "en"
+    google_news_gl: "US"
+    google_news_ceid: "US:en"
+    free_sites:
+      - name: "Yieh Corp Steel News"
+        domain: "yieh.com"
+        rss_urls: []
+      - name: "SNN 환우강철망"
+        domain: "steelnews.com.tw"
+        rss_urls: []
+      - name: "Steelnet 화문강철망"
+        domain: "steelnet.com.tw"
+        rss_urls: []
+      - name: "TSIIA 대만강철공회"
+        domain: "tsiia.org.tw"
+        rss_urls: []
+    search_queries:
+      - "site:yieh.com Taiwan steel OR China Steel Corp CSC OR carbon fee OR anti-dumping"
+      - "Taiwan China Steel Corporation CSC OR Taiwan steel exports OR carbon fee OR anti-dumping"
+    demand_queries:
+      - "Taiwan semiconductor construction OR machinery exports"
+
+  - code: "SEA"
+    name_ko: "동남아"
+    name_en: "Southeast Asia"
+    agent_name: "SEASteelAgent"
+    language: "en"
+    google_news_hl: "en"
+    google_news_gl: "SG"
+    google_news_ceid: "SG:en"
+    free_sites:
+      - name: "SEAISI"
+        domain: "seaisi.org"
+        rss_urls: []
+      - name: "Satthep.net"
+        domain: "satthep.net"
+        rss_urls: []
+      - name: "VSA (베트남철강협회)"
+        domain: "vsa.com.vn"
+        rss_urls: []
+      - name: "IISIA / ISIT"
+        domain: "iisia.or.id"
+        rss_urls: []
+    search_queries:
+      - "site:seaisi.org OR site:yieh.com OR site:gmk.center Vietnam OR Indonesia OR Thailand OR ASEAN steel"
+      - "ASEAN OR Vietnam Hoa Phat OR Indonesia Krakatau OR Thailand steel anti-dumping OR investment OR overcapacity"
+    demand_queries:
+      - "Southeast Asia ASEAN construction infrastructure OR automotive production steel demand"
+
+  - code: "MX"
+    name_ko: "멕시코"
+    name_en: "Mexico"
+    agent_name: "MexicoSteelAgent"
+    language: "es"
+    google_news_hl: "es-419"
+    google_news_gl: "MX"
+    google_news_ceid: "MX:es-419"
+    free_sites:
+      - name: "Reportacero"
+        domain: "reportacero.com"
+        rss_urls: ["https://reportacero.com/feed/"]
+      - name: "CANACERO"
+        domain: "canacero.org.mx"
+        rss_urls: []
+      - name: "Alacero"
+        domain: "alacero.org"
+        rss_urls: []
+    search_queries:
+      - "site:reportacero.com OR site:canacero.org.mx OR site:alacero.org acero Mexico arancel OR produccion OR inversion"
+      - "Mexico steel tariff USMCA OR Ternium Mexico OR AHMSA restructuring OR steel production"
+    demand_queries:
+      - "Mexico automotive manufacturing OR construction nearshoring"
+
+  - code: "BR"
+    name_ko: "브라질"
+    name_en: "Brazil"
+    agent_name: "BrazilSteelAgent"
+    language: "en"
+    google_news_hl: "en"
+    google_news_gl: "US"
+    google_news_ceid: "US:en"
+    free_sites:
+      - name: "Instituto Aço Brasil"
+        domain: "acobrasil.org.br"
+        rss_urls: []
+      - name: "INDA"
+        domain: "inda.org.br"
+        rss_urls: []
+      - name: "Portal Metálica"
+        domain: "metalica.com.br"
+        rss_urls: []
+      - name: "Alacero"
+        domain: "alacero.org"
+        rss_urls: []
+    search_queries:
+      - "Brazil steel tariff OR quota OR Gerdau"
+      - "Brazil steel production OR Usiminas OR ArcelorMittal"
+    demand_queries:
+      - "Brazil automotive production OR construction infrastructure"
+
+  - code: "ZA"
+    name_ko: "남아공"
+    name_en: "South Africa"
+    agent_name: "SouthAfricaSteelAgent"
+    language: "en"
+    google_news_hl: "en"
+    google_news_gl: "ZA"
+    google_news_ceid: "ZA:en"
+    free_sites:
+      - name: "Engineering News"
+        domain: "engineeringnews.co.za"
+        rss_urls: []
+      - name: "Mining Weekly"
+        domain: "miningweekly.com"
+        rss_urls: []
+      - name: "SAISI"
+        domain: "saisi.org"
+        rss_urls: []
+      - name: "SEIFSA"
+        domain: "seifsa.co.za"
+        rss_urls: []
+    search_queries:
+      - "site:engineeringnews.co.za OR site:miningweekly.com OR site:seifsa.co.za steel ArcelorMittal OR tariff OR restructuring"
+      - "South Africa steel ArcelorMittal South Africa OR SAISI OR ITAC steel tariff OR carbon tax"
+    demand_queries:
+      - "South Africa automotive manufacturing OR construction infrastructure steel demand"
+
+  - code: "ME"
+    name_ko: "중동"
+    name_en: "Middle East"
+    agent_name: "MiddleEastSteelAgent"
+    language: "en"
+    google_news_hl: "en"
+    google_news_gl: "AE"
+    google_news_ceid: "AE:en"
+    free_sites:
+      - name: "MEsteel"
+        domain: "mesteel.com"
+        rss_urls: []
+      - name: "AISU (아랍철강연맹)"
+        domain: "aisusteel.org"
+        rss_urls: ["https://aisusteel.org/feed/"]
+      - name: "SteelRadar"
+        domain: "steelradar.com"
+        rss_urls: []
+      - name: "GMK Center (MENA)"
+        domain: "gmk.center"
+        rss_urls: []
+    search_queries:
+      - "Saudi Arabia steel OR UAE steel OR Oman green steel"
+      - "Middle East steel DRI OR Hadeed OR EMSTEEL"
+      - "site:aisusteel.org OR site:steelradar.com steel"
+    demand_queries:
+      - "Saudi Arabia construction OR UAE infrastructure projects"
