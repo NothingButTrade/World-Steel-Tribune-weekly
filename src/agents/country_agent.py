@@ -58,7 +58,7 @@ class CountrySteelAgent:
 2. 철강 수요산업 기사 (필수 1건):
    - 자동차, 조선, 건설, 인프라, 가전, 에너지·플랜트 등 철강 수요산업의 주요 기사를 **정확히 1건** 선정하여 `demand_article`에 작성하세요 (`is_demand_industry: true`, `topic_ko: "철강 수요산업"`).
 3. 분량 및 문체:
-   - 각 기사의 `summary_ko`는 **공백 포함 480~530자 내외(500글자 내외)**의 정제된 한국어 경제지(Financial Times) 문체로 작성하세요.
+   - 각 기사의 `summary_ko`는 **반드시 공백 포함 480~550자(최소 450자 이상)**의 정제된 한국어 경제지(Financial Times) 문체로 충실히 작성하세요. (짧은 2~3문장 요약 금지)
    - 반드시 제공된 기사의 사실(수치, 기업명, 날짜, 정책명)에 근거하며, 없는 사실을 지어내지 마세요.
 4. 전략적 시사점 (`implications_ko`):
    - 각 기사마다 **포스코(POSCO), 한국철강(국내 철강사), 글로벌 철강업 관점의 시사점**을 구체적으로 180~250자 내외로 작성하세요.
@@ -126,7 +126,11 @@ class CountrySteelAgent:
         genai.configure(api_key=api_key)
         model = genai.GenerativeModel(
             model_name=self.model_name,
-            generation_config={"response_mime_type": "application/json", "temperature": 0.25},
+            generation_config={
+                "response_mime_type": "application/json",
+                "temperature": 0.25,
+                "max_output_tokens": 8192,
+            },
         )
         prompt = self.build_prompt(articles)
         response = model.generate_content(prompt)
