@@ -158,15 +158,14 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;0,6..96,900;1,6..96,600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&family=Gothic+A1:wght@400;600;700&family=Gowun+Batang:wght@400;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700;900&display=swap" rel="stylesheet" />
   <style>
     /* =========================================================================
        THEME 1: FINANCIAL TIMES (FT)
        - Salmon Pink (#FFF1E5) + Deep Claret (#990F3D)
-       - Display: Financier Display spirit (Cormorant Garamond / Noto Serif KR)
-       - Body: Georgia / Noto Serif KR (Origami Design System)
-       - UI/Data: Metric spirit (DM Sans / Noto Sans KR)
-       - Generous whitespace, modular cards, warm editorial elegance
+       - Display: Cormorant Garamond + Gowun Batang (refined British serif elegance)
+       - Body: Georgia + Gowun Batang (airy magazine legibility)
+       - UI/Data: DM Sans + Noto Sans KR (Metric spirit)
        ========================================================================= */
     :root,
     html[data-theme="ft"] {{
@@ -194,51 +193,51 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
       --badge-green-fg: #0D7680;
       --badge-demand-bg: #D6E4F2;
       --badge-demand-fg: #0F5499;
-      --font-display: 'Cormorant Garamond', 'Noto Serif KR', Georgia, serif;
-      --font-body: Georgia, 'Noto Serif KR', 'Times New Roman', serif;
+      --font-display: 'Cormorant Garamond', 'Gowun Batang', Georgia, serif;
+      --font-body: Georgia, 'Gowun Batang', 'Times New Roman', serif;
       --font-ui: 'DM Sans', 'Noto Sans KR', -apple-system, sans-serif;
-      --body-line-height: 1.80;
+      --body-line-height: 1.85;
       --card-radius: 2px;
       --grid-gap: 24px;
     }}
 
     /* =========================================================================
-       THEME 2: WALL STREET JOURNAL (WSJ)
-       - Broadsheet Off-White (#FCFBF7) + Jet Black (#1A1A1A) + Minimal WSJ Red (#C00000)
-       - Display: Escrow Condensed spirit (Bodoni Moda high-contrast Scotch Roman)
-       - Body: Exchange spirit (Newsreader tight broadsheet serif)
-       - Data/UI/Rubrics: Retina Narrow spirit (Barlow Condensed uppercase + tabular-nums)
-       - 0px radius, hairline rules, high-density scrolling broadsheet + Hedcut portrait
+       THEME 2: WALL STREET JOURNAL (WSJ — Authentic wsj.com Digital Broadsheet)
+       - Stark Pure White (#FFFFFF) + Neutral Cool Gray (#F4F4F4 / #D6D6D6)
+       - Jet Black Ink (#111111) + Minimal WSJ Red (#C00000)
+       - Display: Libre Baskerville (Escrow Scotch Roman) + Noto Serif KR 900 (heavy black weight)
+       - Body: Newsreader (Exchange) + Noto Serif KR 400 (dense newspaper rhythm)
+       - Data/UI/Rubrics: Barlow Condensed (Retina Narrow) + Gothic A1 + tabular-nums
        ========================================================================= */
     html[data-theme="wsj"] {{
-      --ft-paper: #FCFBF7;
-      --ft-paper-alt: #F4F2EC;
-      --ft-paper-soft: #F7F5EF;
-      --ft-card-bg: #FCFBF7;
-      --ft-controls-bg: rgba(252, 251, 247, 0.97);
-      --ft-ink: #1A1A1A;
+      --ft-paper: #FFFFFF;
+      --ft-paper-alt: #F4F4F4;
+      --ft-paper-soft: #F5F5F5;
+      --ft-card-bg: #FFFFFF;
+      --ft-controls-bg: rgba(255, 255, 255, 0.98);
+      --ft-ink: #111111;
       --ft-ink-soft: #222222;
-      --ft-muted: #55524C;
+      --ft-muted: #555555;
       --ft-claret: #C00000;
-      --ft-imp-bg: #F5F3ED;
-      --ft-imp-accent: #1A1A1A;
-      --ft-oxford: #1A1A1A;
-      --ft-teal: #1A1A1A;
-      --ft-rule: #D4D0C8;
-      --ft-rule-dark: #1A1A1A;
-      --ft-demand-border: #1A1A1A;
+      --ft-imp-bg: #F4F4F4;
+      --ft-imp-accent: #111111;
+      --ft-oxford: #111111;
+      --ft-teal: #111111;
+      --ft-rule: #D6D6D6;
+      --ft-rule-dark: #111111;
+      --ft-demand-border: #111111;
       --badge-core-bg: transparent;
-      --badge-core-fg: #1A1A1A;
+      --badge-core-fg: #111111;
       --badge-trade-bg: transparent;
       --badge-trade-fg: #C00000;
       --badge-green-bg: transparent;
-      --badge-green-fg: #1A1A1A;
-      --badge-demand-bg: #1A1A1A;
-      --badge-demand-fg: #FCFBF7;
-      --font-display: 'Bodoni Moda', 'Noto Serif KR', Georgia, serif;
+      --badge-green-fg: #111111;
+      --badge-demand-bg: #111111;
+      --badge-demand-fg: #FFFFFF;
+      --font-display: 'Libre Baskerville', 'Noto Serif KR', Georgia, serif;
       --font-body: 'Newsreader', 'Noto Serif KR', Georgia, serif;
-      --font-ui: 'Barlow Condensed', 'Noto Sans KR', sans-serif;
-      --body-line-height: 1.62;
+      --font-ui: 'Barlow Condensed', 'Gothic A1', sans-serif;
+      --body-line-height: 1.58;
       --card-radius: 0px;
       --grid-gap: 16px;
     }}
@@ -583,8 +582,8 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
       width: 78px;
       height: 92px;
       margin: 0 0 8px 14px;
-      border: 1px solid #1A1A1A;
-      background: #FCFBF7;
+      border: 1px solid #111111;
+      background: #FFFFFF;
       padding: 4px;
       text-align: center;
     }}
@@ -594,7 +593,7 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
       font-size: 9px;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: #55524C;
+      color: #555555;
       margin-top: 2px;
     }}
 
@@ -603,56 +602,58 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
     }}
 
     html[data-theme="wsj"] .editor-note-card {{
-      background: #FCFBF7;
-      border: 1px solid #D4D0C8;
+      background: #FFFFFF;
+      border: 1px solid #D6D6D6;
       border-top: 2px solid #C00000;
       border-radius: 0;
       padding: 14px 16px;
     }}
 
     html[data-theme="wsj"] .takeaways-card {{
-      background: #F7F5EF;
-      border: 1px solid #D4D0C8;
-      border-top: 2px solid #1A1A1A;
+      background: #F4F4F4;
+      border: 1px solid #D6D6D6;
+      border-top: 2px solid #111111;
       border-radius: 0;
       padding: 14px 16px;
     }}
 
     html[data-theme="wsj"] .section-header {{
       border-top: 2px solid #C00000;
-      border-bottom: 1px solid #1A1A1A;
+      border-bottom: 1px solid #111111;
       padding: 8px 0 6px;
     }}
 
     html[data-theme="wsj"] .section-title {{
       font-family: var(--font-display);
-      letter-spacing: -0.015em;
+      font-weight: 900;
+      letter-spacing: -0.025em;
     }}
 
     html[data-theme="wsj"] .articles-grid {{
       gap: 0;
-      border-top: 1px solid #D4D0C8;
+      border-top: 1px solid #D6D6D6;
     }}
 
     html[data-theme="wsj"] .article-card {{
-      background: transparent;
+      background: #FFFFFF;
       border: none;
-      border-bottom: 1px solid #D4D0C8;
-      border-right: 1px solid #D4D0C8;
+      border-bottom: 1px solid #D6D6D6;
+      border-right: 1px solid #D6D6D6;
       border-radius: 0;
       padding: 14px 16px;
     }}
 
     html[data-theme="wsj"] .article-title {{
       font-family: var(--font-display);
-      font-size: 19px;
-      line-height: 1.3;
-      letter-spacing: -0.015em;
+      font-weight: 900;
+      font-size: 18.5px;
+      line-height: 1.28;
+      letter-spacing: -0.025em;
     }}
 
     html[data-theme="wsj"] .article-summary {{
-      font-size: 13.8px;
-      line-height: 1.62;
+      font-size: 13.6px;
+      line-height: 1.58;
     }}
 
     html[data-theme="wsj"] .topic-badge {{
@@ -672,16 +673,16 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
     }}
 
     html[data-theme="wsj"] .implication-box {{
-      background: #F5F3ED;
+      background: #F4F4F4;
       border-left: 2px solid #C00000;
       padding: 8px 11px;
     }}
 
     html[data-theme="wsj"] .demand-card {{
-      background: #F4F2EC;
-      border: 1px solid #D4D0C8;
-      border-top: 2px solid #1A1A1A;
-      border-left: 1px solid #D4D0C8;
+      background: #F4F4F4;
+      border: 1px solid #D6D6D6;
+      border-top: 2px solid #111111;
+      border-left: 1px solid #D6D6D6;
     }}
 
     html[data-theme="wsj"] .nav-pill,
@@ -1097,11 +1098,11 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
                 </pattern>
               </defs>
               <!-- Classic WSJ Stipple Hedcut Editor Bust -->
-              <rect width="80" height="84" fill="#FCFBF7"/>
+              <rect width="80" height="84" fill="#FFFFFF"/>
               <path d="M12 84 C14 66 24 60 40 60 C56 60 66 66 68 84 Z" fill="url(#hedcutDots)" stroke="#1A1A1A" stroke-width="1"/>
-              <path d="M33 60 L40 74 L47 60" fill="#FCFBF7" stroke="#1A1A1A" stroke-width="0.9"/>
+              <path d="M33 60 L40 74 L47 60" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
               <path d="M38 66 L40 79 L42 66 Z" fill="#1A1A1A"/>
-              <ellipse cx="40" cy="36" rx="16" ry="20" fill="#FCFBF7" stroke="#1A1A1A" stroke-width="1.1"/>
+              <ellipse cx="40" cy="36" rx="16" ry="20" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.1"/>
               <path d="M24 34 C24 18 32 13 40 13 C49 13 56 19 56 34 C53 26 47 22 40 22 C33 22 27 26 24 34 Z" fill="url(#hedcutDots)" stroke="#1A1A1A" stroke-width="0.8"/>
               <path d="M27 39 C29 51 34 55 40 55 C46 55 51 51 53 39" fill="url(#hedcutFine)" opacity="0.55"/>
               <circle cx="34" cy="35" r="1.4" fill="#1A1A1A"/>
