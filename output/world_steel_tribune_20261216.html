@@ -1,25 +1,78 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="ft">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>World Steel Tribune — 2026-12-16 23:23 KST</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('wst_theme');
+        if (saved === 'wsj' || saved === 'ft') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,600&display=swap" rel="stylesheet" />
   <style>
-    :root {
+    :root,
+    html[data-theme="ft"] {
       --ft-paper: #FFF1E5;
       --ft-paper-alt: #F2DFCE;
       --ft-paper-soft: #F7E9DD;
+      --ft-card-bg: #FFF6EE;
+      --ft-controls-bg: rgba(255, 241, 229, 0.96);
       --ft-ink: #1A1A1A;
       --ft-ink-soft: #33302E;
       --ft-muted: #66605C;
       --ft-claret: #990F3D;
+      --ft-imp-bg: rgba(153, 15, 61, 0.055);
+      --ft-imp-accent: #990F3D;
       --ft-oxford: #0F5499;
       --ft-teal: #0D7680;
       --ft-rule: #CCC1B7;
       --ft-rule-dark: #1A1A1A;
+      --ft-demand-border: #C9B5A3;
+      --badge-core-bg: #EAD6C5;
+      --badge-core-fg: #1A1A1A;
+      --badge-trade-bg: #F5D5DE;
+      --badge-trade-fg: #990F3D;
+      --badge-green-bg: #D2E8E9;
+      --badge-green-fg: #0D7680;
+      --badge-demand-bg: #D6E4F2;
+      --badge-demand-fg: #0F5499;
+      --masthead-font: 'Playfair Display', Georgia, serif;
+    }
+
+    html[data-theme="wsj"] {
+      --ft-paper: #FFFFFF;
+      --ft-paper-alt: #F4F4F4;
+      --ft-paper-soft: #F8F8F8;
+      --ft-card-bg: #FFFFFF;
+      --ft-controls-bg: rgba(255, 255, 255, 0.97);
+      --ft-ink: #111111;
+      --ft-ink-soft: #222222;
+      --ft-muted: #555555;
+      --ft-claret: #111111;
+      --ft-imp-bg: #F4F7FA;
+      --ft-imp-accent: #0274B6;
+      --ft-oxford: #0274B6;
+      --ft-teal: #1E6B52;
+      --ft-rule: #D9D9D9;
+      --ft-rule-dark: #111111;
+      --ft-demand-border: #CCCCCC;
+      --badge-core-bg: #FFFFFF;
+      --badge-core-fg: #111111;
+      --badge-trade-bg: #111111;
+      --badge-trade-fg: #FFFFFF;
+      --badge-green-bg: #EDF5F2;
+      --badge-green-fg: #1E6B52;
+      --badge-demand-bg: #EAF3FA;
+      --badge-demand-fg: #0274B6;
+      --masthead-font: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
     }
 
     * { box-sizing: border-box; }
@@ -32,6 +85,7 @@
       font-family: 'Noto Serif KR', Georgia, 'Times New Roman', serif;
       line-height: 1.72;
       -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
     .page-wrap {
@@ -78,7 +132,7 @@
     }
 
     .masthead-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--masthead-font);
       font-size: clamp(34px, 5vw, 58px);
       font-weight: 900;
       letter-spacing: 1.5px;
@@ -88,8 +142,18 @@
       text-transform: uppercase;
     }
 
+    html[data-theme="wsj"] .masthead {
+      border-top: 2px solid var(--ft-rule-dark);
+      padding-top: 16px;
+    }
+
+    html[data-theme="wsj"] .masthead-title {
+      font-weight: 700;
+      letter-spacing: 2.5px;
+    }
+
     .masthead-subtitle {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--masthead-font);
       font-style: italic;
       font-size: 16px;
       color: var(--ft-muted);
@@ -115,11 +179,12 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(255, 241, 229, 0.96);
+      background: var(--ft-controls-bg);
       backdrop-filter: blur(4px);
       border-bottom: 1px solid var(--ft-rule);
       padding: 10px 0;
       margin-bottom: 26px;
+      transition: background-color 0.25s ease;
     }
 
     .nav-row {
@@ -188,6 +253,86 @@
       background: var(--ft-claret);
       border-color: var(--ft-claret);
       color: #fff;
+    }
+
+    .right-tools {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* FT <-> WSJ Theme Toggle Switch */
+    .theme-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--ft-paper-soft);
+      border: 1px solid var(--ft-rule);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11.5px;
+      user-select: none;
+    }
+
+    .theme-label {
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: var(--ft-muted);
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    .theme-label.active {
+      color: var(--ft-claret);
+    }
+
+    html[data-theme="wsj"] .theme-label.active {
+      color: #0274B6;
+    }
+
+    .switch-track {
+      position: relative;
+      display: inline-block;
+      width: 38px;
+      height: 20px;
+      cursor: pointer;
+    }
+
+    .switch-track input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .switch-thumb {
+      position: absolute;
+      inset: 0;
+      background-color: #990F3D;
+      border-radius: 999px;
+      transition: background-color 0.22s ease;
+    }
+
+    .switch-thumb::before {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      left: 3px;
+      top: 3px;
+      background-color: #FFF1E5;
+      border-radius: 50%;
+      transition: transform 0.22s ease, background-color 0.22s ease;
+    }
+
+    .switch-track input:checked + .switch-thumb {
+      background-color: #111111;
+    }
+
+    .switch-track input:checked + .switch-thumb::before {
+      transform: translateX(18px);
+      background-color: #FFFFFF;
     }
 
     .print-btn {
@@ -396,12 +541,17 @@
     }
 
     .article-card {
-      background: #FFF6EE;
+      background: var(--ft-card-bg);
       border: 1px solid var(--ft-rule);
       padding: 18px 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    html[data-theme="wsj"] .article-card {
+      border-top: 2px solid var(--ft-ink);
     }
 
     .demand-spotlight-wrap {
@@ -419,7 +569,7 @@
 
     .demand-card {
       background: var(--ft-paper-alt);
-      border: 1px solid #C9B5A3;
+      border: 1px solid var(--ft-demand-border);
       border-left: 4px solid var(--ft-oxford);
     }
 
@@ -439,15 +589,20 @@
       border-radius: 2px;
     }
 
-    .badge-core { background: #EAD6C5; color: var(--ft-ink); }
-    .badge-trade { background: #F5D5DE; color: var(--ft-claret); }
-    .badge-green { background: #D2E8E9; color: var(--ft-teal); }
-    .badge-demand { background: #D6E4F2; color: var(--ft-oxford); }
+    html[data-theme="wsj"] .topic-badge {
+      border: 1px solid #CFCFCF;
+      border-radius: 0;
+    }
+
+    .badge-core { background: var(--badge-core-bg); color: var(--badge-core-fg); }
+    .badge-trade { background: var(--badge-trade-bg); color: var(--badge-trade-fg); }
+    .badge-green { background: var(--badge-green-bg); color: var(--badge-green-fg); }
+    .badge-demand { background: var(--badge-demand-bg); color: var(--badge-demand-fg); }
 
     .score-pill {
       font-size: 11.5px;
       font-weight: 700;
-      color: var(--ft-claret);
+      color: var(--ft-imp-accent);
     }
 
     .article-title {
@@ -467,8 +622,8 @@
     }
 
     .implication-box {
-      background: rgba(153, 15, 61, 0.055);
-      border-left: 3px solid var(--ft-claret);
+      background: var(--ft-imp-bg);
+      border-left: 3px solid var(--ft-imp-accent);
       padding: 10px 13px;
       margin-bottom: 10px;
     }
@@ -477,7 +632,7 @@
       font-family: 'Noto Sans KR', sans-serif;
       font-size: 11.5px;
       font-weight: 700;
-      color: var(--ft-claret);
+      color: var(--ft-imp-accent);
       margin-bottom: 4px;
     }
 
@@ -552,7 +707,7 @@
 
     @media print {
       .controls-bar { display: none !important; }
-      body { background: #FFF1E5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      body { background: var(--ft-paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .country-section { break-inside: avoid-page; }
       .article-card { break-inside: avoid; }
     }
@@ -607,7 +762,17 @@
 <button class="topic-filter-btn" data-filter="탄소세">탄소세</button>
 <button class="topic-filter-btn" data-filter="철강 수요산업">철강 수요산업</button>
         </div>
-        <button class="print-btn" onclick="window.print()">인쇄 / PDF 저장</button>
+        <div class="right-tools">
+          <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ)">
+            <span class="theme-label active" id="label-ft">FT</span>
+            <label class="switch-track" title="Financial Times ↔ Wall Street Journal 디자인 전환">
+              <input type="checkbox" id="theme-toggle" />
+              <span class="switch-thumb"></span>
+            </label>
+            <span class="theme-label" id="label-wsj">WSJ</span>
+          </div>
+          <button class="print-btn" onclick="window.print()">인쇄 / PDF 저장</button>
+        </div>
       </div>
     </nav>
 
@@ -1585,6 +1750,30 @@
 
   <script>
     (function () {
+      // 1. FT <-> WSJ Theme Toggle Switch
+      const htmlEl = document.documentElement;
+      const toggle = document.getElementById('theme-toggle');
+      const labelFt = document.getElementById('label-ft');
+      const labelWsj = document.getElementById('label-wsj');
+
+      function applyTheme(theme) {
+        const mode = theme === 'wsj' ? 'wsj' : 'ft';
+        htmlEl.setAttribute('data-theme', mode);
+        if (toggle) toggle.checked = (mode === 'wsj');
+        if (labelFt) labelFt.classList.toggle('active', mode === 'ft');
+        if (labelWsj) labelWsj.classList.toggle('active', mode === 'wsj');
+        try { localStorage.setItem('wst_theme', mode); } catch (e) {}
+      }
+
+      applyTheme(htmlEl.getAttribute('data-theme') || 'ft');
+
+      if (toggle) {
+        toggle.addEventListener('change', () => applyTheme(toggle.checked ? 'wsj' : 'ft'));
+      }
+      if (labelFt) labelFt.addEventListener('click', () => applyTheme('ft'));
+      if (labelWsj) labelWsj.addEventListener('click', () => applyTheme('wsj'));
+
+      // 2. Topic Filter Buttons
       const buttons = document.querySelectorAll('.topic-filter-btn');
       const cards = document.querySelectorAll('.country-section .article-card');
       const sections = document.querySelectorAll('.country-section');

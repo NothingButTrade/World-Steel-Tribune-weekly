@@ -45,23 +45,45 @@ def _render_archive_html(editions_index: List[dict], archive_path: Path) -> None
     items_html = "\n".join(rows) if rows else "<p>아직 발행된 호가 없습니다.</p>"
 
     doc = f"""<!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="ft">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>World Steel Tribune — 주간 발행 아카이브</title>
+  <script>
+    (function () {{
+      try {{
+        var saved = localStorage.getItem('wst_theme');
+        if (saved === 'wsj' || saved === 'ft') {{
+          document.documentElement.setAttribute('data-theme', saved);
+        }}
+      }} catch (e) {{}}
+    }})();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
   <style>
-    :root {{
+    :root,
+    html[data-theme="ft"] {{
       --ft-paper: #FFF1E5;
-      --ft-paper-soft: #F7E9DD;
+      --ft-card-bg: #FFF6EE;
       --ft-ink: #1A1A1A;
       --ft-muted: #66605C;
       --ft-claret: #990F3D;
       --ft-oxford: #0F5499;
       --ft-rule: #CCC1B7;
+      --masthead-font: 'Playfair Display', Georgia, serif;
+    }}
+    html[data-theme="wsj"] {{
+      --ft-paper: #FFFFFF;
+      --ft-card-bg: #FFFFFF;
+      --ft-ink: #111111;
+      --ft-muted: #555555;
+      --ft-claret: #0274B6;
+      --ft-oxford: #0274B6;
+      --ft-rule: #D9D9D9;
+      --masthead-font: 'Libre Baskerville', Georgia, serif;
     }}
     body {{
       margin: 0;
@@ -90,14 +112,21 @@ def _render_archive_html(editions_index: List[dict], archive_path: Path) -> None
       text-transform: uppercase;
     }}
     h1 {{
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--masthead-font);
       font-size: clamp(30px, 5vw, 48px);
       margin: 6px 0 8px;
       text-transform: uppercase;
     }}
+    .header-actions {{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }}
     .top-link {{
       display: inline-block;
-      margin-top: 8px;
       font-family: 'Noto Sans KR', sans-serif;
       font-size: 13px;
       font-weight: 700;
@@ -107,8 +136,19 @@ def _render_archive_html(editions_index: List[dict], archive_path: Path) -> None
       padding: 6px 14px;
       border-radius: 2px;
     }}
+    .theme-btn {{
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--ft-rule);
+      background: var(--ft-card-bg);
+      color: var(--ft-ink);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }}
     .archive-item {{
-      background: #FFF6EE;
+      background: var(--ft-card-bg);
       border: 1px solid var(--ft-rule);
       border-left: 4px solid var(--ft-claret);
       padding: 16px 20px;
@@ -153,12 +193,27 @@ def _render_archive_html(editions_index: List[dict], archive_path: Path) -> None
     <header>
       <div class="kicker">Weekly Global Steel Intelligence · Issue Archive</div>
       <h1>World Steel Tribune</h1>
-      <a href="index.html" class="top-link">&larr; 최신 발행본 보기</a>
+      <div class="header-actions">
+        <a href="index.html" class="top-link">&larr; 최신 발행본 보기</a>
+        <button class="theme-btn" id="archive-theme-btn">FT ↔ WSJ 전환</button>
+      </div>
     </header>
     <main>
       {items_html}
     </main>
   </div>
+  <script>
+    (function () {{
+      var btn = document.getElementById('archive-theme-btn');
+      if (!btn) return;
+      btn.addEventListener('click', function () {{
+        var cur = document.documentElement.getAttribute('data-theme') || 'ft';
+        var next = cur === 'wsj' ? 'ft' : 'wsj';
+        document.documentElement.setAttribute('data-theme', next);
+        try {{ localStorage.setItem('wst_theme', next); }} catch (e) {{}}
+      }});
+    }})();
+  </script>
 </body>
 </html>
 """
