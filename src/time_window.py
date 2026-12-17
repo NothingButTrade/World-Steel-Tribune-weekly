@@ -1,8 +1,8 @@
 """KST time-window utilities for World Steel Tribune.
 
 Production schedule:
-- Runs every Saturday at 10:00 KST (Asia/Seoul).
-- Collects news published after the previous Saturday at 09:00 KST.
+- Runs every Saturday at 09:42 KST (Asia/Seoul) via GitHub Actions (off-peak cron to finish before 10:00 KST).
+- Collects news published after the previous Saturday at 09:30 KST (~15-min overlap buffer, zero gaps).
 
 Test mode (--test-week):
 - Collects news published within the last 7 days from current KST time.
@@ -59,15 +59,15 @@ def compute_weekly_window(
         start_kst = now_kst - timedelta(days=days)
         return TimeWindow(start_kst=start_kst, end_kst=now_kst)
 
-    # Find the previous Saturday at 09:00 KST.
+    # Find the previous Saturday at 09:30 KST.
     # Python weekday(): Monday=0, ..., Saturday=5, Sunday=6.
     days_since_saturday = (now_kst.weekday() - 5) % 7
     candidate_sat = (now_kst - timedelta(days=days_since_saturday)).replace(
-        hour=9, minute=0, second=0, microsecond=0
+        hour=9, minute=30, second=0, microsecond=0
     )
 
-    # If today is Saturday at or after 09:00 (e.g., Saturday 10:00 publish run),
-    # "previous Saturday 09:00" is 7 days prior so we capture the full past week.
+    # If today is Saturday at or after 09:30 (e.g., Saturday 09:42 publish run),
+    # "previous Saturday 09:30" is 7 days prior so we capture the full past week.
     if days_since_saturday == 0 and now_kst >= candidate_sat:
         start_kst = candidate_sat - timedelta(days=7)
     elif candidate_sat > now_kst:

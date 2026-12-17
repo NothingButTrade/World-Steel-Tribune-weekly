@@ -2,8 +2,8 @@ name: Publish Weekly World Steel Tribune
 
 on:
   schedule:
-    # Every Saturday at 01:00 UTC = Saturday 10:00 AM KST (Asia/Seoul)
-    - cron: "0 1 * * 6"
+    # Every Saturday at 00:42 UTC = Saturday 09:42 AM KST (avoids :00 cron congestion so edition is live before 10:00 KST)
+    - cron: "42 0 * * 6"
   workflow_dispatch:
     inputs:
       test_week:
@@ -84,7 +84,8 @@ jobs:
           git add docs/ data/curated_edition_*.json output/world_steel_tribune_*.html output/latest.html output/latest_email.html
           if ! git diff --cached --quiet; then
             git commit -m "chore: publish World Steel Tribune weekly edition ($(TZ=Asia/Seoul date +'%Y-%m-%d'))"
-            git push
+            git pull --rebase origin main
+            git push origin main
           else
             echo "No changes to commit."
           fi
