@@ -158,7 +158,7 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&family=Gothic+A1:wght@400;600;700&family=Gowun+Batang:wght@400;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&family=Gothic+A1:wght@400;600;700&family=Gowun+Batang:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700;900&family=Playfair:ital,opsz,wdth,wght@0,5..1200,87.5,700;0,5..1200,87.5,900&display=swap" rel="stylesheet" />
   <style>
     /* =========================================================================
        THEME 1: FINANCIAL TIMES (FT)
@@ -234,7 +234,7 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
       --badge-green-fg: #111111;
       --badge-demand-bg: #111111;
       --badge-demand-fg: #FFFFFF;
-      --font-display: 'Libre Baskerville', 'Noto Serif KR', Georgia, serif;
+      --font-display: 'Playfair', 'Noto Serif KR', Georgia, serif;
       --font-body: 'Newsreader', 'Noto Serif KR', Georgia, serif;
       --font-ui: 'Barlow Condensed', 'Gothic A1', sans-serif;
       --body-line-height: 1.58;
@@ -316,9 +316,12 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
     }}
 
     html[data-theme="wsj"] .masthead-title {{
+      font-family: 'Playfair', 'Noto Serif KR', Georgia, serif;
       font-weight: 900;
-      letter-spacing: 0.06em;
-      font-stretch: condensed;
+      font-variation-settings: 'wdth' 87.5, 'opsz' 72;
+      letter-spacing: 0.05em;
+      transform: scaleY(1.1);
+      display: inline-block;
     }}
 
     html[data-theme="wsj"] .masthead-kicker {{
@@ -571,8 +574,11 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
     }}
 
     html[data-theme="wsj"] .lead-headline {{
-      letter-spacing: -0.02em;
-      line-height: 1.18;
+      font-family: 'Playfair', 'Noto Serif KR', Georgia, serif;
+      font-variation-settings: 'wdth' 87.5, 'opsz' 48;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.22;
     }}
 
     /* WSJ Hedcut Stipple Portrait (visible ONLY in WSJ mode) */
@@ -624,8 +630,9 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
     }}
 
     html[data-theme="wsj"] .section-title {{
-      font-family: var(--font-display);
-      font-weight: 900;
+      font-family: 'Playfair', 'Noto Serif KR', Georgia, serif;
+      font-variation-settings: 'wdth' 87.5, 'opsz' 48;
+      font-weight: 700;
       letter-spacing: -0.025em;
     }}
 
@@ -644,11 +651,12 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
     }}
 
     html[data-theme="wsj"] .article-title {{
-      font-family: var(--font-display);
-      font-weight: 900;
+      font-family: 'Playfair', 'Noto Serif KR', Georgia, serif;
+      font-variation-settings: 'wdth' 87.5, 'opsz' 36;
+      font-weight: 700;
       font-size: 18.5px;
       line-height: 1.28;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.03em;
     }}
 
     html[data-theme="wsj"] .article-summary {{
