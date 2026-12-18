@@ -140,16 +140,75 @@ def _render_archive_html(editions_index: List[dict], archive_path: Path) -> None
       padding: 6px 14px;
       border-radius: 2px;
     }}
-    .theme-btn {{
-      font-family: 'Noto Sans KR', sans-serif;
-      font-size: 12px;
-      font-weight: 700;
-      border: 1px solid var(--ft-rule);
+    .archive-top-bar {{
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--ft-rule);
+    }}
+    .theme-switch {{
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
       background: var(--ft-card-bg);
-      color: var(--ft-ink);
-      padding: 6px 12px;
+      border: 1px solid var(--ft-rule);
+      padding: 3px 10px;
       border-radius: 999px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11.5px;
+      user-select: none;
+    }}
+    .theme-label {{
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: var(--ft-muted);
       cursor: pointer;
+      transition: color 0.2s ease;
+    }}
+    .theme-label.active {{
+      color: var(--ft-claret);
+    }}
+    html[data-theme="wsj"] .theme-label.active {{
+      color: #C00000;
+    }}
+    .switch-track {{
+      position: relative;
+      display: inline-block;
+      width: 38px;
+      height: 20px;
+      cursor: pointer;
+    }}
+    .switch-track input {{
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }}
+    .switch-thumb {{
+      position: absolute;
+      inset: 0;
+      background-color: #990F3D;
+      border-radius: 999px;
+      transition: background-color 0.22s ease;
+    }}
+    .switch-thumb::before {{
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      left: 3px;
+      top: 3px;
+      background-color: #FFF1E5;
+      border-radius: 50%;
+      transition: transform 0.22s ease, background-color 0.22s ease;
+    }}
+    .switch-track input:checked + .switch-thumb {{
+      background-color: #1A1A1A;
+    }}
+    .switch-track input:checked + .switch-thumb::before {{
+      transform: translateX(18px);
+      background-color: #FCFBF7;
     }}
     .archive-item {{
       background: var(--ft-card-bg);
@@ -194,12 +253,21 @@ def _render_archive_html(editions_index: List[dict], archive_path: Path) -> None
 </head>
 <body>
   <div class="wrap">
+    <div class="archive-top-bar">
+      <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ)">
+        <span class="theme-label active" id="label-ft">FT</span>
+        <label class="switch-track" title="Financial Times ↔ Wall Street Journal 디자인 전환">
+          <input type="checkbox" id="theme-toggle" />
+          <span class="switch-thumb"></span>
+        </label>
+        <span class="theme-label" id="label-wsj">WSJ</span>
+      </div>
+    </div>
     <header>
       <div class="kicker">Weekly Global Steel Intelligence · Issue Archive</div>
       <h1>World Steel Tribune</h1>
       <div class="header-actions">
         <a href="index.html" class="top-link">&larr; 최신 발행본 보기</a>
-        <button class="theme-btn" id="archive-theme-btn">FT ↔ WSJ 전환</button>
       </div>
     </header>
     <main>
@@ -208,14 +276,26 @@ def _render_archive_html(editions_index: List[dict], archive_path: Path) -> None
   </div>
   <script>
     (function () {{
-      var btn = document.getElementById('archive-theme-btn');
-      if (!btn) return;
-      btn.addEventListener('click', function () {{
-        var cur = document.documentElement.getAttribute('data-theme') || 'ft';
-        var next = cur === 'wsj' ? 'ft' : 'wsj';
-        document.documentElement.setAttribute('data-theme', next);
-        try {{ localStorage.setItem('wst_theme', next); }} catch (e) {{}}
-      }});
+      var htmlEl = document.documentElement;
+      var toggle = document.getElementById('theme-toggle');
+      var labelFt = document.getElementById('label-ft');
+      var labelWsj = document.getElementById('label-wsj');
+
+      function applyTheme(theme) {{
+        var mode = theme === 'wsj' ? 'wsj' : 'ft';
+        htmlEl.setAttribute('data-theme', mode);
+        if (toggle) toggle.checked = (mode === 'wsj');
+        if (labelFt) labelFt.classList.toggle('active', mode === 'ft');
+        if (labelWsj) labelWsj.classList.toggle('active', mode === 'wsj');
+        try {{ localStorage.setItem('wst_theme', mode); }} catch (e) {{}}
+      }}
+
+      applyTheme(htmlEl.getAttribute('data-theme') || 'ft');
+      if (toggle) {{
+        toggle.addEventListener('change', function () {{ applyTheme(toggle.checked ? 'wsj' : 'ft'); }});
+      }}
+      if (labelFt) labelFt.addEventListener('click', function () {{ applyTheme('ft'); }});
+      if (labelWsj) labelWsj.addEventListener('click', function () {{ applyTheme('wsj'); }});
     }})();
   </script>
 </body>
@@ -235,18 +315,25 @@ def sync_github_pages(edition: WeeklyEdition, rendered_html: Path, docs_dir: Pat
     archived_path = editions_dir / archived_filename
     shutil.copyfile(rendered_html, archived_path)
 
-    # Inject a subtle archive link into the latest docs/index.html utility bar
+    # Inject a subtle archive link into the latest docs/index.html utility bar (left of theme switch)
     latest_html_text = rendered_html.read_text(encoding="utf-8")
     archive_link_snippet = (
-        '<a href="archive.html" style="color:#990F3D;font-weight:700;text-decoration:none;'
-        'margin-left:10px;">지난 호 아카이브 &rarr;</a>'
+        '<a href="archive.html" style="color:var(--ft-claret);font-weight:700;text-decoration:none;">'
+        '지난 호 아카이브 &rarr;</a>'
     )
     if "archive.html" not in latest_html_text:
-        latest_html_text = latest_html_text.replace(
-            "(12개국 데스크)</div>",
-            f"(12개국 데스크) {archive_link_snippet}</div>",
-            1,
-        )
+        if "<!--ARCHIVE_LINK_SLOT-->" in latest_html_text:
+            latest_html_text = latest_html_text.replace(
+                "<!--ARCHIVE_LINK_SLOT-->",
+                archive_link_snippet,
+                1,
+            )
+        else:
+            latest_html_text = latest_html_text.replace(
+                "(12개국 데스크)</div>",
+                f"(12개국 데스크) {archive_link_snippet}</div>",
+                1,
+            )
     index_path = docs_dir / "index.html"
     index_path.write_text(latest_html_text, encoding="utf-8")
 

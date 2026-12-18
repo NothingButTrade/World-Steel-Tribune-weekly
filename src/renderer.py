@@ -280,6 +280,13 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
       color: var(--ft-ink);
     }}
 
+    .utility-right {{
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }}
+
     /* FT Masthead */
     .masthead {{
       text-align: center;
@@ -1024,7 +1031,7 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
     }}
 
     @media print {{
-      .controls-bar {{ display: none !important; }}
+      .controls-bar, .theme-switch {{ display: none !important; }}
       body {{ background: var(--ft-paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
       .country-section {{ break-inside: avoid-page; }}
       .article-card {{ break-inside: avoid; }}
@@ -1036,7 +1043,17 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
     <div class="utility-bar">
       <div><strong>{_esc(edition.edition_number)}</strong> · 매주 토요일 오전 10:00 KST 발행</div>
       <div>수집 기간: <strong>{_esc(win_start_disp)} ~ {_esc(win_end_disp)} KST</strong></div>
-      <div>스크리닝 <strong>{edition.total_raw_articles}건</strong> → 최종 선별 <strong>{edition.total_selected_articles}건</strong> (12개국 데스크)</div>
+      <div class="utility-right">
+        <!--ARCHIVE_LINK_SLOT-->
+        <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ)">
+          <span class="theme-label active" id="label-ft">FT</span>
+          <label class="switch-track" title="Financial Times ↔ Wall Street Journal 디자인 전환">
+            <input type="checkbox" id="theme-toggle" />
+            <span class="switch-thumb"></span>
+          </label>
+          <span class="theme-label" id="label-wsj">WSJ</span>
+        </div>
+      </div>
     </div>
 
     <header class="masthead">
@@ -1061,14 +1078,6 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
           {topic_buttons}
         </div>
         <div class="right-tools">
-          <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ)">
-            <span class="theme-label active" id="label-ft">FT</span>
-            <label class="switch-track" title="Financial Times ↔ Wall Street Journal 디자인 전환">
-              <input type="checkbox" id="theme-toggle" />
-              <span class="switch-thumb"></span>
-            </label>
-            <span class="theme-label" id="label-wsj">WSJ</span>
-          </div>
           <button class="print-btn" onclick="window.print()">인쇄 / PDF 저장</button>
         </div>
       </div>

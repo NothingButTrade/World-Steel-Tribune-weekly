@@ -138,6 +138,13 @@
       color: var(--ft-ink);
     }
 
+    .utility-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
     /* FT Masthead */
     .masthead {
       text-align: center;
@@ -882,7 +889,7 @@
     }
 
     @media print {
-      .controls-bar { display: none !important; }
+      .controls-bar, .theme-switch { display: none !important; }
       body { background: var(--ft-paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .country-section { break-inside: avoid-page; }
       .article-card { break-inside: avoid; }
@@ -894,7 +901,17 @@
     <div class="utility-bar">
       <div><strong>Vol. 2026 · Issue 51</strong> · 매주 토요일 오전 10:00 KST 발행</div>
       <div>수집 기간: <strong>2026-12-12 09:00 ~ 2026-12-16 23:23 KST</strong></div>
-      <div>스크리닝 <strong>232건</strong> → 최종 선별 <strong>40건</strong> (12개국 데스크) <a href="archive.html" style="color:#990F3D;font-weight:700;text-decoration:none;margin-left:10px;">지난 호 아카이브 &rarr;</a></div>
+      <div class="utility-right">
+        <a href="archive.html" style="color:var(--ft-claret);font-weight:700;text-decoration:none;">지난 호 아카이브 &rarr;</a>
+        <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ)">
+          <span class="theme-label active" id="label-ft">FT</span>
+          <label class="switch-track" title="Financial Times ↔ Wall Street Journal 디자인 전환">
+            <input type="checkbox" id="theme-toggle" />
+            <span class="switch-thumb"></span>
+          </label>
+          <span class="theme-label" id="label-wsj">WSJ</span>
+        </div>
+      </div>
     </div>
 
     <header class="masthead">
@@ -939,14 +956,6 @@
 <button class="topic-filter-btn" data-filter="철강 수요산업">철강 수요산업</button>
         </div>
         <div class="right-tools">
-          <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ)">
-            <span class="theme-label active" id="label-ft">FT</span>
-            <label class="switch-track" title="Financial Times ↔ Wall Street Journal 디자인 전환">
-              <input type="checkbox" id="theme-toggle" />
-              <span class="switch-thumb"></span>
-            </label>
-            <span class="theme-label" id="label-wsj">WSJ</span>
-          </div>
           <button class="print-btn" onclick="window.print()">인쇄 / PDF 저장</button>
         </div>
       </div>
