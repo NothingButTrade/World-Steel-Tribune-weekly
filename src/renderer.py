@@ -56,11 +56,15 @@ def _render_article_card(art: CuratedArticle, country_code: str) -> str:
         <span class="topic-badge {badge_cls}">{_esc(art.topic_ko)}</span>
         <span class="score-pill" title="편집장 시사점 평가 점수">★ {score_str} / 5.0</span>
       </div>
-      <h3 class="article-title">{_esc(art.title_ko)}</h3>
-      <p class="article-summary">{_esc(art.summary_ko)}</p>
-      <div class="implication-box">
-        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
-        <p class="implication-text">{_esc(art.implications_ko)}</p>
+      <div class="chosun-body-row">
+        <div class="vertical-article-flow">
+          <h3 class="article-title">{_esc(art.title_ko)}</h3>
+          <p class="article-summary">{_esc(art.summary_ko)}</p>
+        </div>
+        <div class="implication-box">
+          <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+          <p class="implication-text">{_esc(art.implications_ko)}</p>
+        </div>
       </div>
       {editor_html}
       <div class="article-sources">
@@ -95,7 +99,7 @@ def _render_country_desk(desk: CountryDigest) -> str:
       <div class="articles-grid">
         {core_html}
       </div>
-      {f'<div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>{demand_html}</div>' if demand_html else ''}
+      {f'<div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DOWNSTREAM SPOTLIGHT · 철강 수요산업 주요 동향</div>{demand_html}</div>' if demand_html else ''}
     </section>
     """
 
@@ -150,7 +154,7 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
     (function () {{
       try {{
         var saved = localStorage.getItem('wst_theme');
-        if (saved === 'wsj' || saved === 'ft') {{
+        if (saved === 'wsj' || saved === 'ft' || saved === 'chosun') {{
           document.documentElement.setAttribute('data-theme', saved);
         }}
       }} catch (e) {{}}
@@ -158,7 +162,7 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&family=Gothic+A1:wght@400;600;700&family=Gowun+Batang:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700;900&family=Playfair:ital,opsz,wdth,wght@0,5..1200,87.5,700;0,5..1200,87.5,900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&family=Gothic+A1:wght@400;600;700&family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700;900&family=Playfair:ital,opsz,wdth,wght@0,5..1200,87.5,700;0,5..1200,87.5,900&family=Song+Myung&display=swap" rel="stylesheet" />
   <style>
     /* =========================================================================
        THEME 1: FINANCIAL TIMES (FT)
@@ -240,6 +244,790 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
       --body-line-height: 1.58;
       --card-radius: 0px;
       --grid-gap: 16px;
+    }}
+
+    /* =========================================================================
+       THEME 3: 1970s CHOSUN ILBO (조선일보 — 1970년대 활판 윤전기 2도 인쇄)
+       - Aged yellowish newsprint (#E8DEC6) + subtle paper grain
+       - Warm letterpress charcoal ink (#1F1B16) + 2-color press red (#A4261E)
+       - Display: Song Myung + Noto Serif KR 900 (classic metal movable type)
+       - Body: Nanum Myeongjo + Noto Serif KR 400 (dense editorial rhythm)
+       - Features: Double-ruled masthead w/ ear boxes, inverted lead kicker,
+                   double-framed Editor's column (社說/萬物相 mood), vertical rules
+       ========================================================================= */
+    html[data-theme="chosun"] {{
+      --ft-paper: #D6C8A8;
+      --ft-paper-alt: #CFC09E;
+      --ft-paper-soft: #D4C6A6;
+      --ft-card-bg: #DFD3B6;
+      --ft-controls-bg: rgba(214, 200, 168, 0.96);
+      --ft-ink: #1D1813;
+      --ft-ink-soft: #29231C;
+      --ft-muted: #524738;
+      --ft-claret: #9A221B;
+      --ft-imp-bg: rgba(29, 24, 19, 0.055);
+      --ft-imp-accent: #9A221B;
+      --ft-oxford: #26343B;
+      --ft-teal: #2A3D34;
+      --ft-rule: #8E7F64;
+      --ft-rule-dark: #1D1813;
+      --ft-demand-border: #1D1813;
+      --badge-core-bg: transparent;
+      --badge-core-fg: #1D1813;
+      --badge-trade-bg: #9A221B;
+      --badge-trade-fg: #ECE3CE;
+      --badge-green-bg: transparent;
+      --badge-green-fg: #2A3D34;
+      --badge-demand-bg: #1D1813;
+      --badge-demand-fg: #E6DAC0;
+      --font-display: 'Song Myung', 'Noto Serif KR', Georgia, serif;
+      --font-body: 'Nanum Myeongjo', 'Noto Serif KR', Georgia, serif;
+      --font-ui: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      --body-line-height: 1.68;
+      --card-radius: 0px;
+      --grid-gap: 0px;
+    }}
+
+    html[data-theme="chosun"] body {{
+      background-color: #D6C8A8;
+      background-image:
+        radial-gradient(rgba(74, 56, 32, 0.085) 1px, transparent 0),
+        radial-gradient(rgba(96, 74, 42, 0.055) 1px, transparent 0),
+        radial-gradient(ellipse at 20% 15%, rgba(235, 224, 196, 0.28) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 80%, rgba(118, 92, 54, 0.14) 0%, transparent 60%),
+        linear-gradient(180deg, rgba(96, 76, 44, 0.14) 0%, rgba(255,255,255,0) 12%, rgba(255,255,255,0) 88%, rgba(96, 76, 44, 0.18) 100%);
+      background-size: 22px 22px, 11px 11px, 100% 100%, 100% 100%, 100% 100%;
+      background-position: 0 0, 5px 9px, 0 0, 0 0, 0 0;
+      letter-spacing: -0.012em;
+    }}
+
+    html[data-theme="chosun"] .page-wrap {{
+      background: rgba(226, 214, 186, 0.56);
+      border-left: 1px solid #A89775;
+      border-right: 1px solid #A89775;
+      box-shadow: 0 0 34px rgba(56, 40, 20, 0.18);
+    }}
+
+    /* 1970s Chosun Ilbo Masthead & Ear Boxes */
+    .chosun-masthead-grid {{
+      display: contents;
+    }}
+    .chosun-ear,
+    .chosun-hanja-banner,
+    .chosun-section-stamp {{
+      display: none;
+    }}
+
+    html[data-theme="chosun"] .masthead {{
+      border-top: 4px double #1F1B16;
+      border-bottom: 4px double #1F1B16;
+      padding: 12px 0 10px;
+      position: relative;
+      background: rgba(226, 214, 186, 0.35);
+    }}
+
+    html[data-theme="chosun"] .chosun-masthead-grid {{
+      display: grid;
+      grid-template-columns: 150px 1fr 150px;
+      align-items: center;
+      gap: 14px;
+      padding: 0 4px;
+    }}
+
+    html[data-theme="chosun"] .chosun-ear {{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border: 1.5px solid #1D1813;
+      outline: 1px solid #1D1813;
+      outline-offset: 2px;
+      padding: 8px 6px;
+      background: #E2D7BC;
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      font-size: 11px;
+      line-height: 1.45;
+      color: #1D1813;
+      text-align: center;
+    }}
+
+    html[data-theme="chosun"] .chosun-ear strong {{
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #A4261E;
+      letter-spacing: 0.08em;
+      border-bottom: 1px solid #9E9077;
+      padding-bottom: 2px;
+      margin-bottom: 3px;
+      width: 100%;
+    }}
+
+    html[data-theme="chosun"] .chosun-hanja-banner {{
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Song Myung', 'Noto Serif KR', serif;
+      font-size: 15px;
+      font-weight: 400;
+      letter-spacing: 0.36em;
+      color: #A4261E;
+      border-top: 1px solid #A4261E;
+      border-bottom: 1px solid #A4261E;
+      padding: 2px 12px;
+      margin-top: 6px;
+    }}
+
+    html[data-theme="chosun"] .masthead-kicker {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      font-size: 11px;
+      letter-spacing: 0.28em;
+      color: #1F1B16;
+      margin-bottom: 4px;
+    }}
+
+    html[data-theme="chosun"] .masthead-title {{
+      font-family: 'Song Myung', 'Noto Serif KR', Georgia, serif;
+      font-size: clamp(32px, 4.4vw, 52px);
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      color: #1F1B16;
+      text-shadow: 0.6px 0.6px 0 rgba(31, 27, 22, 0.28);
+    }}
+
+    html[data-theme="chosun"] .masthead-subtitle {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      font-style: normal;
+      font-size: 13.5px;
+      letter-spacing: 0.08em;
+      color: #5A5043;
+      margin-top: 6px;
+    }}
+
+    html[data-theme="chosun"] .masthead-dateline {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      border-top: 1px solid #1F1B16;
+      margin-top: 10px;
+      padding-top: 7px;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }}
+
+    html[data-theme="chosun"] .utility-bar {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      border-bottom: 1px solid #9E9077;
+      font-size: 12px;
+    }}
+
+    html[data-theme="chosun"] .controls-bar {{
+      border-bottom: 2px solid #1D1813;
+      background: rgba(214, 200, 168, 0.96);
+    }}
+
+    html[data-theme="chosun"] .nav-label,
+    html[data-theme="chosun"] .nav-pill,
+    html[data-theme="chosun"] .topic-filter-btn,
+    html[data-theme="chosun"] .print-btn {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      border-radius: 0;
+    }}
+
+    html[data-theme="chosun"] .nav-pill {{
+      background: #EFE6D0;
+      border: 1px solid #8A7D66;
+      font-weight: 700;
+    }}
+
+    html[data-theme="chosun"] .nav-pill:hover {{
+      background: #1F1B16;
+      color: #EFE6D0;
+    }}
+
+    html[data-theme="chosun"] .topic-filter-btn.active,
+    html[data-theme="chosun"] .topic-filter-btn:hover {{
+      background: #A4261E;
+      border-color: #A4261E;
+      color: #F5EFE0;
+    }}
+
+    /* 1970s Front Page & Inverted Headline Kicker */
+    html[data-theme="chosun"] .front-page {{
+      grid-template-columns: 1.12fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+      padding-bottom: 22px;
+      border-bottom: 4px double #1F1B16;
+    }}
+
+    html[data-theme="chosun"] .lead-story-box {{
+      border-right: 1.5px solid #1F1B16;
+      padding-right: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }}
+
+    html[data-theme="chosun"] .lead-kicker {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      font-weight: 800;
+      color: #1F1B16;
+      letter-spacing: 0.06em;
+    }}
+
+    html[data-theme="chosun"] .lead-kicker > span:first-child {{
+      background: #1F1B16;
+      color: #EFE6D0;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      letter-spacing: 0.12em;
+    }}
+
+    html[data-theme="chosun"] .lead-headline {{
+      font-family: 'Song Myung', 'Noto Serif KR', serif;
+      font-size: clamp(28px, 3.4vw, 40px);
+      font-weight: 400;
+      line-height: 1.24;
+      letter-spacing: -0.025em;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #A4261E;
+      text-shadow: 0.35px 0.35px 0 rgba(31, 27, 22, 0.25);
+    }}
+
+    html[data-theme="chosun"] .lead-summary {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      font-size: 15px;
+      line-height: 1.78;
+    }}
+
+    html[data-theme="chosun"] .lead-summary::first-letter {{
+      font-family: 'Song Myung', 'Noto Serif KR', serif;
+      font-weight: 400;
+      color: #EFE6D0;
+      background: #A4261E;
+      padding: 4px 7px 2px;
+      margin-right: 8px;
+      margin-top: 4px;
+      font-size: 40px;
+      line-height: 0.9;
+    }}
+
+    /* 1970s 社說 / 萬物相 + 戰略要旨 Unified Double-Framed Sidebar */
+    html[data-theme="chosun"] .editor-sidebar {{
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: stretch;
+      gap: 0;
+      background: #E2D7BC;
+      border: 2px solid #1D1813;
+      box-shadow: inset 0 0 0 2px #E2D7BC, inset 0 0 0 3px #1D1813;
+      padding: 12px 12px 12px 12px;
+    }}
+
+    html[data-theme="chosun"] .editor-note-card {{
+      flex: 1 1 50%;
+      min-width: 0;
+      background: transparent;
+      border: none;
+      border-left: 1.5px dotted #7A6E5A;
+      box-shadow: none;
+      padding: 4px 4px 4px 10px;
+      display: flex;
+      flex-direction: column;
+    }}
+
+    html[data-theme="chosun"] .editor-note-card .sidebar-label {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      display: inline-block;
+      align-self: flex-start;
+      background: #A4261E;
+      color: #F5EFE0;
+      padding: 2px 7px;
+      font-size: 9.5px;
+      letter-spacing: 0.08em;
+    }}
+
+    html[data-theme="chosun"] .editor-note-card .sidebar-title {{
+      font-family: 'Song Myung', 'Noto Serif KR', serif;
+      font-size: 17px;
+      font-weight: 400;
+      border-bottom: 1.5px solid #1F1B16;
+      padding-bottom: 5px;
+      margin: 6px 0 8px;
+      letter-spacing: 0.02em;
+    }}
+
+    html[data-theme="chosun"] .editor-note-text {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      font-size: 12.6px;
+      line-height: 1.64;
+    }}
+
+    html[data-theme="chosun"] .takeaways-card {{
+      flex: 1 1 50%;
+      min-width: 0;
+      background: rgba(215, 200, 168, 0.32);
+      border: none;
+      padding: 4px 10px 4px 6px;
+      display: flex;
+      flex-direction: column;
+    }}
+
+    html[data-theme="chosun"] .takeaways-card .sidebar-label {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      font-size: 9.5px;
+      letter-spacing: 0.06em;
+      color: #5A5043;
+      padding: 2px 0;
+    }}
+
+    html[data-theme="chosun"] .takeaways-card .sidebar-title {{
+      font-family: 'Song Myung', 'Noto Serif KR', serif;
+      font-size: 16.5px;
+      font-weight: 400;
+      border-bottom: 1px dotted #5A5043;
+      padding-bottom: 5px;
+      margin: 6px 0 8px;
+    }}
+
+    /* 1970s Vertical Writing for Takeaways (금주 포스코·한국철강업 핵심 시사점) */
+    html[data-theme="chosun"] .takeaways-list {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      text-combine-upright: digits 2;
+      height: 410px;
+      width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      margin: 0;
+      padding: 6px 2px 6px 0;
+      font-size: 12.1px;
+      line-height: 1.56;
+      list-style-position: inside;
+      flex: 1 1 auto;
+    }}
+
+    html[data-theme="chosun"] .takeaways-list li {{
+      margin: 0 0 0 5px;
+    }}
+
+    /* 1970s Regional Desk Headers & Vertical Column Print Grid */
+    html[data-theme="chosun"] .country-section {{
+      border-bottom: 2px solid #1F1B16;
+    }}
+
+    html[data-theme="chosun"] .section-header {{
+      border-top: 3px solid #1F1B16;
+      border-bottom: 1px solid #1F1B16;
+      padding: 8px 6px 6px;
+      background: rgba(215, 200, 168, 0.45);
+    }}
+
+    html[data-theme="chosun"] .country-code-tag {{
+      background: #A4261E;
+      color: #F5EFE0;
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      border-radius: 0;
+    }}
+
+    html[data-theme="chosun"] .section-title {{
+      font-family: 'Song Myung', 'Noto Serif KR', serif;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+    }}
+
+    html[data-theme="chosun"] .section-title-en {{
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: #5A5043;
+    }}
+
+    html[data-theme="chosun"] .agent-meta,
+    html[data-theme="chosun"] .agent-badge,
+    html[data-theme="chosun"] .desk-brief {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+    }}
+
+    html[data-theme="chosun"] .desk-brief {{
+      background: #E2D6BC;
+      border-left: 3px solid #1F1B16;
+      border-bottom: 1px dashed #9E9077;
+    }}
+
+    html[data-theme="chosun"] .articles-grid {{
+      gap: 0;
+      border-top: 1.5px solid #1F1B16;
+      border-left: 1px solid #9E9077;
+    }}
+
+    html[data-theme="chosun"] .article-card {{
+      background: #DFD3B6;
+      border: none;
+      border-right: 1px solid #8E7F64;
+      border-bottom: 1px solid #8E7F64;
+      border-radius: 0;
+      padding: 15px 17px;
+    }}
+
+    html[data-theme="chosun"] .article-title {{
+      font-family: 'Song Myung', 'Noto Serif KR', serif;
+      font-weight: 400;
+      font-size: 19px;
+      line-height: 1.32;
+      letter-spacing: -0.02em;
+      color: #1F1B16;
+    }}
+
+    html[data-theme="chosun"] .article-summary {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      font-size: 13.7px;
+      line-height: 1.68;
+      color: #2D2720;
+    }}
+
+    html[data-theme="chosun"] .card-meta,
+    html[data-theme="chosun"] .topic-badge,
+    html[data-theme="chosun"] .implication-label,
+    html[data-theme="chosun"] .implication-text,
+    html[data-theme="chosun"] .editor-pick-note,
+    html[data-theme="chosun"] .article-sources {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+    }}
+
+    html[data-theme="chosun"] .topic-badge {{
+      border: 1px solid #1F1B16;
+      border-radius: 0;
+      font-weight: 800;
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+    }}
+
+    html[data-theme="chosun"] .badge-trade {{
+      border-color: #A4261E;
+    }}
+
+    html[data-theme="chosun"] .implication-box {{
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: stretch;
+      gap: 10px;
+      background: rgba(164, 38, 30, 0.055);
+      border-left: none;
+      border-right: 4px double #A4261E;
+      border-top: 1px dotted #9E9077;
+      border-bottom: 1px dotted #9E9077;
+      padding: 10px 10px 10px 12px;
+      overflow-x: auto;
+      overflow-y: hidden;
+    }}
+
+    html[data-theme="chosun"] .implication-label {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      word-break: keep-all;
+      font-size: 11px;
+      line-height: 1.35;
+      margin: 0;
+      padding-left: 8px;
+      border-left: 1px solid #A4261E;
+      flex-shrink: 0;
+    }}
+
+    html[data-theme="chosun"] .implication-text {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      text-combine-upright: digits 2;
+      font-size: 12.6px;
+      line-height: 1.75;
+      text-align: justify;
+      margin: 0;
+      height: 155px;
+      flex: 1 1 auto;
+    }}
+
+    html[data-theme="chosun"] .lead-story-box .implication-text {{
+      height: 132px;
+    }}
+
+    html[data-theme="chosun"] .demand-spotlight-wrap .implication-text {{
+      height: 105px;
+    }}
+
+    html[data-theme="chosun"] .demand-spotlight-header {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      color: #1F1B16;
+      background: #DFD2B5;
+      border-top: 1.5px solid #1F1B16;
+      border-left: 1.5px solid #1F1B16;
+      border-right: 1.5px solid #1F1B16;
+      display: inline-block;
+      padding: 3px 10px;
+      margin-bottom: 0;
+      letter-spacing: 0.1em;
+    }}
+
+    html[data-theme="chosun"] .demand-card {{
+      background: #D7C9A9;
+      border: 1.5px solid #1D1813;
+      border-left: 4px solid #1D1813;
+    }}
+
+    html[data-theme="chosun"] .chosun-section-stamp {{
+      display: inline-block;
+      border: 1px solid #A4261E;
+      color: #A4261E;
+      font-family: 'Song Myung', 'Noto Serif KR', serif;
+      font-size: 11px;
+      padding: 0 5px;
+      margin-left: 6px;
+      letter-spacing: 0.12em;
+    }}
+
+    html[data-theme="chosun"] .ft-footer {{
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+      border-top: 4px double #1F1B16;
+      color: #2D2720;
+    }}
+
+    /* Default: wrappers are transparent so FT & WSJ stay 100% unchanged */
+    .chosun-body-row,
+    .vertical-article-flow,
+    .vertical-lead-flow {{
+      display: contents;
+    }}
+
+    /* 1970s Authentic Vertical Writing (種書 / 세로쓰기, 우→좌)
+       Implication/summary box sits cleanly in the remaining space to the LEFT */
+    html[data-theme="chosun"] .lead-story-box {{
+      min-width: 0;
+    }}
+
+    html[data-theme="chosun"] .editor-sidebar {{
+      min-width: 0;
+    }}
+
+    html[data-theme="chosun"] .chosun-body-row {{
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: stretch;
+      justify-content: space-between;
+      gap: 12px;
+      height: 425px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 10px 4px 12px;
+      margin: 6px 0 12px;
+      border-top: 1px dotted #9E9077;
+      border-bottom: 1px dotted #9E9077;
+    }}
+
+    html[data-theme="chosun"] .chosun-lead-row {{
+      height: 315px;
+      border-top: 2px solid #9A221B;
+      border-bottom: 1.5px solid #1D1813;
+      background: rgba(214, 200, 168, 0.55);
+      padding: 12px 6px 14px;
+      margin: 8px 0 14px;
+      gap: 14px;
+    }}
+
+    html[data-theme="chosun"] .vertical-lead-flow {{
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: stretch;
+      gap: 16px;
+      height: 100%;
+      flex: 0 0 auto;
+    }}
+
+    html[data-theme="chosun"] .vertical-lead-flow .lead-headline {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      text-combine-upright: digits 2;
+      word-break: keep-all;
+      font-size: clamp(22px, 2.2vw, 27px);
+      line-height: 1.44;
+      letter-spacing: 0.02em;
+      border-bottom: none;
+      border-left: 2px solid #A4261E;
+      padding: 0 0 0 12px;
+      margin: 0;
+      height: 100%;
+      flex-shrink: 0;
+    }}
+
+    html[data-theme="chosun"] .vertical-lead-flow .lead-summary {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      text-combine-upright: digits 2;
+      height: 100%;
+      margin: 0;
+      font-size: 14.2px;
+      line-height: 1.76;
+      letter-spacing: 0.01em;
+      text-align: justify;
+    }}
+
+    html[data-theme="chosun"] .vertical-lead-flow .lead-summary::first-letter {{
+      float: none;
+      padding: 5px 4px;
+      margin: 0 0 6px 0;
+      font-size: 26px;
+      line-height: 1;
+      display: inline-block;
+    }}
+
+    html[data-theme="chosun"] .editor-note-text {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      text-combine-upright: digits 2;
+      height: 410px;
+      width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      font-size: 12.6px;
+      line-height: 1.62;
+      padding: 6px 2px 6px 0;
+      text-align: justify;
+      flex: 1 1 auto;
+    }}
+
+    html[data-theme="chosun"] .articles-grid {{
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0;
+      border-top: 1.5px solid #1F1B16;
+      border-left: 1px solid #9E9077;
+    }}
+
+    html[data-theme="chosun"] .article-card {{
+      min-width: 0;
+    }}
+
+    html[data-theme="chosun"] .vertical-article-flow {{
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: stretch;
+      gap: 12px;
+      height: 100%;
+      flex: 0 0 auto;
+    }}
+
+    html[data-theme="chosun"] .vertical-article-flow .article-title {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      text-combine-upright: digits 2;
+      word-break: keep-all;
+      height: 100%;
+      margin: 0;
+      padding-left: 10px;
+      border-left: 1.5px solid #A4261E;
+      font-size: 18px;
+      line-height: 1.42;
+      letter-spacing: 0.01em;
+      flex-shrink: 0;
+    }}
+
+    html[data-theme="chosun"] .vertical-article-flow .article-summary {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      text-combine-upright: digits 2;
+      height: 100%;
+      margin: 0;
+      font-size: 13.4px;
+      line-height: 1.66;
+      letter-spacing: 0.01em;
+      text-align: justify;
+    }}
+
+    /* Boxed implication summary fills the remaining LEFT space beside vertical text */
+    html[data-theme="chosun"] .chosun-body-row .implication-box {{
+      flex: 1 1 auto;
+      min-width: 112px;
+      height: 100%;
+      margin: 0;
+      padding: 8px 8px 8px 10px;
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: stretch;
+      gap: 8px;
+      background: rgba(164, 38, 30, 0.07);
+      border-left: 1px solid #C2B096;
+      border-right: 4px double #A4261E;
+      border-top: 1px solid #C2B096;
+      border-bottom: 1px solid #C2B096;
+      overflow-x: auto;
+      overflow-y: hidden;
+    }}
+
+    html[data-theme="chosun"] .chosun-body-row .implication-label {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      word-break: keep-all;
+      font-size: 10.5px;
+      line-height: 1.3;
+      margin: 0;
+      padding-left: 6px;
+      border-left: 1px solid #A4261E;
+      flex-shrink: 0;
+    }}
+
+    html[data-theme="chosun"] .chosun-body-row .implication-text {{
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      text-combine-upright: digits 2;
+      font-size: 12.6px;
+      line-height: 1.66;
+      text-align: justify;
+      margin: 0;
+      height: 100%;
+      flex: 0 0 auto;
+    }}
+
+    html[data-theme="chosun"] .demand-spotlight-wrap .chosun-body-row {{
+      height: 225px;
+    }}
+
+    /* Subtle retro scrollbar for vertical reading panels */
+    html[data-theme="chosun"] .chosun-body-row::-webkit-scrollbar,
+    html[data-theme="chosun"] .editor-note-text::-webkit-scrollbar,
+    html[data-theme="chosun"] .takeaways-list::-webkit-scrollbar,
+    html[data-theme="chosun"] .implication-box::-webkit-scrollbar {{
+      height: 6px;
+    }}
+    html[data-theme="chosun"] .chosun-body-row::-webkit-scrollbar-track,
+    html[data-theme="chosun"] .editor-note-text::-webkit-scrollbar-track,
+    html[data-theme="chosun"] .takeaways-list::-webkit-scrollbar-track,
+    html[data-theme="chosun"] .implication-box::-webkit-scrollbar-track {{
+      background: #DFD2B5;
+    }}
+    html[data-theme="chosun"] .chosun-body-row::-webkit-scrollbar-thumb,
+    html[data-theme="chosun"] .editor-note-text::-webkit-scrollbar-thumb,
+    html[data-theme="chosun"] .takeaways-list::-webkit-scrollbar-thumb,
+    html[data-theme="chosun"] .implication-box::-webkit-scrollbar-thumb {{
+      background: #8A7D66;
+    }}
+
+    @media (max-width: 920px) {{
+      html[data-theme="chosun"] .front-page {{
+        grid-template-columns: 1fr;
+      }}
+      html[data-theme="chosun"] .editor-sidebar {{
+        flex-direction: column;
+      }}
+      html[data-theme="chosun"] .editor-note-card {{
+        border-left: none;
+        border-bottom: 1.5px dotted #7A6E5A;
+        padding-bottom: 12px;
+      }}
+      html[data-theme="chosun"] .articles-grid {{
+        grid-template-columns: 1fr;
+      }}
+    }}
+
+    @media (max-width: 720px) {{
+      html[data-theme="chosun"] .chosun-masthead-grid {{
+        grid-template-columns: 1fr;
+      }}
+      html[data-theme="chosun"] .chosun-ear {{
+        display: none;
+      }}
     }}
 
     * {{ box-sizing: border-box; }}
@@ -458,77 +1246,65 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
       flex-wrap: wrap;
     }}
 
-    /* FT <-> WSJ Theme Toggle Switch */
+    /* FT / WSJ / 1970s Chosun Ilbo Segmented Theme Switcher */
     .theme-switch {{
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 2px;
       background: var(--ft-paper-soft);
       border: 1px solid var(--ft-rule);
-      padding: 3px 10px;
+      padding: 2px;
       border-radius: 999px;
       font-family: 'Noto Sans KR', sans-serif;
       font-size: 11.5px;
       user-select: none;
     }}
 
-    .theme-label {{
-      font-weight: 700;
-      letter-spacing: 0.6px;
+    .theme-btn {{
+      appearance: none;
+      border: none;
+      background: transparent;
       color: var(--ft-muted);
-      cursor: pointer;
-      transition: color 0.2s ease;
-    }}
-
-    .theme-label.active {{
-      color: var(--ft-claret);
-    }}
-
-    html[data-theme="wsj"] .theme-label.active {{
-      color: #C00000;
-    }}
-
-    .switch-track {{
-      position: relative;
-      display: inline-block;
-      width: 38px;
-      height: 20px;
-      cursor: pointer;
-    }}
-
-    .switch-track input {{
-      opacity: 0;
-      width: 0;
-      height: 0;
-    }}
-
-    .switch-thumb {{
-      position: absolute;
-      inset: 0;
-      background-color: #990F3D;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 3px 9px;
       border-radius: 999px;
-      transition: background-color 0.22s ease;
+      cursor: pointer;
+      transition: all 0.18s ease;
     }}
 
-    .switch-thumb::before {{
-      content: "";
-      position: absolute;
-      width: 14px;
-      height: 14px;
-      left: 3px;
-      top: 3px;
-      background-color: #FFF1E5;
-      border-radius: 50%;
-      transition: transform 0.22s ease, background-color 0.22s ease;
+    .theme-btn:hover {{
+      color: var(--ft-ink);
     }}
 
-    .switch-track input:checked + .switch-thumb {{
-      background-color: #1A1A1A;
+    .theme-btn.active {{
+      background: var(--ft-claret);
+      color: #FFFFFF;
     }}
 
-    .switch-track input:checked + .switch-thumb::before {{
-      transform: translateX(18px);
-      background-color: #FCFBF7;
+    html[data-theme="wsj"] .theme-switch,
+    html[data-theme="wsj"] .theme-btn,
+    html[data-theme="chosun"] .theme-switch,
+    html[data-theme="chosun"] .theme-btn {{
+      border-radius: 0;
+    }}
+
+    html[data-theme="wsj"] .theme-btn.active {{
+      background: #111111;
+      color: #FFFFFF;
+    }}
+
+    html[data-theme="chosun"] .theme-switch {{
+      border-color: #1F1B16;
+      background: #EFE6D0;
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+    }}
+
+    html[data-theme="chosun"] .theme-btn.active {{
+      background: #A4261E;
+      color: #F5EFE0;
     }}
 
     .print-btn {{
@@ -1045,25 +1821,37 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
       <div>수집 기간: <strong>{_esc(win_start_disp)} ~ {_esc(win_end_disp)} KST</strong></div>
       <div class="utility-right">
         <!--ARCHIVE_LINK_SLOT-->
-        <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ)">
-          <span class="theme-label active" id="label-ft">FT</span>
-          <label class="switch-track" title="Financial Times ↔ Wall Street Journal 디자인 전환">
-            <input type="checkbox" id="theme-toggle" />
-            <span class="switch-thumb"></span>
-          </label>
-          <span class="theme-label" id="label-wsj">WSJ</span>
+        <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ / 1970년대 조선일보)">
+          <button type="button" class="theme-btn active" data-theme-target="ft" title="Financial Times 스타일">FT</button>
+          <button type="button" class="theme-btn" data-theme-target="wsj" title="Wall Street Journal 스타일">WSJ</button>
+          <button type="button" class="theme-btn" data-theme-target="chosun" title="1970년대 조선일보 활판 인쇄 스타일">70s 조선</button>
         </div>
       </div>
     </div>
 
     <header class="masthead">
-      <div class="masthead-kicker">Global Steel Markets · Trade · Decarbonization · Demand Intelligence</div>
-      <h1 class="masthead-title">{_esc(edition.publication_name)}</h1>
-      <p class="masthead-subtitle">{_esc(edition.subtitle)}</p>
+      <div class="chosun-masthead-grid">
+        <div class="chosun-ear" aria-hidden="true">
+          <strong>週刊 發行</strong>
+          <span>{_esc(edition.edition_number)}</span>
+          <span>國際鐵鋼通信</span>
+        </div>
+        <div>
+          <div class="masthead-kicker">Global Steel Markets · Trade · Decarbonization · Demand Intelligence</div>
+          <h1 class="masthead-title">{_esc(edition.publication_name)}</h1>
+          <div class="chosun-hanja-banner" aria-hidden="true">世界鐵鋼日報 · 活版復古版</div>
+          <p class="masthead-subtitle">{_esc(edition.subtitle)}</p>
+        </div>
+        <div class="chosun-ear" aria-hidden="true">
+          <strong>編輯局</strong>
+          <span>12個國 特派員</span>
+          <span>POSCO 戰略</span>
+        </div>
+      </div>
       <div class="masthead-dateline">
         <span>발행일시: {_esc(pub_date_disp)}</span>
         <span>편집: Multi-Agent Regional Steel Desks &amp; Editor-in-Chief</span>
-        <span>관점: POSCO · 한국철강 · 글로벌 철강업</span>
+        <span>관점: POSCO · 한국철강 · 글로벌 철강업<span class="chosun-section-stamp" aria-hidden="true">特刊</span></span>
       </div>
     </header>
 
@@ -1090,11 +1878,15 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
           <span class="topic-badge {_topic_badge_class(lead.topic_ko, lead.is_demand_industry)}">{_esc(lead.topic_ko)}</span>
           <span class="score-pill">★ {lead.importance_score:.1f} / 5.0</span>
         </div>
-        <h2 class="lead-headline">{_esc(lead.title_ko)}</h2>
-        <p class="lead-summary">{_esc(lead.summary_ko)}</p>
-        <div class="implication-box">
-          <div class="implication-label">포스코 · 한국철강 · 철강업 핵심 시사점</div>
-          <p class="implication-text">{_esc(lead.implications_ko)}</p>
+        <div class="chosun-body-row chosun-lead-row">
+          <div class="vertical-lead-flow">
+            <h2 class="lead-headline">{_esc(lead.title_ko)}</h2>
+            <p class="lead-summary">{_esc(lead.summary_ko)}</p>
+          </div>
+          <div class="implication-box">
+            <div class="implication-label">포스코 · 한국철강 · 철강업 핵심 시사점</div>
+            <p class="implication-text">{_esc(lead.implications_ko)}</p>
+          </div>
         </div>
         {lead_editor_note}
         <div class="article-sources">
@@ -1160,28 +1952,96 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
 
   <script>
     (function () {{
-      // 1. FT <-> WSJ Theme Toggle Switch
+      // 1. FT / WSJ / 1970s Chosun Ilbo Theme Switcher
       const htmlEl = document.documentElement;
-      const toggle = document.getElementById('theme-toggle');
-      const labelFt = document.getElementById('label-ft');
-      const labelWsj = document.getElementById('label-wsj');
+      const themeButtons = document.querySelectorAll('.theme-btn[data-theme-target]');
+
+      function fitChosunVerticalRows() {{
+        const rows = document.querySelectorAll('.chosun-body-row');
+        const isChosun = htmlEl.getAttribute('data-theme') === 'chosun';
+        rows.forEach((row) => {{
+          if (!isChosun) {{
+            row.style.height = '';
+            return;
+          }}
+          const avail = row.clientWidth;
+          if (!avail || avail < 220) return;
+
+          const isLead = row.classList.contains('chosun-lead-row');
+          const isSpotlight = !!row.closest('.demand-spotlight-wrap');
+          const minH = isSpotlight ? 150 : (isLead ? 220 : 280);
+          const maxH = isSpotlight ? 310 : (isLead ? 460 : 540);
+          const startH = isSpotlight ? 215 : (isLead ? 315 : 410);
+
+          const measureOverflow = (h) => {{
+            row.style.height = h + 'px';
+            const impBox = row.querySelector('.implication-box');
+            const rowOver = row.scrollWidth - row.clientWidth;
+            const impOver = impBox ? (impBox.scrollWidth - impBox.clientWidth) : 0;
+            return Math.max(rowOver, impOver);
+          }};
+
+          const measureSlack = () => {{
+            const flow = row.querySelector('.vertical-article-flow, .vertical-lead-flow');
+            const impBox = row.querySelector('.implication-box');
+            const impText = impBox ? impBox.querySelector('.implication-text') : null;
+            const impLabel = impBox ? impBox.querySelector('.implication-label') : null;
+            if (!flow || !impBox || !impText) return 0;
+            const flowW = flow.getBoundingClientRect().width;
+            const impUsed = (impText.getBoundingClientRect().width || 0)
+              + (impLabel ? impLabel.getBoundingClientRect().width : 0) + 34;
+            return avail - (flowW + impUsed + 16);
+          }};
+
+          let h = startH;
+          row.style.height = h + 'px';
+
+          // Step down if there is excess empty space on the left (pack edge-to-edge)
+          let guard = 0;
+          while (guard < 16 && h > minH && measureSlack() > 38 && measureOverflow(h) <= 2) {{
+            h = Math.max(minH, h - 18);
+            row.style.height = h + 'px';
+            guard++;
+          }}
+
+          // Step up slightly if anything overflows horizontally (prevent clipping/scrollbars)
+          guard = 0;
+          while (guard < 18 && h < maxH && measureOverflow(h) > 2) {{
+            h = Math.min(maxH, h + 16);
+            row.style.height = h + 'px';
+            guard++;
+          }}
+        }});
+      }}
 
       function applyTheme(theme) {{
-        const mode = theme === 'wsj' ? 'wsj' : 'ft';
+        const mode = (theme === 'wsj' || theme === 'chosun') ? theme : 'ft';
         htmlEl.setAttribute('data-theme', mode);
-        if (toggle) toggle.checked = (mode === 'wsj');
-        if (labelFt) labelFt.classList.toggle('active', mode === 'ft');
-        if (labelWsj) labelWsj.classList.toggle('active', mode === 'wsj');
+        themeButtons.forEach((btn) => {{
+          const active = btn.getAttribute('data-theme-target') === mode;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }});
         try {{ localStorage.setItem('wst_theme', mode); }} catch (e) {{}}
+        requestAnimationFrame(() => {{
+          fitChosunVerticalRows();
+          if (document.fonts && document.fonts.ready) {{
+            document.fonts.ready.then(fitChosunVerticalRows);
+          }}
+        }});
       }}
+
+      let resizeTimer = null;
+      window.addEventListener('resize', () => {{
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(fitChosunVerticalRows, 120);
+      }});
 
       applyTheme(htmlEl.getAttribute('data-theme') || 'ft');
 
-      if (toggle) {{
-        toggle.addEventListener('change', () => applyTheme(toggle.checked ? 'wsj' : 'ft'));
-      }}
-      if (labelFt) labelFt.addEventListener('click', () => applyTheme('ft'));
-      if (labelWsj) labelWsj.addEventListener('click', () => applyTheme('wsj'));
+      themeButtons.forEach((btn) => {{
+        btn.addEventListener('click', () => applyTheme(btn.getAttribute('data-theme-target')));
+      }});
 
       // 2. Topic Filter Buttons
       const buttons = document.querySelectorAll('.topic-filter-btn');

@@ -8,7 +8,7 @@
     (function () {
       try {
         var saved = localStorage.getItem('wst_theme');
-        if (saved === 'wsj' || saved === 'ft') {
+        if (saved === 'wsj' || saved === 'ft' || saved === 'chosun') {
           document.documentElement.setAttribute('data-theme', saved);
         }
       } catch (e) {}
@@ -16,7 +16,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;700&family=Gothic+A1:wght@400;600;700&family=Gowun+Batang:wght@400;700&family=Newsreader:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700;900&family=Playfair:ital,opsz,wdth,wght@0,5..1200,87.5,700;0,5..1200,87.5,900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;700&family=Gothic+A1:wght@400;600;700&family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&family=Newsreader:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700;900&family=Playfair:ital,opsz,wdth,wght@0,5..1200,87.5,700;0,5..1200,87.5,900&family=Song+Myung&display=swap" rel="stylesheet" />
   <style>
     :root,
     html[data-theme="ft"] {
@@ -42,6 +42,18 @@
       --masthead-font: 'Playfair', 'Noto Serif KR', Georgia, serif;
       --body-font: 'Newsreader', 'Noto Serif KR', Georgia, serif;
       --ui-font: 'Barlow Condensed', 'Gothic A1', sans-serif;
+    }
+    html[data-theme="chosun"] {
+      --ft-paper: #D6C8A8;
+      --ft-card-bg: #DFD3B6;
+      --ft-ink: #1D1813;
+      --ft-muted: #524738;
+      --ft-claret: #9A221B;
+      --ft-oxford: #26343B;
+      --ft-rule: #8E7F64;
+      --masthead-font: 'Song Myung', 'Noto Serif KR', Georgia, serif;
+      --body-font: 'Nanum Myeongjo', 'Noto Serif KR', Georgia, serif;
+      --ui-font: 'Nanum Myeongjo', 'Noto Serif KR', serif;
     }
     body {
       margin: 0;
@@ -105,64 +117,54 @@
     .theme-switch {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 2px;
       background: var(--ft-card-bg);
       border: 1px solid var(--ft-rule);
-      padding: 3px 10px;
+      padding: 2px;
       border-radius: 999px;
       font-family: 'Noto Sans KR', sans-serif;
       font-size: 11.5px;
       user-select: none;
     }
-    .theme-label {
-      font-weight: 700;
-      letter-spacing: 0.6px;
+    .theme-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
       color: var(--ft-muted);
-      cursor: pointer;
-      transition: color 0.2s ease;
-    }
-    .theme-label.active {
-      color: var(--ft-claret);
-    }
-    html[data-theme="wsj"] .theme-label.active {
-      color: #C00000;
-    }
-    .switch-track {
-      position: relative;
-      display: inline-block;
-      width: 38px;
-      height: 20px;
-      cursor: pointer;
-    }
-    .switch-track input {
-      opacity: 0;
-      width: 0;
-      height: 0;
-    }
-    .switch-thumb {
-      position: absolute;
-      inset: 0;
-      background-color: #990F3D;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 3px 9px;
       border-radius: 999px;
-      transition: background-color 0.22s ease;
+      cursor: pointer;
+      transition: all 0.18s ease;
     }
-    .switch-thumb::before {
-      content: "";
-      position: absolute;
-      width: 14px;
-      height: 14px;
-      left: 3px;
-      top: 3px;
-      background-color: #FFF1E5;
-      border-radius: 50%;
-      transition: transform 0.22s ease, background-color 0.22s ease;
+    .theme-btn:hover {
+      color: var(--ft-ink);
     }
-    .switch-track input:checked + .switch-thumb {
-      background-color: #1A1A1A;
+    .theme-btn.active {
+      background: var(--ft-claret);
+      color: #FFFFFF;
     }
-    .switch-track input:checked + .switch-thumb::before {
-      transform: translateX(18px);
-      background-color: #FCFBF7;
+    html[data-theme="wsj"] .theme-switch,
+    html[data-theme="wsj"] .theme-btn,
+    html[data-theme="chosun"] .theme-switch,
+    html[data-theme="chosun"] .theme-btn {
+      border-radius: 0;
+    }
+    html[data-theme="wsj"] .theme-btn.active {
+      background: #111111;
+      color: #FFFFFF;
+    }
+    html[data-theme="chosun"] .theme-switch {
+      border-color: #1F1B16;
+      background: #EFE6D0;
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+    }
+    html[data-theme="chosun"] .theme-btn.active {
+      background: #A4261E;
+      color: #F5EFE0;
     }
     .archive-item {
       background: var(--ft-card-bg);
@@ -208,13 +210,10 @@
 <body>
   <div class="wrap">
     <div class="archive-top-bar">
-      <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ)">
-        <span class="theme-label active" id="label-ft">FT</span>
-        <label class="switch-track" title="Financial Times ↔ Wall Street Journal 디자인 전환">
-          <input type="checkbox" id="theme-toggle" />
-          <span class="switch-thumb"></span>
-        </label>
-        <span class="theme-label" id="label-wsj">WSJ</span>
+      <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ / 1970년대 조선일보)">
+        <button type="button" class="theme-btn active" data-theme-target="ft" title="Financial Times 스타일">FT</button>
+        <button type="button" class="theme-btn" data-theme-target="wsj" title="Wall Street Journal 스타일">WSJ</button>
+        <button type="button" class="theme-btn" data-theme-target="chosun" title="1970년대 조선일보 활판 인쇄 스타일">70s 조선</button>
       </div>
     </div>
     <header>
@@ -256,25 +255,23 @@
   <script>
     (function () {
       var htmlEl = document.documentElement;
-      var toggle = document.getElementById('theme-toggle');
-      var labelFt = document.getElementById('label-ft');
-      var labelWsj = document.getElementById('label-wsj');
+      var themeButtons = document.querySelectorAll('.theme-btn[data-theme-target]');
 
       function applyTheme(theme) {
-        var mode = theme === 'wsj' ? 'wsj' : 'ft';
+        var mode = (theme === 'wsj' || theme === 'chosun') ? theme : 'ft';
         htmlEl.setAttribute('data-theme', mode);
-        if (toggle) toggle.checked = (mode === 'wsj');
-        if (labelFt) labelFt.classList.toggle('active', mode === 'ft');
-        if (labelWsj) labelWsj.classList.toggle('active', mode === 'wsj');
+        themeButtons.forEach(function (btn) {
+          var active = btn.getAttribute('data-theme-target') === mode;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
         try { localStorage.setItem('wst_theme', mode); } catch (e) {}
       }
 
       applyTheme(htmlEl.getAttribute('data-theme') || 'ft');
-      if (toggle) {
-        toggle.addEventListener('change', function () { applyTheme(toggle.checked ? 'wsj' : 'ft'); });
-      }
-      if (labelFt) labelFt.addEventListener('click', function () { applyTheme('ft'); });
-      if (labelWsj) labelWsj.addEventListener('click', function () { applyTheme('wsj'); });
+      themeButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () { applyTheme(btn.getAttribute('data-theme-target')); });
+      });
     })();
   </script>
 </body>
