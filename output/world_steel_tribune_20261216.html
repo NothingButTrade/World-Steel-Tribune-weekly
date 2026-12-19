@@ -1660,8 +1660,80 @@
       }
     }
 
+    /* Font Size Stepper (- / 100% / +) */
+    .font-scale-ctrl {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      background: var(--ft-paper-soft);
+      border: 1px solid var(--ft-rule);
+      padding: 2px;
+      border-radius: 999px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11px;
+      user-select: none;
+    }
+
+    .fs-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ft-ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      width: 22px;
+      height: 20px;
+      line-height: 1;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .fs-btn:hover:not(:disabled) {
+      background: var(--ft-claret);
+      color: #FFFFFF;
+    }
+
+    .fs-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .fs-val {
+      min-width: 36px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--ft-ink-soft);
+      cursor: pointer;
+      padding: 0 2px;
+    }
+
+    html[data-theme="wsj"] .font-scale-ctrl,
+    html[data-theme="wsj"] .fs-btn,
+    html[data-theme="chosun"] .font-scale-ctrl,
+    html[data-theme="chosun"] .fs-btn {
+      border-radius: 0;
+    }
+
+    html[data-theme="chosun"] .font-scale-ctrl {
+      border-color: #1D1813;
+      background: #E2D7BC;
+      font-family: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+    }
+
+    html[data-theme="chosun"] .fs-btn:hover:not(:disabled) {
+      background: #9A221B;
+      color: #ECE3CE;
+    }
+
     @media print {
-      .controls-bar, .theme-switch { display: none !important; }
+      .controls-bar, .theme-switch, .font-scale-ctrl { display: none !important; }
       body { background: var(--ft-paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .country-section { break-inside: avoid-page; }
       .article-card { break-inside: avoid; }
@@ -1675,6 +1747,11 @@
       <div>수집 기간: <strong>2026-12-12 09:00 ~ 2026-12-16 23:23 KST</strong></div>
       <div class="utility-right">
         <!--ARCHIVE_LINK_SLOT-->
+        <div class="font-scale-ctrl" role="group" aria-label="글자 크기 조절">
+          <button type="button" class="fs-btn" id="fs-dec" title="글자 작게" aria-label="글자 작게">−</button>
+          <span class="fs-val" id="fs-val" title="클릭하여 100% 기본 크기로 복원">100%</span>
+          <button type="button" class="fs-btn" id="fs-inc" title="글자 크게" aria-label="글자 크게">+</button>
+        </div>
         <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ / 1970년대 조선일보)">
           <button type="button" class="theme-btn active" data-theme-target="ft" title="Financial Times 스타일">FT</button>
           <button type="button" class="theme-btn" data-theme-target="wsj" title="Wall Street Journal 스타일">WSJ</button>
@@ -3001,6 +3078,36 @@
       themeButtons.forEach((btn) => {
         btn.addEventListener('click', () => applyTheme(btn.getAttribute('data-theme-target')));
       });
+
+      // 1.5. Font Size Stepper (- / 100% / +)
+      const fsDec = document.getElementById('fs-dec');
+      const fsInc = document.getElementById('fs-inc');
+      const fsVal = document.getElementById('fs-val');
+      const fsTargets = document.querySelectorAll('.masthead, .controls-bar, .front-page, main, .ft-footer');
+      const FS_MIN = 80;
+      const FS_MAX = 150;
+      const FS_STEP = 10;
+      let currentFs = 100;
+      try {
+        const savedFs = parseInt(localStorage.getItem('wst_font_scale') || '100', 10);
+        if (!Number.isNaN(savedFs) && savedFs >= FS_MIN && savedFs <= FS_MAX) currentFs = savedFs;
+      } catch (e) {}
+
+      function applyFontScale(pct) {
+        currentFs = Math.max(FS_MIN, Math.min(FS_MAX, Math.round(pct / FS_STEP) * FS_STEP));
+        const z = (currentFs / 100).toFixed(2);
+        fsTargets.forEach((el) => { el.style.zoom = (currentFs === 100) ? '' : z; });
+        if (fsVal) fsVal.textContent = currentFs + '%';
+        if (fsDec) fsDec.disabled = (currentFs <= FS_MIN);
+        if (fsInc) fsInc.disabled = (currentFs >= FS_MAX);
+        try { localStorage.setItem('wst_font_scale', String(currentFs)); } catch (e) {}
+        requestAnimationFrame(fitChosunVerticalRows);
+      }
+
+      applyFontScale(currentFs);
+      if (fsDec) fsDec.addEventListener('click', () => applyFontScale(currentFs - FS_STEP));
+      if (fsInc) fsInc.addEventListener('click', () => applyFontScale(currentFs + FS_STEP));
+      if (fsVal) fsVal.addEventListener('click', () => applyFontScale(100));
 
       // 2. Topic Filter Buttons
       const buttons = document.querySelectorAll('.topic-filter-btn');

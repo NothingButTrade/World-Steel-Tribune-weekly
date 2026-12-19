@@ -106,10 +106,64 @@
       padding: 6px 14px;
       border-radius: 2px;
     }
+    .font-scale-ctrl {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      background: var(--ft-card-bg);
+      border: 1px solid var(--ft-rule);
+      padding: 2px;
+      border-radius: 999px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11px;
+      user-select: none;
+    }
+    .fs-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ft-ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      width: 22px;
+      height: 20px;
+      line-height: 1;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .fs-btn:hover:not(:disabled) {
+      background: var(--ft-claret);
+      color: #FFFFFF;
+    }
+    .fs-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+    .fs-val {
+      min-width: 36px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--ft-ink);
+      cursor: pointer;
+      padding: 0 2px;
+    }
+    html[data-theme="wsj"] .font-scale-ctrl,
+    html[data-theme="wsj"] .fs-btn,
+    html[data-theme="chosun"] .font-scale-ctrl,
+    html[data-theme="chosun"] .fs-btn {
+      border-radius: 0;
+    }
     .archive-top-bar {
       display: flex;
       justify-content: flex-end;
       align-items: center;
+      gap: 10px;
       padding-bottom: 10px;
       margin-bottom: 14px;
       border-bottom: 1px solid var(--ft-rule);
@@ -210,6 +264,11 @@
 <body>
   <div class="wrap">
     <div class="archive-top-bar">
+      <div class="font-scale-ctrl" role="group" aria-label="글자 크기 조절">
+        <button type="button" class="fs-btn" id="fs-dec" title="글자 작게" aria-label="글자 작게">−</button>
+        <span class="fs-val" id="fs-val" title="클릭하여 100% 기본 크기로 복원">100%</span>
+        <button type="button" class="fs-btn" id="fs-inc" title="글자 크게" aria-label="글자 크게">+</button>
+      </div>
       <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ / 1970년대 조선일보)">
         <button type="button" class="theme-btn active" data-theme-target="ft" title="Financial Times 스타일">FT</button>
         <button type="button" class="theme-btn" data-theme-target="wsj" title="Wall Street Journal 스타일">WSJ</button>
@@ -272,6 +331,29 @@
       themeButtons.forEach(function (btn) {
         btn.addEventListener('click', function () { applyTheme(btn.getAttribute('data-theme-target')); });
       });
+
+      var fsDec = document.getElementById('fs-dec');
+      var fsInc = document.getElementById('fs-inc');
+      var fsVal = document.getElementById('fs-val');
+      var fsTargets = document.querySelectorAll('header, main');
+      var FS_MIN = 80, FS_MAX = 150, FS_STEP = 10, currentFs = 100;
+      try {
+        var savedFs = parseInt(localStorage.getItem('wst_font_scale') || '100', 10);
+        if (!isNaN(savedFs) && savedFs >= FS_MIN && savedFs <= FS_MAX) currentFs = savedFs;
+      } catch (e) {}
+      function applyFontScale(pct) {
+        currentFs = Math.max(FS_MIN, Math.min(FS_MAX, Math.round(pct / FS_STEP) * FS_STEP));
+        var z = (currentFs / 100).toFixed(2);
+        fsTargets.forEach(function (el) { el.style.zoom = (currentFs === 100) ? '' : z; });
+        if (fsVal) fsVal.textContent = currentFs + '%';
+        if (fsDec) fsDec.disabled = (currentFs <= FS_MIN);
+        if (fsInc) fsInc.disabled = (currentFs >= FS_MAX);
+        try { localStorage.setItem('wst_font_scale', String(currentFs)); } catch (e) {}
+      }
+      applyFontScale(currentFs);
+      if (fsDec) fsDec.addEventListener('click', function () { applyFontScale(currentFs - FS_STEP); });
+      if (fsInc) fsInc.addEventListener('click', function () { applyFontScale(currentFs + FS_STEP); });
+      if (fsVal) fsVal.addEventListener('click', function () { applyFontScale(100); });
     })();
   </script>
 </body>
