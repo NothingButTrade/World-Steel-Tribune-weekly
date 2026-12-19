@@ -1,0 +1,1897 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="ft">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Steel Tribune — 2026-12-19 10:35 KST</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('wst_theme');
+        if (saved === 'wsj' || saved === 'ft') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&family=Gothic+A1:wght@400;600;700&family=Gowun+Batang:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700;900&family=Playfair:ital,opsz,wdth,wght@0,5..1200,87.5,700;0,5..1200,87.5,900&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================================
+       THEME 1: FINANCIAL TIMES (FT)
+       - Salmon Pink (#FFF1E5) + Deep Claret (#990F3D)
+       - Display: Cormorant Garamond + Gowun Batang (refined British serif elegance)
+       - Body: Georgia + Gowun Batang (airy magazine legibility)
+       - UI/Data: DM Sans + Noto Sans KR (Metric spirit)
+       ========================================================================= */
+    :root,
+    html[data-theme="ft"] {
+      --ft-paper: #FFF1E5;
+      --ft-paper-alt: #F2DFCE;
+      --ft-paper-soft: #F7E9DD;
+      --ft-card-bg: #FFF6EE;
+      --ft-controls-bg: rgba(255, 241, 229, 0.96);
+      --ft-ink: #1A1A1A;
+      --ft-ink-soft: #33302E;
+      --ft-muted: #66605C;
+      --ft-claret: #990F3D;
+      --ft-imp-bg: rgba(153, 15, 61, 0.055);
+      --ft-imp-accent: #990F3D;
+      --ft-oxford: #0F5499;
+      --ft-teal: #0D7680;
+      --ft-rule: #CCC1B7;
+      --ft-rule-dark: #1A1A1A;
+      --ft-demand-border: #C9B5A3;
+      --badge-core-bg: #EAD6C5;
+      --badge-core-fg: #1A1A1A;
+      --badge-trade-bg: #F5D5DE;
+      --badge-trade-fg: #990F3D;
+      --badge-green-bg: #D2E8E9;
+      --badge-green-fg: #0D7680;
+      --badge-demand-bg: #D6E4F2;
+      --badge-demand-fg: #0F5499;
+      --font-display: 'Cormorant Garamond', 'Gowun Batang', Georgia, serif;
+      --font-body: Georgia, 'Gowun Batang', 'Times New Roman', serif;
+      --font-ui: 'DM Sans', 'Noto Sans KR', -apple-system, sans-serif;
+      --body-line-height: 1.85;
+      --card-radius: 2px;
+      --grid-gap: 24px;
+    }
+
+    /* =========================================================================
+       THEME 2: WALL STREET JOURNAL (WSJ — Authentic wsj.com Digital Broadsheet)
+       - Stark Pure White (#FFFFFF) + Neutral Cool Gray (#F4F4F4 / #D6D6D6)
+       - Jet Black Ink (#111111) + Minimal WSJ Red (#C00000)
+       - Display: Libre Baskerville (Escrow Scotch Roman) + Noto Serif KR 900 (heavy black weight)
+       - Body: Newsreader (Exchange) + Noto Serif KR 400 (dense newspaper rhythm)
+       - Data/UI/Rubrics: Barlow Condensed (Retina Narrow) + Gothic A1 + tabular-nums
+       ========================================================================= */
+    html[data-theme="wsj"] {
+      --ft-paper: #FFFFFF;
+      --ft-paper-alt: #F4F4F4;
+      --ft-paper-soft: #F5F5F5;
+      --ft-card-bg: #FFFFFF;
+      --ft-controls-bg: rgba(255, 255, 255, 0.98);
+      --ft-ink: #111111;
+      --ft-ink-soft: #222222;
+      --ft-muted: #555555;
+      --ft-claret: #C00000;
+      --ft-imp-bg: #F4F4F4;
+      --ft-imp-accent: #111111;
+      --ft-oxford: #111111;
+      --ft-teal: #111111;
+      --ft-rule: #D6D6D6;
+      --ft-rule-dark: #111111;
+      --ft-demand-border: #111111;
+      --badge-core-bg: transparent;
+      --badge-core-fg: #111111;
+      --badge-trade-bg: transparent;
+      --badge-trade-fg: #C00000;
+      --badge-green-bg: transparent;
+      --badge-green-fg: #111111;
+      --badge-demand-bg: #111111;
+      --badge-demand-fg: #FFFFFF;
+      --font-display: 'Playfair', 'Noto Serif KR', Georgia, serif;
+      --font-body: 'Newsreader', 'Noto Serif KR', Georgia, serif;
+      --font-ui: 'Barlow Condensed', 'Gothic A1', sans-serif;
+      --body-line-height: 1.58;
+      --card-radius: 0px;
+      --grid-gap: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--ft-paper);
+      color: var(--ft-ink);
+      font-family: var(--font-body);
+      line-height: var(--body-line-height);
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .page-wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 20px 28px 64px;
+    }
+
+    /* Top Utility Bar */
+    .utility-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      color: var(--ft-muted);
+      border-bottom: 1px solid var(--ft-rule);
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+    }
+
+    .utility-bar strong {
+      color: var(--ft-ink);
+    }
+
+    .utility-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* FT Masthead */
+    .masthead {
+      text-align: center;
+      padding: 10px 0 18px;
+      border-bottom: 4px double var(--ft-rule-dark);
+      margin-bottom: 16px;
+    }
+
+    .masthead-kicker {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.4px;
+      text-transform: uppercase;
+      color: var(--ft-claret);
+      margin-bottom: 6px;
+    }
+
+    .masthead-title {
+      font-family: var(--font-display);
+      font-size: clamp(36px, 5.2vw, 62px);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin: 0;
+      line-height: 1.04;
+      color: var(--ft-ink);
+      text-transform: uppercase;
+    }
+
+    html[data-theme="wsj"] .masthead {
+      border-top: 2px solid var(--ft-rule-dark);
+      border-bottom: 3px double var(--ft-rule-dark);
+      padding: 14px 0 12px;
+    }
+
+    html[data-theme="wsj"] .masthead-title {
+      font-family: 'Playfair', 'Noto Serif KR', Georgia, serif;
+      font-weight: 900;
+      font-variation-settings: 'wdth' 87.5, 'opsz' 72;
+      letter-spacing: 0.05em;
+      transform: scaleY(1.1);
+      display: inline-block;
+    }
+
+    html[data-theme="wsj"] .masthead-kicker {
+      font-family: var(--font-ui);
+      font-size: 12px;
+      letter-spacing: 2.8px;
+      color: #C00000;
+    }
+
+    .masthead-subtitle {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 17px;
+      color: var(--ft-muted);
+      margin: 6px 0 0;
+    }
+
+    html[data-theme="wsj"] .utility-bar,
+    html[data-theme="wsj"] .masthead-dateline,
+    html[data-theme="wsj"] .agent-meta,
+    html[data-theme="wsj"] .article-sources,
+    html[data-theme="wsj"] .score-pill {
+      font-family: var(--font-ui);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.04em;
+    }
+
+    .masthead-dateline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px solid var(--ft-rule);
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12.5px;
+      color: var(--ft-ink-soft);
+    }
+
+    /* Sticky Navigation & Filter Bar */
+    .controls-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--ft-controls-bg);
+      backdrop-filter: blur(4px);
+      border-bottom: 1px solid var(--ft-rule);
+      padding: 10px 0;
+      margin-bottom: 26px;
+      transition: background-color 0.25s ease;
+    }
+
+    .nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .nav-label {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--ft-muted);
+      margin-right: 4px;
+    }
+
+    .nav-pill {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      text-decoration: none;
+      color: var(--ft-ink);
+      background: var(--ft-paper-soft);
+      border: 1px solid var(--ft-rule);
+      padding: 3px 9px;
+      border-radius: 2px;
+      transition: all 0.15s ease;
+    }
+
+    .nav-pill:hover {
+      background: var(--ft-ink);
+      color: var(--ft-paper);
+      border-color: var(--ft-ink);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .filter-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .topic-filter-btn {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11.5px;
+      background: transparent;
+      border: 1px solid var(--ft-rule);
+      color: var(--ft-ink-soft);
+      padding: 3px 9px;
+      cursor: pointer;
+      border-radius: 2px;
+    }
+
+    .topic-filter-btn.active,
+    .topic-filter-btn:hover {
+      background: var(--ft-claret);
+      border-color: var(--ft-claret);
+      color: #fff;
+    }
+
+    .right-tools {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* FT <-> WSJ Theme Toggle Switch */
+    .theme-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--ft-paper-soft);
+      border: 1px solid var(--ft-rule);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11.5px;
+      user-select: none;
+    }
+
+    .theme-label {
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: var(--ft-muted);
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    .theme-label.active {
+      color: var(--ft-claret);
+    }
+
+    html[data-theme="wsj"] .theme-label.active {
+      color: #C00000;
+    }
+
+    .switch-track {
+      position: relative;
+      display: inline-block;
+      width: 38px;
+      height: 20px;
+      cursor: pointer;
+    }
+
+    .switch-track input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .switch-thumb {
+      position: absolute;
+      inset: 0;
+      background-color: #990F3D;
+      border-radius: 999px;
+      transition: background-color 0.22s ease;
+    }
+
+    .switch-thumb::before {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      left: 3px;
+      top: 3px;
+      background-color: #FFF1E5;
+      border-radius: 50%;
+      transition: transform 0.22s ease, background-color 0.22s ease;
+    }
+
+    .switch-track input:checked + .switch-thumb {
+      background-color: #1A1A1A;
+    }
+
+    .switch-track input:checked + .switch-thumb::before {
+      transform: translateX(18px);
+      background-color: #FCFBF7;
+    }
+
+    .print-btn {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--ft-ink);
+      color: var(--ft-paper);
+      border: none;
+      padding: 5px 12px;
+      cursor: pointer;
+      border-radius: 2px;
+    }
+
+    /* Front Page Layout */
+    .front-page {
+      display: grid;
+      grid-template-columns: 1.75fr 1fr;
+      gap: 28px;
+      padding-bottom: 30px;
+      border-bottom: 3px double var(--ft-rule-dark);
+      margin-bottom: 34px;
+    }
+
+    .lead-story-box {
+      padding-right: 24px;
+      border-right: 1px solid var(--ft-rule);
+    }
+
+    .lead-kicker {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--ft-claret);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lead-headline {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.2vw, 38px);
+      font-weight: 900;
+      line-height: 1.24;
+      margin: 0 0 14px;
+      color: var(--ft-ink);
+    }
+
+    html[data-theme="wsj"] .lead-headline {
+      font-family: 'Playfair', 'Noto Serif KR', Georgia, serif;
+      font-variation-settings: 'wdth' 87.5, 'opsz' 48;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.22;
+    }
+
+    /* WSJ Hedcut Stipple Portrait (visible ONLY in WSJ mode) */
+    .wsj-hedcut {
+      display: none;
+      float: right;
+      width: 78px;
+      height: 92px;
+      margin: 0 0 8px 14px;
+      border: 1px solid #111111;
+      background: #FFFFFF;
+      padding: 4px;
+      text-align: center;
+    }
+
+    .wsj-hedcut-caption {
+      font-family: var(--font-ui);
+      font-size: 9px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #555555;
+      margin-top: 2px;
+    }
+
+    html[data-theme="wsj"] .wsj-hedcut {
+      display: block;
+    }
+
+    html[data-theme="wsj"] .editor-note-card {
+      background: #FFFFFF;
+      border: 1px solid #D6D6D6;
+      border-top: 2px solid #C00000;
+      border-radius: 0;
+      padding: 14px 16px;
+    }
+
+    html[data-theme="wsj"] .takeaways-card {
+      background: #F4F4F4;
+      border: 1px solid #D6D6D6;
+      border-top: 2px solid #111111;
+      border-radius: 0;
+      padding: 14px 16px;
+    }
+
+    html[data-theme="wsj"] .section-header {
+      border-top: 2px solid #C00000;
+      border-bottom: 1px solid #111111;
+      padding: 8px 0 6px;
+    }
+
+    html[data-theme="wsj"] .section-title {
+      font-family: 'Playfair', 'Noto Serif KR', Georgia, serif;
+      font-variation-settings: 'wdth' 87.5, 'opsz' 48;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    html[data-theme="wsj"] .articles-grid {
+      gap: 0;
+      border-top: 1px solid #D6D6D6;
+    }
+
+    html[data-theme="wsj"] .article-card {
+      background: #FFFFFF;
+      border: none;
+      border-bottom: 1px solid #D6D6D6;
+      border-right: 1px solid #D6D6D6;
+      border-radius: 0;
+      padding: 14px 16px;
+    }
+
+    html[data-theme="wsj"] .article-title {
+      font-family: 'Playfair', 'Noto Serif KR', Georgia, serif;
+      font-variation-settings: 'wdth' 87.5, 'opsz' 36;
+      font-weight: 700;
+      font-size: 18.5px;
+      line-height: 1.28;
+      letter-spacing: -0.03em;
+    }
+
+    html[data-theme="wsj"] .article-summary {
+      font-size: 13.6px;
+      line-height: 1.58;
+    }
+
+    html[data-theme="wsj"] .topic-badge {
+      font-family: var(--font-ui);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border: none;
+      border-bottom: 1.5px solid #C00000;
+      padding: 1px 0;
+      border-radius: 0;
+    }
+
+    html[data-theme="wsj"] .badge-demand {
+      border-bottom: none;
+      padding: 2px 7px;
+    }
+
+    html[data-theme="wsj"] .implication-box {
+      background: #F4F4F4;
+      border-left: 2px solid #C00000;
+      padding: 8px 11px;
+    }
+
+    html[data-theme="wsj"] .demand-card {
+      background: #F4F4F4;
+      border: 1px solid #D6D6D6;
+      border-top: 2px solid #111111;
+      border-left: 1px solid #D6D6D6;
+    }
+
+    html[data-theme="wsj"] .nav-pill,
+    html[data-theme="wsj"] .topic-filter-btn,
+    html[data-theme="wsj"] .print-btn {
+      border-radius: 0;
+      font-family: var(--font-ui);
+      letter-spacing: 0.04em;
+    }
+
+    .lead-summary {
+      font-size: 16px;
+      line-height: 1.85;
+      color: var(--ft-ink-soft);
+      margin: 0 0 18px;
+      text-align: justify;
+    }
+
+    .lead-summary::first-letter {
+      float: left;
+      font-size: 46px;
+      line-height: 0.9;
+      padding-right: 8px;
+      padding-top: 4px;
+      font-weight: 900;
+      color: var(--ft-claret);
+    }
+
+    /* Sidebar: Editor's Note + Takeaways */
+    .editor-sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .editor-note-card {
+      background: var(--ft-paper-alt);
+      border-top: 4px solid var(--ft-claret);
+      padding: 18px 20px;
+    }
+
+    .sidebar-label {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--ft-claret);
+      margin-bottom: 6px;
+    }
+
+    .sidebar-title {
+      font-size: 19px;
+      font-weight: 700;
+      margin: 0 0 10px;
+    }
+
+    .editor-note-text {
+      font-size: 14.2px;
+      line-height: 1.78;
+      color: var(--ft-ink-soft);
+      margin: 0;
+      text-align: justify;
+    }
+
+    .takeaways-card {
+      background: var(--ft-paper-soft);
+      border: 1px solid var(--ft-rule);
+      border-top: 3px solid var(--ft-ink);
+      padding: 16px 18px;
+    }
+
+    .takeaways-list {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--ft-ink-soft);
+    }
+
+    .takeaways-list li {
+      margin-bottom: 8px;
+    }
+
+    /* Regional Desks */
+    .country-section {
+      margin-bottom: 42px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--ft-rule);
+      scroll-margin-top: 95px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-top: 3px solid var(--ft-ink);
+      padding-top: 10px;
+      margin-bottom: 8px;
+    }
+
+    .section-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .country-code-tag {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--ft-ink);
+      color: var(--ft-paper);
+      padding: 2px 7px;
+      letter-spacing: 0.8px;
+    }
+
+    .section-title {
+      font-size: 23px;
+      font-weight: 900;
+      margin: 0;
+    }
+
+    .section-title-en {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ft-muted);
+      margin-left: 6px;
+    }
+
+    .agent-meta {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      color: var(--ft-muted);
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .agent-badge {
+      background: var(--ft-paper-alt);
+      border: 1px solid var(--ft-rule);
+      padding: 2px 8px;
+      font-weight: 500;
+      color: var(--ft-ink-soft);
+    }
+
+    .desk-brief {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 14px;
+      color: var(--ft-ink-soft);
+      background: var(--ft-paper-soft);
+      border-left: 3px solid var(--ft-muted);
+      padding: 8px 14px;
+      margin: 8px 0 18px;
+    }
+
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 22px;
+    }
+
+    .article-card {
+      background: var(--ft-card-bg);
+      border: 1px solid var(--ft-rule);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    html[data-theme="wsj"] .article-card {
+      border-top: 2px solid var(--ft-ink);
+    }
+
+    .demand-spotlight-wrap {
+      margin-top: 18px;
+    }
+
+    .demand-spotlight-header {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: var(--ft-oxford);
+      margin-bottom: 8px;
+    }
+
+    .demand-card {
+      background: var(--ft-paper-alt);
+      border: 1px solid var(--ft-demand-border);
+      border-left: 4px solid var(--ft-oxford);
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-family: 'Noto Sans KR', sans-serif;
+    }
+
+    .topic-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      letter-spacing: 0.4px;
+      border-radius: 2px;
+    }
+
+    html[data-theme="wsj"] .topic-badge {
+      border: 1px solid #CFCFCF;
+      border-radius: 0;
+    }
+
+    .badge-core { background: var(--badge-core-bg); color: var(--badge-core-fg); }
+    .badge-trade { background: var(--badge-trade-bg); color: var(--badge-trade-fg); }
+    .badge-green { background: var(--badge-green-bg); color: var(--badge-green-fg); }
+    .badge-demand { background: var(--badge-demand-bg); color: var(--badge-demand-fg); }
+
+    .score-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ft-imp-accent);
+    }
+
+    .article-title {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.42;
+      margin: 0 0 10px;
+      color: var(--ft-ink);
+    }
+
+    .article-summary {
+      font-size: 14.3px;
+      line-height: 1.78;
+      color: var(--ft-ink-soft);
+      margin: 0 0 14px;
+      text-align: justify;
+    }
+
+    .implication-box {
+      background: var(--ft-imp-bg);
+      border-left: 3px solid var(--ft-imp-accent);
+      padding: 10px 13px;
+      margin-bottom: 10px;
+    }
+
+    .implication-label {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ft-imp-accent);
+      margin-bottom: 4px;
+    }
+
+    .implication-text {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--ft-ink-soft);
+      margin: 0;
+    }
+
+    .editor-pick-note {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      color: var(--ft-muted);
+      margin-bottom: 10px;
+      padding-top: 6px;
+      border-top: 1px dashed var(--ft-rule);
+    }
+
+    .article-sources {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11.5px;
+      color: var(--ft-muted);
+      padding-top: 8px;
+      border-top: 1px solid var(--ft-rule);
+    }
+
+    .source-prefix {
+      font-weight: 700;
+      color: var(--ft-ink-soft);
+    }
+
+    .source-link {
+      color: var(--ft-oxford);
+      text-decoration: none;
+    }
+
+    .source-link:hover {
+      text-decoration: underline;
+    }
+
+    .hidden-by-filter {
+      display: none !important;
+    }
+
+    /* Footer */
+    .ft-footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 4px double var(--ft-rule-dark);
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      color: var(--ft-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 920px) {
+      .front-page {
+        grid-template-columns: 1fr;
+      }
+      .lead-story-box {
+        padding-right: 0;
+        border-right: none;
+        border-bottom: 1px solid var(--ft-rule);
+        padding-bottom: 22px;
+      }
+    }
+
+    @media print {
+      .controls-bar, .theme-switch { display: none !important; }
+      body { background: var(--ft-paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .country-section { break-inside: avoid-page; }
+      .article-card { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <div class="utility-bar">
+      <div><strong>Vol. 2026 · Issue 51</strong> · 매주 토요일 오전 10:00 KST 발행</div>
+      <div>수집 기간: <strong>2026-12-12 09:30 ~ 2026-12-19 10:35 KST</strong></div>
+      <div class="utility-right">
+        <!--ARCHIVE_LINK_SLOT-->
+        <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ)">
+          <span class="theme-label active" id="label-ft">FT</span>
+          <label class="switch-track" title="Financial Times ↔ Wall Street Journal 디자인 전환">
+            <input type="checkbox" id="theme-toggle" />
+            <span class="switch-thumb"></span>
+          </label>
+          <span class="theme-label" id="label-wsj">WSJ</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-kicker">Global Steel Markets · Trade · Decarbonization · Demand Intelligence</div>
+      <h1 class="masthead-title">World Steel Tribune</h1>
+      <p class="masthead-subtitle">Weekly Global Steel Intelligence &amp; Strategic Briefing</p>
+      <div class="masthead-dateline">
+        <span>발행일시: 2026-12-19 10:35 KST</span>
+        <span>편집: Multi-Agent Regional Steel Desks &amp; Editor-in-Chief</span>
+        <span>관점: POSCO · 한국철강 · 글로벌 철강업</span>
+      </div>
+    </header>
+
+    <nav class="controls-bar" aria-label="Section navigation and topic filters">
+      <div class="nav-row">
+        <span class="nav-label">국가별 데스크</span>
+        <a href="#desk-KR" class="nav-pill">국내 (한국)</a>
+<a href="#desk-JP" class="nav-pill">일본</a>
+<a href="#desk-CN" class="nav-pill">중국</a>
+<a href="#desk-US" class="nav-pill">미국</a>
+<a href="#desk-EU" class="nav-pill">유럽</a>
+<a href="#desk-UK" class="nav-pill">영국</a>
+<a href="#desk-TW" class="nav-pill">대만</a>
+<a href="#desk-SEA" class="nav-pill">동남아</a>
+<a href="#desk-MX" class="nav-pill">멕시코</a>
+<a href="#desk-BR" class="nav-pill">브라질</a>
+<a href="#desk-ZA" class="nav-pill">남아공</a>
+<a href="#desk-ME" class="nav-pill">중동</a>
+      </div>
+      <div class="filter-row">
+        <div class="filter-buttons">
+          <span class="nav-label">토픽 필터</span>
+          <button class="topic-filter-btn active" data-filter="전체">전체</button>
+<button class="topic-filter-btn" data-filter="철강 생산">철강 생산</button>
+<button class="topic-filter-btn" data-filter="수출입">수출입</button>
+<button class="topic-filter-btn" data-filter="과잉설비">과잉설비</button>
+<button class="topic-filter-btn" data-filter="신규투자">신규투자</button>
+<button class="topic-filter-btn" data-filter="무역구제">무역구제</button>
+<button class="topic-filter-btn" data-filter="구조조정">구조조정</button>
+<button class="topic-filter-btn" data-filter="탄소저감 공정개발">탄소저감 공정개발</button>
+<button class="topic-filter-btn" data-filter="탄소세">탄소세</button>
+<button class="topic-filter-btn" data-filter="철강 수요산업">철강 수요산업</button>
+        </div>
+        <div class="right-tools">
+          <button class="print-btn" onclick="window.print()">인쇄 / PDF 저장</button>
+        </div>
+      </div>
+    </nav>
+
+    <section class="front-page">
+      <div class="lead-story-box">
+        <div class="lead-kicker">
+          <span>FRONT PAGE LEAD STORY · 국내 (한국)</span>
+          <span class="topic-badge badge-trade">무역구제</span>
+          <span class="score-pill">★ 4.9 / 5.0</span>
+        </div>
+        <h2 class="lead-headline">대만·미국 등 잇따른 철강 반덤핑 및 통관 규제 강화… K-스틸 수출 전선 비상</h2>
+        <p class="lead-summary">대만 당국이 한국산 무방향성 전기강판에 대해 최고 59.35%에 달하는 반덤핑 관세를 최종 부과하면서 포스코 등 국내 주요 철강사의 대외 수출 전선에 타격이 불가피해졌다. 이와 함께 미국 시장에서도 포스코와 KG스틸의 태국 우회수출 혐의와 관련해 통관보류 조치가 내려지는 등 보호무역주의 장벽이 한층 높아지고 있다. 현대제철 또한 미국 전기요금 상계관세 소송에서 최종 패소하면서 현지 규제 리스크가 가중되는 양상이다. 전문가들은 전통적인 가격 경쟁력 위주의 수출 방식에서 벗어나 고부가가치 제품 중심의 포트폴리오 다변화와 함께 철저한 통관 및 원산지 증빙 관리가 시급하다고 지적하고 있다. 특히 글로벌 각국이 철강 공급망을 자국 중심로 재편하려는 움직임 속에서 국내 기업들의 무역 구제 대응 역량 강화가 그 어느 때보다 중요한 시점으로 평가받고 있다.</p>
+        <div class="implication-box">
+          <div class="implication-label">포스코 · 한국철강 · 철강업 핵심 시사점</div>
+          <p class="implication-text">포스코와 현대제철 등 국내 주요 철강사는 대만과 미국의 고율 관세 및 통관 제재에 대응해 북미 현지 생산 거점 활용도를 높이고, 우회수출 리스크를 원천 차단하는 정교한 수출 전략 수립이 요구됩니다.</p>
+        </div>
+        <div class="editor-pick-note"><strong>편집장 선별 사유:</strong> 대만과 미국의 대규모 반덤핑 및 통관 제재로 포스코 수출 전선에 직격탄이 발생하여 시급한 대응이 요구됨.</div>
+        <div class="article-sources">
+          <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBSYzlJZlo0SkpLTDVwamN0bkppdUNLTW5PZ1VqM0ZTWHdjWWptdW5JX3hIUGk3ZVFfVjBJMEtqaWN3Wm1YS0xjS0g2WndyNHdqTlAxcVdldkI0Q3ZXUDlaX3BQVW1sdjJZMFE?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">철강금속신문 (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFAzbzV2STBVZzg3NkZGa0hrcTlncUJFRmlSc1k0Y2YyZzc0eHRncUpIX05DVzJSYzBQb0VDZVF0RVNQdjE2cFhxRWQ5d3I3Nms3VXJtcGNZVkpUeEh5cWF2Y1dMVm9NY0I1b3psR1JQNNIBckFVX3lxTE1KVHpIZTEwaUJTTzFBT2hJLXpEU04zcWEweXhUTHhzVUN5ejNNNG5ISVNFSDQ3QzBvLXVPMmM0ZS1sTkRKQ19neEp0TUlsbE51Ym1qcUFLSlZ3MTdKejk3S2NkX2FmWTl2SXcyVFNHUDQ4Zw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">팝콘뉴스 (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBidXZaV0hyTWJkVFdyZ3p3Y0NLaHFiNWxxS2xTa1pSMU1MMVd5NXF4TnNXU2tDdzJEV2daam1EX2pUbWFwd2xKUTRWVXU0VFZSR1VkbHE5MG1hQjhnNkhrd1hkdXZDUk81RVVz?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">한국신용신문 (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5DUUhuQnlnbkdsTnNSWXQ1bDBfRUl6cURKUDFTUTRubGdrWWpCQUhxT1plOFB2aTJva0VaVVdobWNkeUlkVm4zODk2QlMxUDJXLVlHX0tiUmJFbzBsVWk5RWFGbDF3Ry1HRWc?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">경북도민일보 (2026-12-17) ↗</a>
+        </div>
+      </div>
+
+      <aside class="editor-sidebar">
+        <div class="editor-note-card">
+          <div class="wsj-hedcut" aria-hidden="true">
+            <svg viewBox="0 0 80 84" width="68" height="72" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <pattern id="hedcutDots" width="3" height="3" patternUnits="userSpaceOnUse">
+                  <circle cx="1.2" cy="1.2" r="0.65" fill="#1A1A1A"/>
+                </pattern>
+                <pattern id="hedcutFine" width="2.2" height="2.2" patternUnits="userSpaceOnUse">
+                  <circle cx="1" cy="1" r="0.45" fill="#1A1A1A"/>
+                </pattern>
+              </defs>
+              <!-- Classic WSJ Stipple Hedcut Editor Bust -->
+              <rect width="80" height="84" fill="#FFFFFF"/>
+              <path d="M12 84 C14 66 24 60 40 60 C56 60 66 66 68 84 Z" fill="url(#hedcutDots)" stroke="#1A1A1A" stroke-width="1"/>
+              <path d="M33 60 L40 74 L47 60" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+              <path d="M38 66 L40 79 L42 66 Z" fill="#1A1A1A"/>
+              <ellipse cx="40" cy="36" rx="16" ry="20" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.1"/>
+              <path d="M24 34 C24 18 32 13 40 13 C49 13 56 19 56 34 C53 26 47 22 40 22 C33 22 27 26 24 34 Z" fill="url(#hedcutDots)" stroke="#1A1A1A" stroke-width="0.8"/>
+              <path d="M27 39 C29 51 34 55 40 55 C46 55 51 51 53 39" fill="url(#hedcutFine)" opacity="0.55"/>
+              <circle cx="34" cy="35" r="1.4" fill="#1A1A1A"/>
+              <circle cx="46" cy="35" r="1.4" fill="#1A1A1A"/>
+              <path d="M31 32 Q34 30 37 32 M43 32 Q46 30 49 32" stroke="#1A1A1A" stroke-width="0.9" fill="none"/>
+              <path d="M40 35 L39 42 L42 42" stroke="#1A1A1A" stroke-width="0.85" fill="none"/>
+              <path d="M35 47 Q40 49.5 45 47" stroke="#1A1A1A" stroke-width="0.95" fill="none"/>
+              <rect x="29" y="32.5" width="9" height="5.5" rx="1" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+              <rect x="42" y="32.5" width="9" height="5.5" rx="1" fill="none" stroke="#1A1A1A" stroke-width="0.75"/>
+              <line x1="38" y1="35" x2="42" y2="35" stroke="#1A1A1A" stroke-width="0.75"/>
+            </svg>
+            <div class="wsj-hedcut-caption">EDITOR</div>
+          </div>
+          <div class="sidebar-label">Editor-in-Chief's Weekly Column</div>
+          <h3 class="sidebar-title">편집장 주간 총평</h3>
+          <p class="editor-note-text">금주 글로벌 철강 시장은 보호무역주의의 거센 파고와 탄소중립이라는 구조적 변곡점이 충돌하는 격동의 한 주를 맞이했습니다. 대만과 미국, 브라질 등 주요국이 한국산 제품을 포함한 무방향성 전기강판, 냉연강판, 선재에 대해 잇따른 반덤핑 제소와 고율 관세를 부과하며 통상 압박의 수위를 최고조로 끌어올렸습니다. 특히 북미와 아세안 시장을 중심으로 우회 수출 차단과 수입 쿼터제가 강화되면서 전통적인 가격 경쟁력 위주의 수출 공식은 이미 유효기간이 다했습니다. 한편, 유럽과 일본, 한국 등 글로벌 철강사들은 K-스틸법 제정과 EU의 저탄소 크레딧 승인, 전기로 대전환을 지렛대 삼아 &#x27;그린스틸&#x27; 주도권 선점에 사활을 걸고 있습니다. 포스코를 비롯한 국내 철강업계는 단기적인 통상 리스크 방어와 함께, 전방 수요산업의 친환경 전환 요구에 부응하는 고부가가치 포트폴리오 재편을 서둘러야 합니다.</p>
+        </div>
+
+        <div class="takeaways-card">
+          <div class="sidebar-label">Strategic Briefing for POSCO &amp; K-Steel</div>
+          <h3 class="sidebar-title">금주 포스코·한국철강업 핵심 시사점</h3>
+          <ul class="takeaways-list">
+            <li>대만 및 미국의 반덤핑·통관 규제 강화에 대응하여 북미 현지 거점 활용 및 우회 수출 리스크 원천 차단 필요</li>
+<li>K-스틸법 제정과 연계된 HyREX 수소환원제철 및 저탄소 공정 전환 가속화를 위한 투자 효율성 제고</li>
+<li>유럽의 철강 크레딧 및 CBAM 도입에 발맞춘 프리미엄 그린스틸 인증 체계 선점 및 탄소 배출량 밀착 관리</li>
+<li>중국산 저가재의 아세안·남미 우회 유입에 따른 글로벌 가격 변동성 모니터링 및 고부가가치 판재류 수출 다변화</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <main>
+      
+    <section id="desk-KR" class="country-section" data-country="KR">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">KR</span>
+          <h2 class="section-title">국내 (한국) <span class="section-title-en">South Korea</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">KoreaSteelAgent</span>
+          <span class="count-meta">선별 4건 (수집 25건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">국내 철강업계가 대만·미국 등 글로벌 반덤핑 규제 및 통관 보류 압박에 직면한 가운데, K-스틸법 제정과 연계된 저탄소 공정 전환 및 미국 전기로 투자 확대로 돌파구를 모색하고 있습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="무역구제" data-country="KR">
+      <div class="card-meta">
+        <span class="topic-badge badge-trade">무역구제</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.9 / 5.0</span>
+      </div>
+      <h3 class="article-title">대만·미국 등 잇따른 철강 반덤핑 및 통관 규제 강화… K-스틸 수출 전선 비상</h3>
+      <p class="article-summary">대만 당국이 한국산 무방향성 전기강판에 대해 최고 59.35%에 달하는 반덤핑 관세를 최종 부과하면서 포스코 등 국내 주요 철강사의 대외 수출 전선에 타격이 불가피해졌다. 이와 함께 미국 시장에서도 포스코와 KG스틸의 태국 우회수출 혐의와 관련해 통관보류 조치가 내려지는 등 보호무역주의 장벽이 한층 높아지고 있다. 현대제철 또한 미국 전기요금 상계관세 소송에서 최종 패소하면서 현지 규제 리스크가 가중되는 양상이다. 전문가들은 전통적인 가격 경쟁력 위주의 수출 방식에서 벗어나 고부가가치 제품 중심의 포트폴리오 다변화와 함께 철저한 통관 및 원산지 증빙 관리가 시급하다고 지적하고 있다. 특히 글로벌 각국이 철강 공급망을 자국 중심로 재편하려는 움직임 속에서 국내 기업들의 무역 구제 대응 역량 강화가 그 어느 때보다 중요한 시점으로 평가받고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코와 현대제철 등 국내 주요 철강사는 대만과 미국의 고율 관세 및 통관 제재에 대응해 북미 현지 생산 거점 활용도를 높이고, 우회수출 리스크를 원천 차단하는 정교한 수출 전략 수립이 요구됩니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 대만과 미국의 대규모 반덤핑 및 통관 제재로 포스코 수출 전선에 직격탄이 발생하여 시급한 대응이 요구됨.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBSYzlJZlo0SkpLTDVwamN0bkppdUNLTW5PZ1VqM0ZTWHdjWWptdW5JX3hIUGk3ZVFfVjBJMEtqaWN3Wm1YS0xjS0g2WndyNHdqTlAxcVdldkI0Q3ZXUDlaX3BQVW1sdjJZMFE?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">철강금속신문 (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFAzbzV2STBVZzg3NkZGa0hrcTlncUJFRmlSc1k0Y2YyZzc0eHRncUpIX05DVzJSYzBQb0VDZVF0RVNQdjE2cFhxRWQ5d3I3Nms3VXJtcGNZVkpUeEh5cWF2Y1dMVm9NY0I1b3psR1JQNNIBckFVX3lxTE1KVHpIZTEwaUJTTzFBT2hJLXpEU04zcWEweXhUTHhzVUN5ejNNNG5ISVNFSDQ3QzBvLXVPMmM0ZS1sTkRKQ19neEp0TUlsbE51Ym1qcUFLSlZ3MTdKejk3S2NkX2FmWTl2SXcyVFNHUDQ4Zw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">팝콘뉴스 (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBidXZaV0hyTWJkVFdyZ3p3Y0NLaHFiNWxxS2xTa1pSMU1MMVd5NXF4TnNXU2tDdzJEV2daam1EX2pUbWFwd2xKUTRWVXU0VFZSR1VkbHE5MG1hQjhnNkhrd1hkdXZDUk81RVVz?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">한국신용신문 (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5DUUhuQnlnbkdsTnNSWXQ1bDBfRUl6cURKUDFTUTRubGdrWWpCQUhxT1plOFB2aTJva0VaVVdobWNkeUlkVm4zODk2QlMxUDJXLVlHX0tiUmJFbzBsVWk5RWFGbDF3Ry1HRWc?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">경북도민일보 (2026-12-17) ↗</a>
+      </div>
+    </article>
+    
+
+    <article class="article-card" data-topic="탄소저감 공정개발" data-country="KR">
+      <div class="card-meta">
+        <span class="topic-badge badge-green">탄소저감 공정개발</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.7 / 5.0</span>
+      </div>
+      <h3 class="article-title">K-스틸법 본격 가동… 포스코 40조 탈탄소 투자의 숨통 트일까</h3>
+      <p class="article-summary">국내 철강산업의 숙원인 저탄소철강기술 지원을 골자로 한 &#x27;K-스틸법&#x27;에 따른 세부 기술 선정 절차가 본격적으로 돌입하면서 업계의 이목이 집중되고 있다. 포스코는 수소환원제철(HyREX) 도입과 친환경 공정 전환을 위해 약 40조 원에 달하는 막대한 탈탄소 투자를 예고한 상태이나, 단기적인 수익성 악화 우려로 자금 운용에 큰 부담을 느껴왔다. 이번 법안을 통해 정부의 실질적인 재정 및 세제 지원 근거가 마련되면 철강사의 투자 리스크가 상당 부분 완화될 것으로 기대된다. 다만 일각에서는 고철 수출 제한 조치나 글로벌 탄소비용 부담 등 부수적인 공급망 변수가 여전히 탈탄소 전환의 속도를 제약할 수 있다는 우려도 제기된다. 철강업계는 정부 지원의 실효성을 높이는 동시에 저탄소 고급강 수요를 견인할 수 있는 전후방 산업 연계 전략을 가다듬어야 할 시점이다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코는 K-스틸법의 수혜를 바탕으로 HyREX 공정 전환 속도를 조절하고, 한국철강업계 전반의 탄소비용 절감 및 친환경 공정 경쟁력 확보에 주력해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> K-스틸법 가동에 따른 포스코의 40조 탈탄소 투자 숨통과 실질적 재정 지원 근거 마련의 중요성.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5BZFlYOGZldVVIa2pLdXhEMHQ4SjlybnJfaG9iZFBYcnBoSVkyelZuU1FCaTR3UW1fd2lZTlNiUmROb05Yc0k2UkJRa0pEcHdhSE4xb0FydWxJRS1Sdm5mWnlpUUhBeENxYVFBQ1MtZE40LWM?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">비즈니스포스트 (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9rRUwxVG9xRFQtc0NKZXFsbjdnU3V5LWRxWkZWT0JaZGxhbzFsYk1wdE5PWUo0VFU3MWtVc01NZ25uRDNTNjVaSHItQW5XdWU4c0hWTC1zUjRPVXdnZ1JSMk8wVmRZMTYta1E?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">철강금속신문 (2026-12-15) ↗</a> · <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFB0Uy1PajZhZXFTQ1JybkItS28yZGNHZ1E5LS04NTlnanU5b2VFTXFfTThjNmc2X3g4WnpDenBFaW5BaWdla2Y3bm03aUlqWHlQc0hfZmRJMVZBN0ZzNjBSSWtPdG1acHNHV3hwcXJB0gFyQVVfeXFMUDdKTzRqeGp5LUVadGJfbVc3bGhwVlItUWNXM2tsRXVwTDgwc1JxcDdGa1VxMjc3NEpORFZraF9hNE9mRjdYV19mZjN6MFduRVl3eGtTcVpwVktyXzM3eno2QVdYSzVfNGdrQjVFaUZIZFdB?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">스틸프라이스 (2026-12-17) ↗</a>
+      </div>
+    </article>
+    
+
+    <article class="article-card" data-topic="철강 생산" data-country="KR">
+      <div class="card-meta">
+        <span class="topic-badge badge-core">철강 생산</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.3 / 5.0</span>
+      </div>
+      <h3 class="article-title">현대제철, 美 전기로 제철소 조직 개편 단행… 북미 공급망 확장 가속화</h3>
+      <p class="article-summary">현대제철이 최근 임원 인사를 통해 미국 전기로 제철소 관련 조직을 대폭 강화하며 북미 시장 공략에 속도를 내고 있다. 현지 보호무역주의 장벽과 탄소규제를 동시에 우회하기 위한 전략적 선택으로 풀이된다. 이와 함께 글로벌 철강 생산업체들은 저탄소 공정 전환과 맞물려 북미 및 신흥 시장 중심의 현지화 투자를 다각도로 검토하고 있다. 국내 철강사들은 내수 건설 및 자동차 수요의 정체 속에서 해외 생산 거점 구축을 통한 활로 모색이 불가피한 상황이다. 특히 전기로 중심의 친환경 생산 체제 구축은 미국의 철강 규제 압박을 피하고 향후 탄소국경조정제도(CBAM) 등에 대응하기 위한 핵심 수단으로 자리 잡고 있다. 현대제철의 이번 조직 개편은 향후 국내 철강 대기업들의 해외 투자 및 생산 거점 재편 흐름에 중요한 선례가 될 전망이다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">현대제철의 북미 전기로 조직 강화는 현지 규제 회피와 친환경 생산 역량 확대를 동시에 달성하는 핵심 축이며, 국내 철강업계의 해외 투자 다변화를 촉진하는 계기가 됩니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 현대제철의 북미 전기로 조직 개편은 국내 철강사들의 현지화 및 탄소규제 우회 전략의 핵심 벤치마크임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5DQmhyaF9YVUxzWFdZejQ4czgwbXlIRnlReUhvVC1uZEVJajhBeFNkMGZ3VlVuUmpHUmRKVXFjVTVOV2U5QzlpZVJVSDZ4RDVEUzZscmtmZS1ieXZmYkJIM0FvaUhPeVJ1ZlE?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">철강금속신문 (2026-12-17) ↗</a> · <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE50VWVPdWplYmJUdXU4VnZUOWYtNk0tdmRHaE4zVEJCV1ktNF82Q2VFRE5hSDdiVGkxT3h5SkFRUFJfWGxEMWRIaEZucTRIakhjUk1QV3hUb2MyR0dVZElIWG1LNnp2WFEtZmJNZg?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">페로타임즈 (2026-12-17) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="KR">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.5 / 5.0</span>
+      </div>
+      <h3 class="article-title">글로벌 저탄소 시장으로 눈 돌리는 한국 기업들… 조선·철강 수요 연계 전략 필수</h3>
+      <p class="article-summary">삼정KPMG 등 주요 전문 기관의 분석에 따르면, 국내 주요 수요산업 기업들은 글로벌 탈탄소 규제 강화에 대응하기 위해 저탄소 시장 진출을 서두르고 있다. 특히 조선 및 자동차 등 철강 대형 소비 산업들은 친환경 선박 및 전기차 중심의 포트폴리오 전환을 가속화하며 철강업계에 고부가가치 저탄소 강재 공급을 강하게 요구하고 있다. 2026년 하반기 및 2027년 전망을 살펴보면, 미국 및 북미 시장에서의 돌파구 마련이 조선·철강·배터리 산업 공통의 생존 전략으로 부상했다. 국내 철강사들은 전통적인 건설 경기 부진에 따른 내수 침체를 극복하기 위해, 첨단 수요산업의 요구에 맞춘 맞춤형 녹색철강 제품 개발과 공급망 협력을 확대해야 한다. 결국 철강 수요산업의 친환경 전환 속도에 발맞추지 못할 경우, 글로벌 공급망에서 도태될 수 있다는 위기감이 업계 전반에 확산하고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코와 국내 철강사들은 조선·자동차 등 전방 수요산업의 친환경 전환 요구에 선제적으로 부응하여 저탄소 판재류 및 고기능성 강재 공급망을 공고히 해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 조선·자동차 등 전방 수요산업의 친환경 전환 요구에 맞춘 저탄소 강재 공급 연계 전략이 필수적임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBMcGFUOWhvUmFOazR0REdWdmg0NV9GaDBhT1ZqQzRzTi04MFVFN0JNZW1ZY192ZUhMS0pHMW10Q1RvYWMtSkNJUmtrMU5kNGNKcl9KTmRUbXhSc0NoekpBNUxYYUhhSkdGVWstMg?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">데이터넷 (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5Pc3p6MEVmOWNLN1NFMm1GcHFRUmFmVTdwOHVGN2w5bDItaTZkRHlVREEzUmpnX0w2eFJsV2I2U2M5dGRDdU1wcVh3bmtIX2dCWjVBWnpCdU9uV1p3MHNCTGlPUnJfRkhuVlNSMjhyN3U?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Investing.com 한국어 (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE14cm9ZeWpnenNGMlpibm5Yc3Y3TjJkakdXY3ViZ0FweC1WbEdpdGNhdXE4SDAxR3l0Wjk5OVctNjJCM29uTmYzNHZMQ3A5blpVdEVSSXBrSHBwaEJBUXE2cmNoa3h6UmJYNFlnX0ZKSi3SAXRBVV95cUxNYlMwNmUwUVVGWm5wSmFaeXV6NUhZNWNtbGVRcGRyVzlMUGg5UW1nZzZLcHBIQ05Sb1lYVEZqc3JWblJ1ZlhLSVBiNkVFa3RKUGFuclFadGNzd2s5eVZpdTlodXZxWWg5ckpuSWVFaXFMYjhjWg?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">이뉴스투데이 (2026-12-17) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-JP" class="country-section" data-country="JP">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">JP</span>
+          <h2 class="section-title">일본 <span class="section-title-en">Japan</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">JapanSteelAgent</span>
+          <span class="count-meta">선별 3건 (수집 25건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">일본 철강업계는 탄소중립 실현을 위한 대규모 전기로 전환 및 설비 투자를 가속화하는 동시에, 글로벌 공급망 확장을 위한 해외 투자를 적극적으로 추진하고 있습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="탄소저감 공정개발" data-country="JP">
+      <div class="card-meta">
+        <span class="topic-badge badge-green">탄소저감 공정개발</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.2 / 5.0</span>
+      </div>
+      <h3 class="article-title">JFE스틸, 2050년 전 고로 환경배려형 전환 및 쿠라시키 대형 전기로 가동</h3>
+      <p class="article-summary">일본의 주요 철강사인 JFE스틸이 2050년까지 모든 고로를 환경배려형으로 전환하겠다는 장기 비전을 밝혔다. 이와 함께 쿠라시키 지역에 대형 전기로를 본격적으로 가동하며 저탄소 공정 체제로의 전환에 속도를 내고 있다. 전 세계적인 탄소중립 압박과 탈탄소 규제 강화에 선제적으로 대응하기 위한 조치로, 전통적인 고로 중심의 생산 방식에서 벗어나 전기로 등 친환경 설비 비중을 높이는 구조적 변화를 추진 중이다. 이번 쿠라시키 대형 전기로 가동은 향후 고품질 철강재 생산과 동시에 온실가스 배출량을 대폭 감축할 수 있는 핵심 전초기지 역할을 할 것으로 기대되며, 일본 철강업계 전반의 친환경 공정 전환을 이끄는 중요한 이정표가 될 전망이다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코와 국내 철강사 역시 수소환원제철 및 대형 전기로 도입을 서두르는 시점에서, JFE스틸의 구체적인 친환경 공정 전환 로드맵과 전기로 가동 성과는 향후 원가 경쟁력과 저탄소 제품 시장 선점을 위한 중요한 벤치마킹 사례가 될 것입니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> JFE스틸의 고로 환경배려형 전환과 전기로 가동은 글로벌 저탄소 공정 벤치마킹의 중요한 지표임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xb2ZXOWN3dS1FWVBYZ1FfM3dmVVkyUGs4cjRTZnJaa0d0NDhyR3pWUGV2VXFMYUpFUGJLSWo3UlBmR0c3Zks4TENtc21UQlAtb2c?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">山陽新聞 (2026-12-18) ↗</a>
+      </div>
+    </article>
+    
+
+    <article class="article-card" data-topic="신규투자" data-country="JP">
+      <div class="card-meta">
+        <span class="topic-badge badge-core">신규투자</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.0 / 5.0</span>
+      </div>
+      <h3 class="article-title">US스틸, 게ーリー製鉄所に770억 엔 투입… 자동차용 고급钢재 생산 역량 강화</h3>
+      <p class="article-summary">일본제철의 인수를 추진 중인 US스틸이 미국 게ーリー제철소에 770억 엔(약 4억 7,500만 달러)을 투자하여 RH식 신형 진공탈가스 장치를 도입하는 등 자동차용 고부가가치 철강재 생산 능력을 대폭 강화한다고 밝혔다. 이번 투자는 글로벌 자동차 산업의 까다로운 품질 요구 수준에 부응하고, 북미 지역에서의 시장 경쟁력을 우위에 두기 위한 전략적 행보로 풀이된다. 특히 고장력 강판 등 첨단 모빌리티 소재 공급을 확대함으로써 수익성을 극대화하고, 향후 완성차 업계의 친환경 및 경량화 트렌드에 적극 대응하겠다는 의도를 담고 있다. 대규모 설비 투자를 통해 북미 현지 생산 거점의 기술력을 고도화하고 공급망을 안정화하려는 다각도의 노력이 현지에서 본격화되고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">글로벌 철강 시장에서 북미 프리미엄 시장을 겨냥한 일본제철과 US스틸의 공격적인 설비 투자는 포스코의 해외 생산 전략 및 고부가가치 자동차강판 수출 전략에 직접적인 경쟁 압박으로 작용할 것입니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> US스틸 인수를 추진 중인 일본제철의 대규모 투자는 북미 고급강 시장에서 포스코에 강력한 압박임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5Zak01NnRyckhDVnpGWHZoRWQ1TFU5eGlHb2VnUzhTeWpJV3REMWw4dVBiV2VKZ2pmZmRXdVFTdmdRZ0F1eWNmUGc2VTBzYmRWT29MY2tQdUhHNlFOSEllMXJlZk1LVmVlVkZBQmd6MDVWMWkwMHdza25rMTVqV1U?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Yahoo!ニュース (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjaTlzNWRCYmdCZldtWURFN2NZb0dHUDBza2VSNXN4MTFUWVduVTd3M2dJQUw4eEUxemZBNG5UTTI3ZnZNMzNoeFJ3?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">LOGISTICS TODAY (2026-12-18) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="JP">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.3 / 5.0</span>
+      </div>
+      <h3 class="article-title">교량 갱신 및 건축물 강인화 수요로 일본 내 익스팬션 조인트 커버 시장 성장세 지속</h3>
+      <p class="article-summary">일본 내에서 노후화된 사회기반시설(인프라)의 리모델링 및 교량 갱신 작업이 활발해지고 건축물의 지진 대비 강인화 요구가 높아짐에 따라, 관련 철강 및 금속 가공품인 익스팬션 조인트 커버 시장이 오는 2035년을 향해 지속적으로 확대될 전망이다. 건설 및 토목 부문에서의 안전 기준 강화와 장기 내구성 확보는 고품질 철강재 및 특수 보강 자재의 안정적인 수요를 견인하고 있다. 특히 자연재해에 취약한 일본의 지리적 특성상 인프라 보호를 위한 자재 교체 주기가 짧아지고 있으며, 이에 따라 철강 소재를 활용한 고기능성 건축 자재의 기술 혁신과 공급 물량 증가가 동시에 요구되는 상황이다. 이러한 수요 산업의 성장은 기초 철강 소재를 공급하는 제철소 및 가공업계에 견고한 전방 수요처를 제공하며 실적 방어에 기여하고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">국내 철강사들도 국내 인프라 노후화 대응 및 고부가가치 건축용 강재 개발에 집중해야 하며, 일본의 인프라 정비 관련 수요 트렌드를 모니터링하여 수출 포트폴리오를 다변화할 필요가 있습니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 일본 내 인프라 정비에 따른 틈새 건축 자재 수요로 국내 철강사에 직접적 영향은 제한적임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTUJqelFuNEc4Q1VNRk9mR1VtYlozRUNXWU5pTUFObmhCTWh2Si1iUVlfS2Rkd2dFZlg4NkJHUkNXb0VNX2ZtOWZOR2p5Nm92MVFDX1E5SFE5d2t3Mms0VVFrSE1BZHZqU3VGZ2ozdlNlUnFVTDhVajhwNWFCM0pNRG1jYmc2N0JqN3o0UjJnRXlubHpJVGpjX2VRaEptdmR1V3RYLWk2cnBQaHB2OXdBQnVabjdXOVh0cUNLa0ZOTXN5ZkRmbkUtSktlZnB0TDBMV2F4TlRwdw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">IndexBox (2026-12-17) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-CN" class="country-section" data-country="CN">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">CN</span>
+          <h2 class="section-title">중국 <span class="section-title-en">China</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">ChinaSteelAgent</span>
+          <span class="count-meta">선별 3건 (수집 25건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">중국 철강 시장은 감산과 부동산 침체로 조강 생산량이 8년 만에 최저 수준을 기록한 반면, 글로벌 무역 마찰과 보호무역주의 강화로 저가 수출품에 대한 반덤핑 제재가 거세지고 있습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="철강 생산" data-country="CN">
+      <div class="card-meta">
+        <span class="topic-badge badge-core">철강 생산</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.6 / 5.0</span>
+      </div>
+      <h3 class="article-title">중국 조강 생산량 8년 만에 최저 수준 기록… 부동산 부진이 수요 위축 주도</h3>
+      <p class="article-summary">로이터 및 미스틸(Mysteel) 등 주요 외신에 따르면, 중국의 조강 생산량이 8년 만에 최저 수준을 기록할 전망이다. 올해 1월부터 11월까지 중국의 부동산 개발 투자 규모는 전년 동기 대비 22.1% 급감하며 철강 수요의 핵심 축인 건설 부문의 침체를 고스란히 반영했다. 국가통계국(NBS) 데이터 역시 주요 철강 생산 거점에서의 감산 압박이 지속되고 있음을 보여준다. 비록 글로벌 철강 수요 약세 속에서 인도의 철강 확장 정책이 일부 공백을 메우고 있으나, 중국 내수 시장의 장기 침체와 전통적인 비수기 진입이 맞물려 완제품 가격은 당분간 약보세 조정을 면치 못할 것으로 분석된다. 대형 제철소들을 중심으로 수익성 악화에 대응하기 위한 자발적 감산과 저가 판매 자제 움직임이 감지되고 있으나, 근본적인 수요 회복의 시그널은 아직 부족한 상황이다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코와 국내 철강사는 중국의 감산 기조에도 불구하고 부동산 침체로 인한 잉여 물량이 저가 형태로 아시아 시장에 유입될 리스크에 대비해야 합니다. 중국산 저가재 공세에 대응하기 위한 고부가 가치 제품 중심의 포트폴리오 다변화와 무역구제 조치 모니터링이 시급합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 중국 조강 생산량 8년 만에 최저치 기록 및 부동산 부진에 따른 잉여 물량 수출 리스크 점검 필수.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDRwNXhfaE1idXJVemlHMVBDWjNtbkxSYmViNFd2OG0xd3lhTW05S01LQ2E4QWl6UDM1Y01pUDZ2bjdIVlAwU0xUOHVfMkhneWZOTlVaQlhhbEUzS3BIakRaeG5nUEhOQ0x0b0szSFBrRFBXYU91anl1QVFvbTNWdE9sTGFxdU9zSjVjOExiNHV3T1V4OFN2QmpnNUVWOUJRY0ZMcVdNbGozYnNPSDJDRno5STVBOEhtamVBQkFn?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Reuters (2026-12-16) ↗</a> · <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNeV9mX19HX0I4N09zZHQ1TkRhMUIxdTBLeHFfSjNDQldNYkxmdlFSX29Ka010RmxBeTNrNmJnX3JFRUdyb0tnc2oyaG9JblNtVHZraFNicHlPSFVPRVFhRW5kRXdla0l1RzdvTEFuek9vSHowV1pERHByQ3hJbjZJQ2EzX3VLdFBUTlYtOHF0Qk1HVllpNGdMaA?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">IndexBox (2026-12-16) ↗</a> · <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOS0E5bHc4RUVBcWZiekpDTXRHeUhXTmt4Sy16TEtHN2dnVk4yelBTYUtnWHBqdzdvR190VkRoOHlIR2lQZXlSM2JuWGtWTkVnWkgwZExxMjVVeE5ZTE12QXBEQmxGTE1kaWdaSUhwSFk2NEdkeGhWZFZYeElneHlLZkZTZ280MW1KVGlNdV9vUi1wUG55aW9XWkVTUXFYMl8tTzRVMA?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Mysteel (2026-12-18) ↗</a>
+      </div>
+    </article>
+    
+
+    <article class="article-card" data-topic="무역구제" data-country="CN">
+      <div class="card-meta">
+        <span class="topic-badge badge-trade">무역구제</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.4 / 5.0</span>
+      </div>
+      <h3 class="article-title">브라질·EU 등 글로벌 철강 무역구제 강화… 중국산 선재 및 스테인리스 정조준</h3>
+      <p class="article-summary">브라질 정부가 중국산 선재 제품에 대해 현지 FOB 가격을 상회하는 톤당 543.90달러의 반덤핑 관세를 전격 부과했다. 이와 함께 유럽연합(EU)은 모순적인 내부 목소리에도 불구하고 중국산 스테인리스강에 대한 반덤핑 관세 연장을 단행했으며, 미국 상무부 역시 중국산 트럭 베드 커버 등에 대한 상계관세(CVD) 명령을 내리는 등 글로벌 보호무역주의가 한층 거세지고 있다. 캐나다와 영국 등 주요국들도 철강 수입 할로겐(TRQ) 조정 및 러시아산 철강을 우회하는 수입품에 대한 규제를 강화하며 공조 체제를 다지는 모양새다. 이러한 강력한 무역구제 조치들은 1억 톤에 달하는 중국의 저가 철강 수출 물량이 각국 시장을 교란하는 것을 차단하기 위한 다각적 방어벽으로 작용하고 있으며, 향후 글로벌 철강 교역 질서 재편의 기폭제가 될 것으로 전망된다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">글로벌 시장에서 중국산 철강에 대한 고율 관세 장벽이 높아짐에 따라, 우회 수출이나 제3국 시장 전가 현상이 발생할 수 있습니다. 국내 철강사들은 수입재 유입 모니터링을 강화하고, 통상 규제 동향에 맞춘 선제적 무역 대응 전략을 수립해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 브라질과 EU 등의 중국산 무역구제 강화가 글로벌 교역 질서 재편과 우회 수출에 미치는 영향 큼.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUJ0TUxNOU9Pb3ZjRmtzSXFGMHZyS0ZfVDkxQ0E3ZmxUWDh2MWJIRGlHR2FQMnNsSWlORDBFRUc3Q0hsZFZ3S0xxSkg1WXBDZlNSSWNMbTVpMVR4R1FRR19HSko1ZzlEbXpFSVZzaEFfRVFvUlc2OFNIMEJ2a1I5WmJnOUtSMm1uTjBCMm1aMnJCOVhFTk8yN2ZfSWl3LXc3WEJBaU5pSVFXbU5DelM5dWFXenV0dEZsQ0pacTdwZjVOcXZuTTBnSnlMWGJnblpw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Shanghai Metals Market (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSFlWRTV5RUJzVFZGUGZ0aHhCUGJrT0dkUDVIX09nbFpiZGNZbU9LZ2s0aWlCclA1UE9KTmZfZnlTS21ZODlBdnZtaW5sS1J3NFJET1BPU3N1Qk5yU3E2ckN0Y1Y3Ni1fUEVDU3U0STBkMXhUSE5aSA?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Steel and Stainless Steel News (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPS25HUmwyOFVxNmV2ZkFULS03aXRFOEh6Q0tCSHo1d2I2Tk9FVjhCMzB4QmkxWkpEZXoydWJseWZHVGtndHU3SEZSN2xIUUc2ZmtMUFBBeEduSm9LS01penF0MnlSVWhNbHVxT0lhVW1rNEo4aThzaDlheThfdGF1Z1BjWEF3dw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Yahoo News Singapore (2026-12-19) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="CN">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.1 / 5.0</span>
+      </div>
+      <h3 class="article-title">중국산 전기차·SUV 글로벌 약진… 독일 시장 점유율 확대로 철강 수요 지형 변화</h3>
+      <p class="article-summary">최근 유럽 교통환경단체(T&amp;E) 등의 조사 결과에 따르면, 중국산 전기자동차(EV)가 독일의 EV 구매 보조금 승인 건수에서 26.5%를 차지하며 현지 생산 차량(25.6%)을 추월한 것으로 나타났다. 이는 중국 자동차 제조사들이 뛰어난 가격 경쟁력뿐만 아니라 혁신적인 편의 사양과 디자인을 무기로 유럽 내 전통 완성차 업계의 아성을 빠르게 무너뜨리고 있음을 증명한다. 국내외 시장에서 중국산 EV 및 첨단 SUV 모델들의 수출이 급증함에 따라, 자동차용 고장력 강판, 전기차 전용 무방향성 전기마그네트강 등 고부가가치 철강 소재에 대한 수요 구조도 급격히 재편되고 있다. 내수 부동산 침체로 타격을 입은 중국 철강업계에 첨단 모빌리티 산업은 새로운 핵심 수요처로 부상하며, 철강재의 질적 고도화를 이끄는 견인차 역할을 하고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">중국 자동차 산업의 글로벌 약진은 전 세계 자동차 강판 및 전기차용 소재 시장의 경쟁 심화를 의미합니다. 국내 철강사들은 EV용 고기능성 강판 및 친환경 철강 소재의 기술 격차를 더욱 벌리고, 글로벌 완성차 업체들과의 파트너십을 공고히 해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 중국산 전기차의 글로벌 약진은 전 세계 자동차용 고기능성 강판 공급망 경쟁 심화를 시사함.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYXNSdTQ5S2J5OV92dHdoNGFBaXAzVUV5VDR0d0xpTjJVdlNiWVRWbm15UTBJVl9wWUtvMmJrdUZqWGQwd0JxRkxYemhwcjVQYVdTeVNhSUI4V2JGSF9sVjlHMzB5NWhsNEhxdVBMXzFueXd3TmQ3bHphT0ktNFgwZ2w2YWtDZmdCTVpkVUs1aFVGNXV4eUNDaDlaYXVlNGlnWm55cXI4MXB0T0NSM3pPbDVqcUNWcVFwNnUtNTJYS3E1bGY4OW11UzZJZkV0M3ZZZkVhdGVTZnZObDFrbGc?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">GlobalChinaEV (2026-12-19) ↗</a> · <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFB5UjFHSXN4THU1TmVqcXRBWkdSUDV3VlVhT1V3UURVMk9BOXlDbGh4VXRDS0E5MGNrc2NXVlpZZU16OWhZX1lUallHdlp2c2tMalVtUHZYYXpqUkswV1RXYW1zWTkteF9mMXkwZjhaWHAzMzRleUdTd3JB?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">InsideEVs (2026-12-19) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-US" class="country-section" data-country="US">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">US</span>
+          <h2 class="section-title">미국 <span class="section-title-en">United States</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">USSteelAgent</span>
+          <span class="count-meta">선별 3건 (수집 25건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">미국 철강 시장은 무역구제 강화 기조와 주요 철강사들의 실적 호조 속에서 자동차 및 인프라 중심의 수요 다변화와 탄소저감 투자 압박을 동시에 맞이하고 있습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="무역구제" data-country="US">
+      <div class="card-meta">
+        <span class="topic-badge badge-trade">무역구제</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.6 / 5.0</span>
+      </div>
+      <h3 class="article-title">미국철강협회(AISI), 2027년 정책 과제로 301조 관세의 232조 관세 중첩 부과 촉구</h3>
+      <p class="article-summary">미국철강협회(AISI)는 2027년 주요 정책 우선순위로 무역확장법 232조 철강 관세에 무역법 301조 관세를 중첩(Stacking)하여 부과할 것을 강력히 촉구하고 나섰습니다. 이는 전 세계적인 철강 과잉 설비와 불공정 무역 관행으로부터 자국 철강 산업을 보호하기 위한 고강도 보호무역 조치의 연장선입니다. 미국 철강업계는 기존의 단일 관세 체계만으로는 중국 및 우회 수출국들의 공세를 막기에 역부족이라고 판단하고 있으며, 대내외 불확실성 속에서 철강 제조사들의 시장 방어력을 극대화하려는 전략적 포석으로 풀이됩니다. 향후 새 행정부의 무역 정책에 해당 건의가 반영될 경우, 수입 철강재의 가격 경쟁력은 급격히 저하될 것으로 전망되며 글로벌 공급망 전반에 상당한 파장이 예상됩니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">미국의 관세 중첩 부과 추진은 대미 철강 수출 비중이 높은 국내 철강사들에게 직접적인 타격이 될 수 있습니다. 포스코와 현대제철 등은 고부가가치 제품 중심의 차별화된 수출 전략을 재점검하고, 통상 리스크에 대비한 밀착 모니터링 체계를 더욱 강화해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 미국철강협회의 232조-301조 관세 중첩 부과 촉구는 대미 수출 주력사에 심각한 통상 위협임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbi1hWWNNVWJrTlZpdmVtbXhOb2c0cE14UUdCTkcwbTFCa1VmU09sdnE4QkxfZGEtQy02QWFzVVYxV0tNMXRGOGlya0d3LWNxem91SnVXMWdvd1NaTkkzX1NpMFNpQ0I2MmRWc3NNOGxRbFI4Z0ZnY2R1TXE2aVFERW9PWkRNQWw0b3p3d1B5cGRuYXZ6Zjdwcnh6NEtzb2lfemZtQk44VkJHeFB5djlMOHB6WmFVZXRPMGZoZWdONF9FQk9vcl9RUC1Dc3RzLVNicE0wZ1I3aXZSVEFGUTFzMU1faHZVMDhxdzFQYTF2X0g?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">SteelOrbis (2026-12-19) ↗</a>
+      </div>
+    </article>
+    
+
+    <article class="article-card" data-topic="탄소저감 공정개발" data-country="US">
+      <div class="card-meta">
+        <span class="topic-badge badge-green">탄소저감 공정개발</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.2 / 5.0</span>
+      </div>
+      <h3 class="article-title">뉴코(Nucor), 철강 밀 부문에 힘입어 2026년 4분기 주당 순이익 6.70~6.80달러 전망</h3>
+      <p class="article-summary">미국 최대의 전기로(EAF) 철강사이자 대표 철강사인 뉴코(Nucor)는 2026년 4분기 희석 주당순이익(EPS)이 6.70달러에서 6.80달러 사이를 기록할 것으로 예상한다고 공식 발표했습니다. 이번 실적 호조는 주로 철강 밀(Steel Mills) 부문의 견조한 실적 개선이 이끌었으며, 북미 지역의 인프라 및 건설 수요 방어 속에서 전기로 기반의 유연한 생산 체제가 주효했던 것으로 분석됩니다. 뉴코는 친환경 저탄소 철강 생산 공정 개발과 전기로 설비 고도화에 지속적인 투자를 단행해 왔으며, 이번 실적 발표는 철강 산업의 다운사이클 우려 속에서도 효율적인 비용 관리와 기술 경쟁력을 입증한 사례로 평가받고 있습니다. 향후 북미 전기로 제강사들의 투자 확대와 수익성 중심 경영은 글로벌 철강 시장의 벤치마크가 될 것입니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">글로벌 선두 전기로 업체인 뉴코의 견조한 실적은 북미 시장의 전기로 중심 구조조정과 친환경 공정 전환이 실질적인 수익 창출로 이어지고 있음을 시사합니다. 국내 철강사들도 저탄소 전기로 기술 고도화 및 수익성 위주의 포트폴리오 개편을 서둘러야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 뉴코의 실적 호조는 북미 전기로 제강사의 수익성 중심 경영과 친환경 공정의 성공을 입증함.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQVhkRG9LUG9UUjcyUUx5bEc3QkQ3eTJQa0YyRE5mazJjcVhTc2VPTVBMM3JURVNBRzNvOVpGOXFURzl3bnlDWkZ6VFhIQTVZMWtmM05BcUZQVkdnQ1JrS1hpOXZtdEpVdFVXMUtNdzgwMXNFRG16dGk0VWFxRS0zVUlUSy0wTzZXRTF3NGdiSW80NUQyRld4Tkp5NzR2bHFxTVo5MExOXzVyVklZbW1XWkloZjBIaVpCekxLdDY0b09GcTlMekkzc0JhUldZaDB6WGZJckpacEExbzZzSEFGUHBxdWo?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">marketscreener.com (2026-12-17) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="US">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.5 / 5.0</span>
+      </div>
+      <h3 class="article-title">멕시코, 2,500km 규모 여객 철도망 건설 가속화… 북미 철강 인프라 수요 견인</h3>
+      <p class="article-summary">멕시코 정부가 총 2,500km에 달하는 대규모 여객 철도망 건설 프로젝트를 본격적으로 추진하며 인프라 개발에 박차를 가하고 있습니다. 이번 프로젝트는 북미 지역 전반의 물류 효율성 제고와 대중교통 인프라 현대화를 목표로 하고 있으며, 철도 레인, 교량, 역사 건설 등에 막대한 양의 철강재가 소요될 것으로 예상됩니다. 특히 북미 자유무역협정(USMCA) 체제 하에서 미국과 멕시코를 잇는 인프라 투자는 철강 수요 산업에 강력한 활력을 불어넣는 주요 동력으로 작용하고 있습니다. 건설 및 토목 부문의 견조한 철강 소비는 최근 변동성이 커진 글로벌 철강 시장에서 가격 하방 경직성을 지지하는 핵심 요인으로 평가받으며, 철강 제조사들은 인프라 특화형 형강 및 후판 제품 공급 확대에 역량을 집중하고 있습니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">북미 인접 국가들의 대규모 철도 및 인프라 투자는 북미로 향하는 철강재 수출뿐만 아니라 글로벌 철강 수요 회복에 긍정적 시그널을 줍니다. 국내 철강사들은 인프라 프로젝트 맞춤형 강재 솔루션 마케팅을 강화할 필요가 있습니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 멕시코 여객 철도망 건설은 북미 인프라 수요를 지지하나 간접적 영향에 그침.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaU12U0RZUGYwSG53NHBBa1UzS2FEUVFBWnZtSmZOWjZIcVJsZWpDWGFnZUZLWEU1REJXTjIzcm00YURfWlVpMC1zMW1MYzAzSzVNWTZxRFgwVnpab2FRUFhnaXRSakhMdHg3eFlfcE9VQUMwOGJ2NlJfcWdBWGtIejVBRU1kX1k1cUR0MFBtWWdvc3M2Rm9aOTVOclYtcmVxVUlmdkd3TWtMdw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Mexico Business News (2026-12-19) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-EU" class="country-section" data-country="EU">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">EU</span>
+          <h2 class="section-title">유럽 <span class="section-title-en">Europe</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">EuropeSteelAgent</span>
+          <span class="count-meta">선별 3건 (수집 25건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">유럽 철강 시장은 영국의 CBAM 초기 요율 발표와 EU의 무역구제 및 탄소저감 정책 가속화 속에서 구조적 전환기를 맞이하고 있습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="탄소세" data-country="EU">
+      <div class="card-meta">
+        <span class="topic-badge badge-green">탄소세</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.7 / 5.0</span>
+      </div>
+      <h3 class="article-title">영국, 2027년 1분기 시행 탄소국경조정제도(CBAM) 요율 및 규정 전격 공개</h3>
+      <p class="article-summary">영국 정부는 오는 2027년 1분기부터 본격 시행되는 탄소국경조정제도(CBAM)의 구체적인 규정과 적용 요율을 공식 발표했다. 이번에 확정된 제도는 철강 및 알루미늄, 시멘트, 비료, 수소 등 5개 탄소 집약적 핵심 섹터를 대상으로 하며, 수입품에 내재된 탄소 배출량에 따라 품목별 상품 코드를 기준으로 철저한 탄소세를 부과하게 된다. 영국 국세관세청(HMRC)이 산정한 초기 요율은 2027년 1월 1일부터 3월 31일까지 수입되는 물량에 우선 적용되며, 유럽연합(EU)의 CBAM 체제와 발맞추어 글로벌 철강 공급망 전반에 걸쳐 탄소 비용 부담을 본격화하는 신호탄으로 평가받고 있다. 유럽 지역의 서비스 센터 및 철강 가공 업계는 제도가 다운스트림 영역의 저가 완제품 수입 경쟁으로부터 실효성 있게 보호해주지 못할 가능성을 우려하며 추가적인 보호 장치를 강력히 요구하고 있는 실정이다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코와 국내 철강사는 영국의 CBAM 초기 요율 적용에 대비해 대미·대유럽 수출 품목의 탄소 집약도 정밀 측정 및 저탄소 공정 전환을 서둘러야 하며, 탄소 비용이 가격 경쟁력에 미치는 리스크를 선제적으로 관리해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 영국의 2027년 CBAM 초기 요율 공식 발표는 대유럽 수출 철강사의 탄소 비용 부담을 직격함.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://gmk.center/en/news/uk-announces-cbam-rates-for-q1-2027/" target="_blank" rel="noopener noreferrer" class="source-link">GMK Center (2026-12-18) ↗</a> · <a href="https://eurometal.net/uk-announces-initial-cbam-rates/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=uk-announces-initial-cbam-rates" target="_blank" rel="noopener noreferrer" class="source-link">EUROMETAL (2026-12-18) ↗</a>
+      </div>
+    </article>
+    
+
+    <article class="article-card" data-topic="탄소저감 공정개발" data-country="EU">
+      <div class="card-meta">
+        <span class="topic-badge badge-green">탄소저감 공정개발</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.5 / 5.0</span>
+      </div>
+      <h3 class="article-title">유럽 의회, 자동차 배출가스 저탄소 철강 크레딧 승인 및 독일 SHS 등 친환경 전환 가속화</h3>
+      <p class="article-summary">유럽의회는 2035년 승용차 CO2 배출량 감축 목표를 기존 100%에서 95%로 완화하는 수정안을 가결하면서, 유럽산 저탄소 철강을 활용할 경우 이를 최대 7.5%까지 감축 실적으로 인정해주는 이른바 &#x27;철강 크레딧&#x27; 제도를 승인했다. 유럽철강협회(Eurofer)는 이번 결정을 적극 환영하며, 자동차 산업과 철강 산업 간의 긴밀한 연계를 통해 유럽 내 친환경 철강 시장의 확실한 수요 기반이 마련될 것이라고 평가했다. 이와 함께 독일의 철강 그룹 SHS는 자회사 자를슈탈(Saarstahl)과 딜링거(Dillinger)의 포괄적 현대화 및 회복력 강화를 위한 &#x27;DHS2028+&#x27; 프로그램에 대해 감독 이사회 승인을 획득했다. 이를 통해 독일 철강업계는 2030년까지 완벽한 그린스틸 전환을 달성하기 위한 대규모 설비 투자를 차질 없이 추진할 방침이다. 한편 이탈리아 타란토 제철소의 가동 중단 여파로 이탈리아 철강 생산에서 전기로(EAF)가 차지하는 비중이 100%에 도달하는 등 전통 고로 중심 구조의 해체와 전기로 전환이 급물살을 타고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">국내 철강사들은 유럽의 자동차 저탄소 철강 크레딧 제도 도입에 발맞추어 저탄소 제품 인증 체계를 고도화하고, 친환경 자동차 공급망 내에서 프리미엄 그린스틸 공급 경쟁력을 선점해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 유럽의 저탄소 철강 크레딧 승인은 그린스틸 프리미엄 시장 형성에 결정적 기여를 할 것임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://eurometal.net/european-parliament-approves-vehicle-emissions-steel-credit-proposal/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=european-parliament-approves-vehicle-emissions-steel-credit-proposal" target="_blank" rel="noopener noreferrer" class="source-link">EUROMETAL (2026-12-18) ↗</a> · <a href="https://gmk.center/en/news/germany-s-shs-plans-to-complete-its-transition-to-green-steel-by-2030/" target="_blank" rel="noopener noreferrer" class="source-link">GMK Center (2026-12-14) ↗</a> · <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQYU9oN1JKR19FbFRpSTJNTm9iTkZHOTB3elA0UEJTRW9VYTBwQTJ4NXRhTmV4QXFEQklocHZrTjVWYXpON0hpeXZiQUpRTTRwazhxR2I0QUZSRkxHdWxLRV9DcHA0X25jT2NGVnU0NXRQWUNteFhHQmF2ZGZCYjNtZFlockRlOWVadUxmVkpfV0tZNy1xdTFsTUdnR1lRTU5jWUtaSC1SQ3I1QTZxdTZ2eEVwcnI1UQ?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">EUROMETAL (2026-12-17) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="EU">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.6 / 5.0</span>
+      </div>
+      <h3 class="article-title">유럽의회, 2035년 내연기관차 판매 금지 정책에 5% 예외 조항 통과시키며 치열한 공방</h3>
+      <p class="article-summary">유럽의회가 2035년부터 내연기관 신차 판매를 전면 금지하려던 기존 환경 규제안에 대해 5%의 유연성을 허용하는 수정안을 찬성 363표, 반대 189표로 가결했다. 스트라스부르 본회의를 통과한 이번 투표 결과는 유럽연합의 엄격한 탈탄소 기조 속에서 자동차 산업의 현실적인 충격을 완화하기 위한 타협안 성격을 띤다. 이 수정안에 따라 2035년 승용차 배출가스 감축 목표는 당초의 100% 완전 제로(0) 목표에서 87.5% 타일파이프 배출 하한선을 설정하는 방향으로 조정되었으며, 앞서 승인된 저탄소 철강 크레딧 제도와 맞물려 자동차 제조사들의 소재 수급 전략에 지대한 영향을 미칠 전망이다. 다만, 최종적으로 유럽 27개 회원국 정부의 최종 승인 절차가 남아 있어 향후 각국 정부 간의 이해관계 조율 과정이 최종 법제화의 향방을 가를 핵심 변수로 작용할 것으로 보인다. 이는 유럽 자동차용 판재류 등 철강 수요의 중장기 전망에 직접적인 파장을 일으킬 것으로 예상된다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">국내 철강 및 자동차 업계는 유럽의 내연기관 금지 정책의 부분적 유연성 확보에 주목하여, 친환경 전기차용 고강도강뿐만 아니라 과도기적 하이브리드 차량용 특화 철강재의 수요 변화를 정밀하게 예측하고 대응 전략을 수립해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 유럽 내연기관차 판매 금지 유예안은 완성차 정책 변화이나 철강 수요에 미치는 파장은 완만함.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPcGc5N1g3YVBqTVFuNEEwR3pBVWRQYVMwMGp0YTduekJENHZQaUU4dW96aWIzaHgweHZfWWZQRXh4Wnc0ZXlQcDA2MXRUbHotYVZJcUc4dWFDUExwX0duTGJOOU5walpCUllMWGh6a0R2OVlmc09PaXpWc2NNcUpCTmJZa3pwMVZNMzZNazFIZUEyODBxRkE5NGRJUnJYdVR4MmZV?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">The Auto Wire (2026-12-19) ↗</a> · <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUFxTEhUOEFoWXB0MlV2SDJxci12alZ1QnRzZ2hRZE02ajNXbGsxTXlYTzA3RE9CeWI4UDNqMTdBemphWkNUaGNIMnRzOHpNbHZfQlBuNlBwcF9PWTNBOWdNLVdIeWFPUkEwbWtOS25TWFd5b2pOWWhDX0dPOWVsX1V4SFZXUzNWbEFXbVNCdXlZVjJHVkNmdnFacTlNYUJXWVI3MU9WRnpQQQ?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Environment+Energy Leader (2026-12-18) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-UK" class="country-section" data-country="UK">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">UK</span>
+          <h2 class="section-title">영국 <span class="section-title-en">United Kingdom</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">UKSteelAgent</span>
+          <span class="count-meta">선별 3건 (수집 25건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">영국은 2027년 1분기 탄소국경조정제(CBAM) 세율 발표 및 유럽연합과의 철강 관세 할당 협상을 추진하며 철강 무역 및 환경 규제 재편에 집중하고 있으며, 공공 조달 확대를 통한 자국 철강 산업 보호 정책도 함께 모색하고 있습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="탄소세" data-country="UK">
+      <div class="card-meta">
+        <span class="topic-badge badge-green">탄소세</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.7 / 5.0</span>
+      </div>
+      <h3 class="article-title">영국, 2027년 1분기 CBAM 세율 발표 및 EU 철강 관세 협상 가속화</h3>
+      <p class="article-summary">영국 정부는 2027년 1분기에 적용될 탄소국경조정제(CBAM)의 구체적인 세율을 공식 발표하며 저탄소 전환 및 탄소 누출 방지를 위한 정책 실행에 박차를 가하고 있습니다. 이와 동시에 유럽연합(EU)과의 철강 관세 할당량(TRQ) 조정을 위한 협상이 연말 타결을 목표로 급물살을 타고 있습니다. 유럽 집행위원회 또한 EU 철강 관세 할당의 배분을 지속해서 업데이트하는 등 글로벌 철강 교역 질서의 재편이 가속화되는 양상입니다. 한편, 유럽의 철강 가공업체들은 EU 차원의 CBAM 적용 범위 확대에 대해 강력한 보호 조치를 요구하며 목소리를 높이고 있습니다. 이러한 일련의 움직임은 영국의 탄소세 도입이 단순한 국내 환경 규제를 넘어 유럽 역내 철강 공급망 전반의 무역 비용 구조와 가격 경쟁력에 지대한 영향을 미치고 있음을 명백히 보여줍니다. 철강 업계는 강화되는 탄소 비용 부담 속에서 새로운 무역 협정의 세부 조건 변화를 예의주시하며 대응 전략을 고심하고 있습니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코와 국내 철강사는 영국의 CBAM 도입과 EU의 관세 할당 변화가 대유럽 수출 채널에 미칠 비용 부담을 면밀히 분석해야 합니다. 탄소 배출량 저감 실적이 곧 수출 경쟁력으로 직결되는 만큼, 친환경 공정 전환 속도를 높이고 무역 규제 리스크에 선제적으로 대응하는 체계를 구축해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 영국 CBAM 세율 발표는 EU-C1 기사와 맥을 같이하여 중복성이 큼.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBva0lPN3dMWUI5QVFrVTFDZ0VRM08yU0pHY2xMWWYxQTNSdzUwcnl0OWgxQk45Y1BELW94OHJEbzIxOXFrRmF5My1odWwtMFZVOUIyYld1X3lXdVV4M1ZPUENmdjB1RTJNZElDTUNwM0XSAXZBVV95cUxQaHBhMWEyNjZoNWRGNDRqeGQ2WHZub1JYRmFMeERfZHdqMDJpYXNjakl5V3pWN05Uc0pjanhBMUctMHZKV2ZFc2M0MVVIcWdhRzJIbWxaQXBkQ2FGUXRGWFktSi1TdWJHdDUweThxZEFjV1lFSDVB?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">GMK Center (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVRZeVZXMUM2OUdYYXBIZlNSeVVISFI4OUtiTW5KYzNQQS1PZnhObnZXbzlzUkYwV2dzbHEwYjBFYWhYRXhQQmpGdjM4R29pOS1FOVg1T0tlRW5xU1VEZzE4VUxwOXo1Umw5NmFaX0JTVlVqbm1vUzFRWUR5XzJmRWtQMnJiM3VQSHpnNmV6Q05KSEQ2RUZhX0tkZmw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">IndexBox (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOblBNR1pCSXlZX293d2RnVU5ybnRRemc0bG5zSTJmeGxRYnViajJrQXR4RmZzd2txTjBxR0N2RHMwNnRjMVBMVEZjRTdfT0YtaEZCOTdTVnlWcG1Ndkl1MkROeGZvOWVvWE4tMHp1Z3pvcWNaRzdXUEh6aFEtY2FJVHE2d1RvZ1V6dG9laG1GWG04RF85VkE40gGcAUFVX3lxTE5hUzBJaXZhU2JacG9weHhIQV84TXpBZnJ6eGYyZUpyc3V3ZHdzbXluM3VYaTdTd2ZzTjJPc2FpaGRfLURXbWZuWEU5WmZ5WnRocHlsUE1VN0dNVi1ueDAzTl93TW82bGwzblJxeGJUZFBNU0V0Zmw0d0s4akJqZTlmdWxoVzd4Z2Z6aGJ2dS1UY0x1WUtfejF5NmlWUg?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">GMK Center (2026-12-19) ↗</a> · <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlNPZ21rS2tIV1c0UWNrY2JJempMdFZBY0lJWW9IUmxEQVR6QzI5UGFuY3otRU9ZUllBLU9yc0tiVWNDcWI2SkJiNGFENXJzZ0JBVGdlelhENmd6WDJoc1ZuMWpzN2wxTHpyZVZnSkpsWlhQemk4VWZMTlBUWVJoTmRUcG05NUZkdWtnU2d1SXpwRUJBeUHSAZsBQVVfeXFMTzhaWm1jMDhpV2RBWERFNG9KZ2RReU8tVENTY0xWRk4wODJtdlE2aVJ5MzdWZ3J1WGdPajJKYU1Ya3h0d2JQZW1qQ0hacnBtX1hOWm4xSGNPQ1RyQm11QmM1UHEwYUFNMkMxSHpLVWdQeURHdktaa3pacmM3bjN2WGtnaVZTM3FTT01BRXczUDlYR01xanZTN3pnQ3M?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">GMK Center (2026-12-17) ↗</a>
+      </div>
+    </article>
+    
+
+    <article class="article-card" data-topic="구조조정" data-country="UK">
+      <div class="card-meta">
+        <span class="topic-badge badge-core">구조조정</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.4 / 5.0</span>
+      </div>
+      <h3 class="article-title">영국 철강업계, 공공 조달 확대 통한 내수 시장 보호 및 수요 촉진 촉구</h3>
+      <p class="article-summary">영국 철강 협회(UK Steel)는 최근 침체된 자국 철강 산업을 보호하고 고용 안정을 도모하기 위해 공공 인프라 프로젝트에서 영국산 철강 사용을 대폭 확대할 것을 정부에 공식 제안했습니다. 이 제안은 탈탄소 전환과 고비용 구조 속에서 어려움을 겪는 국내 제철소들의 물량을 확보하고 불확실한 대외 환경 속에서도 안정적인 내수 수요처를 다지기 위한 전략적 조치입니다. 특히 포탈탤벗 전기로 전환 및 브리티시 스틸 구조조정 등 거대한 전환기를 맞이한 영국 철강 생태계에 있어 공공 부문의 확실한 수요 창출은 필수적인 생존 조건으로 부각되고 있습니다. 정부 지원과 공공 발주가 맞물릴 경우, 수입산 저가 철강 공세에 대응하는 동시에 저탄소 친환경 철강재의 초기 시장을 안정적으로 형성할 수 있을 것으로 기대됩니다. 협회는 공공 조달 지침의 엄격한 적용을 통해 영국의 산업 자립도를 높이고 전략적 자산인 철강 제조 기반을 유지해야 한다고 거듭 강조하고 있습니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">국내 철강사들은 정부 주도의 공공 조달 및 인프라 정책이 자국 산업 보호주의로 이어질 가능성을 예의주시해야 합니다. 해외 진출 시 현지 공공 조달 기준을 충족하기 위한 저탄소·고부가가치 중심의 차별화된 수주 전략 수립이 요구됩니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 영국 철강업계의 공공 조달 확대 요구는 자국 내 보호주의 성격이 강함.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNTkNoaHBjQWQ1WkhUNWVpaHB5MlhiVTBlNi1HeEJaLUNYTzQxdXRGNmRRTlVZMG1MZFBJRTF5bENIZnBoYnpGN3pPaUllbHFRTDdDLUFrQVJaVnlNSTdqN2dtVThoR0UzQU5MLWhjS1RWbDNPYjlWVVF5bFJDMmJKVnYweFFuTHIxMkZkNl9aNnFFV0RVM2JUSWl5U2N6dHdHQkY0dml4SjcxWjhvb2fSAbMBQVVfeXFMUFFNT3ZGeXR2UjRfZnRxZmFOdGZ2dm1YU0hHMXNYWHljYVBFU3cxbDhGZXduZzN3dHZ5RXBiQ19QR3dOblE1OGZPR25iX2NIemwyYmRfVTNUUWpHYTNKbXgtLVlNVFJzekh3Y21pN2NRS3VXU1VZckdQT1JLMDdtQXFFZFp5UDg4dWttVWI0NExDOTF0NWdNU0sxUXFDZ3F4RzY1RmRHbmd3eTlHcC1KdWk1MEE?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">GMK Center (2026-12-16) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="UK">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.2 / 5.0</span>
+      </div>
+      <h3 class="article-title">인프라 투자 및 산업 자동화 확대로 철강 수요 산업 성장세 전망</h3>
+      <p class="article-summary">글로벌 인프라 투자 확대와 제조업 전반의 산업 자동화 가속화에 힘입어 용접 제품 및 금속 가공 시장이 견조한 성장세를 이어갈 것으로 전망됩니다. 최신 시장 분석에 따르면 인프라 건설 및 플랜트 설비 고도화 수요가 맞물려 관련 전방 산업의 연평균 복합 성장률이 안정적인 수치를 기록할 것으로 예상됩니다. 특히 철강재를 활용하는 기초 금속 제조 및 특수 가공 부문에서는 고품질 철강 소재에 대한 요구가 지속적으로 증대되고 있습니다. 철강 수요 산업은 단순한 물량 확대를 넘어 친환경 공정으로 생산된 저탄소 인증 소재와 고강도 특수강 채택을 빠르게 늘려가는 추세입니다. 이러한 전방 산업의 구조적 변화는 철강 제조업체들로 하여금 전통적인 범용 제품 중심에서 벗어나 고부가가치 친환경 제품 포트폴리오로의 전환을 강력하게 요구하고 있습니다. 따라서 향후 철강 시장의 승패는 수요 산업의 고도화 요구에 얼마나 유연하게 부응하며 맞춤형 솔루션을 제공하느냐에 따라 판가름 날 것으로 분석됩니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">국내 철강사들은 인프라 및 자동화 등 전방 수요 산업의 고부가가치화 트렌드에 발맞추어 고강도·친환경 철강재 공급 역량을 강화해야 합니다. 글로벌 수요처의 요구에 맞춘 선제적 기술 제휴와 품질 차별화가 필수적입니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 인프라 투자 및 자동화에 따른 용접재 수요 증가로 일반적인 전방 산업 동향임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNa2I1NGdqanoyNUtCUGRXR3RnUDRkNzFJLTlYRmY5NUt5cThyOFFmS2dfR08yei1zV0hVX2NWaFVkWUFmX2RibjF4WDNWd1B0VVBPVEVITnQ4NzI4ZkFXSEhVOG53OGwxUWszdVAyY0VXWEMyYWVvUzhtbXhJY2QtWGNQNDdKcm9fUHVBMQ?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">openPR.com (2026-12-15) ↗</a> · <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOdTNDN0FoRVdPbWdPNGxBTE1mU0xDNWE2UGxlcFVqSTdySlFZblFfRl9STTBiZU5UMWFMVllDZUNyRVlHV3BLbldOMV9XWnVtdXQwWGdvcmR0UURad3ZJWHY4cjB1RGZlazhQU1cyWjdQTVRWWUE0ZmlmeWdWSGxrczBqa0QwdDZFeGwtM1VZeUJPVHNFeGFaWFpiYw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">openPR.com (2026-12-17) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-TW" class="country-section" data-country="TW">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">TW</span>
+          <h2 class="section-title">대만 <span class="section-title-en">Taiwan</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">TaiwanSteelAgent</span>
+          <span class="count-meta">선별 2건 (수집 25건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">대만 철강 시장은 중국산 저가 냉연 및 스테인리스 제품에 대한 반덤핑(AD) 조사 강화와 함께 유럽연합(EU) 등의 무역 장벽 지속에 대응하고 있으며, AI 붐에 기반한 첨단 인프라 및 반도체 팹 건설 수요가 향후 철강재 실수요의 핵심 견인차 역할을 할 것으로 전망됩니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="수출입" data-country="TW">
+      <div class="card-meta">
+        <span class="topic-badge badge-core">수출입</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.3 / 5.0</span>
+      </div>
+      <h3 class="article-title">대만 구매자들, 중국산 냉연 반덤핑 예비 판정 앞두고 긴급 물량 확보 나서</h3>
+      <p class="article-summary">대만 철강 시장에서 현지 구매자들이 중국산 냉연강판(Cold-rolled steel) 제품에 대한 반덤핑(AD) 예비 판정을 앞두고 막바지 수입 물량 확보에 총력을 기울이고 있는 것으로 나타났습니다. 이번 조치는 최근 유입되는 저가 중국산 철강재로부터 자국 철강 산업을 보호하고 공정한 시장 질서를 확립하기 위한 대만 정부의 무역구제 정책의 일환으로 시행되었습니다. 관련 업계에 따르면 예비 판정 결과에 따라 관세 부과 등 수입 규제가 본격화될 경우 향후 공급망에 큰 차질이 빚어질 수 있어, 수요가들과 유통업체들이 선제적으로 재고 비축에 나선 상황입니다. 특히 대만 중강(CSC) 등 현지 주요 철강사들은 저가 공세로 인한 수익성 악화 우려를 해소할 수 있을 것으로 기대하면서도, 단기적으로는 수입선 다변화와 실수요가들의 비용 부담 증가라는 복합적인 시장 변동성에 직면해 있습니다. 전문가들은 이러한 예비 판정 전후의 수급 왜곡 현상이 향후 대만 내 판재류 가격 흐름과 수입 물량 통제에 결정적인 분수령이 될 것으로 분석하고 있으며, 향후 베트남산 등 인근 국가와의 연계된 반덤핑 조사 추이와 맞물려 시장의 불확실성이 당분간 지속될 전망입니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코와 국내 철강사들은 대만의 대중국 반덤핑 제소 및 수입 규제 강화 움직임이 글로벌 철강재 교역 흐름에 미치는 영향을 예의주시해야 합니다. 중국산 물량의 우회 수출 가능성을 차단하고, 동남아 및 대만 시장 내 고부가가치 판재류 수출 전략을 재점검할 필요가 있습니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 대만의 중국산 냉연 반덤핑 예비 판정 임박에 따른 긴급 물량 확보와 수급 왜곡 리스크.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPUk1kaGFZNEZTd05hVkI2WVNqQjFYYmw1eUVEZDVEeFFYRndTTVZMM19OeHNTTUZNSWNKMUdubGJ3ZXdKWjlzOUNTZmZfOVFFZ0l5Y0dTU3Jqa0lVZFczc1lBMnprS1NWNV8tMll4RmRvVDYtU0hVRUtZYlJmcnFzUXI5RGFIaGtNY2M0WGZWNGNXNEZ4TVVlUHU2OUNFZXRST1hOZk9ST2E4N3MxSi1IWTZtLTU1V1duSzZncG4zNWxIQUcyTVRZ?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Yieh Corp. (2026-12-15) ↗</a> · <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFE2VURiUHR4dkt6a2VKWXlaQmljSkFRQ3NzaWF4b20zTVRzZ0UxQmVoWUoxVlh6aGZJX3lLVk9ISmQtcWNXaDhVMXBpeGwwUTRQV0s3cEJ5eHRWbENTZnYyY3prMm56MFkydktSTzZpQ250OU12UEg0YXc0TlBWZWRjMDdGUWsxa3ZsYVVobGZEMzJuaXBBN01rakQzYVBkUzVwU1RWTzc5Q2lwOUppZWk0aWQ?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Yieh Corp. (2026-12-14) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="TW">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.4 / 5.0</span>
+      </div>
+      <h3 class="article-title">대만 경제, AI 기반 첨단 기술 붐 속 고공행진… 철강 수요 산업에 미치는 영향은</h3>
+      <p class="article-summary">대만 경제가 인공지능(AI) 및 첨단 기술 산업의 폭발적인 성장에 힘입어 가파른 상승세를 이어가고 있으나, 산업 간 격차와 노동 시장의 불균형 문제가 동시에 대두되고 있습니다. 반도체 파운드리 및 첨단 팹(Fab) 건설 등 하이테크 인프라 투자가 집중되면서, 관련 하이테크 시설 건설 및 특수 구조물에 소요되는 고부가가치 철강재와 정밀 파스너 제품에 대한 수요는 견고한 흐름을 보이고 있습니다. 그러나 전통적인 제조업 및 수출 주력 산업 일부는 고환율과 글로벌 수요 둔화의 여파로 부침을 겪고 있어, 철강 수요 역시 산업별로 양극화되는 양상을 보이고 있습니다. 대만 중강(CSC) 등 주요 철강 메이커들은 전통 건설 및 가전 부문의 부진을 상쇄하기 위해 AI 데이터센터 및 반도체 클러스터 확장에 따른 맞춤형 고급 판재류 및 특수강 공급 확대에 주력하고 있습니다. 전문가들은 대만의 AI 중심 경제 호황이 중장기적으로 첨단 인프라 구축과 연계된 철강 실수요를 지속적으로 창출할 것으로 전망하면서도, 노동 시장의 구조적 문제와 글로벌 공급망 리스크가 전반적인 산업 투자 심리에 미칠 영향을 면밀히 모니터링해야 한다고 제언하고 있습니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">한국 철강사들도 대만의 AI 및 반도체 팹 건설 중심의 인프라 투자 확대에 주목해야 합니다. 범용재 중심의 수출에서 벗어나 첨단 건축물 및 설비에 투입되는 고기능성 특수강과 고부가가치 강재 중심의 맞춤형 공급 전략을 강화할 필요가 있습니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 대만 AI 및 반도체 팹 건설 호조는 하이테크 인프라향 특수강 수요에 국한됨.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlZd2hXbVJKa1BDa2ZUOVhmdmFKZm00MTFQRmxjbjlJRXc0bEZZSlVYNUpzMDRvQUs4eWhpU21qTmVGMWRWMjd4MVhVbldFaTBBM0w5Y3lJOHlxaGw1X3VhSlNzdG95cDlqQW00RVNfZXU4Q0Y0R05kY0ZUanpHeHFPRDlpbLNYd0ExWmY1eWpNNDV5MFVVMlYycm5laC1yNkhDaHZzU1NtbHBtNXVvQ3NqTkozS2U5REhWbmNsakJhTzVxc3fSAc4BQVVfeXFMTkx1Q200c1lBN2ZpbXJYaUtOWThXSXJ3ZEx0Ujl4T1VMVnBPLXV3aUpnTmZWcWhnd2d4QVBtTEg0UEhQejdjd2o2Sk5wU1RhLS1KUy1WVjd1N1FxV040UjRMb1JOYWlUbWpISkgwemZ2SWFDMWRjdG9qc1Rub0I4OEVLS2tSZ1dyRTJkb1RzeWt4UEdvd2VnS3E0ZVlnUzBQVE5QdVBKbWQ3SXN2LTI2QlpjMkVWTEZIRHNFWlFZLWtWMVlpelptZURmQ2czdWc?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">NDTV Profit (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQaDdxekpvclZHT3NPQ1RnS1R6eWVwbWxod3dRb3IxVGIteHR2QkEyX1ZibVdWWThoeG03bzQtalJaeDhCUnBGS0dXRDlmTFU3aXc0RWE0ZWM1UTlHclZTamJJOGhFMm1BNXBSV2tMVUtUYXc1ejh1YnRCY0RyNnhUMWt0bw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">International Business Times Australia (2026-12-18) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-SEA" class="country-section" data-country="SEA">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">SEA</span>
+          <h2 class="section-title">동남아 <span class="section-title-en">Southeast Asia</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">SEASteelAgent</span>
+          <span class="count-meta">선별 3건 (수집 22건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">이번 주 동남아 철강 시장은 베트남 호아팟과 대만 YC Inox의 신규 투자 및 설비 확장 움직임이 두드러진 가운데, 저가 수입재 공세 대응과 태국의 고철 수출세 신설 등 무역 규제 강화 조치가 교차하며 공급망 재편이 가속화되고 있습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="무역구제" data-country="SEA">
+      <div class="card-meta">
+        <span class="topic-badge badge-trade">무역구제</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.2 / 5.0</span>
+      </div>
+      <h3 class="article-title">태국 정부, 철·구리·알루미늄 등 스크랩 품목에 50% 수출세 부과 승인</h3>
+      <p class="article-summary">태국 정부가 철강, 구리, 알루미늄 등 주요 금속 스크랩 품목에 대해 50%에 달하는 고율의 수출세를 부과하는 안을 전격 승인했다. 이번 조치는 전기로 중심의 친환경 철강 생산 공정에서 원료로 쓰이는 고철(Scrap)의 역내 유출을 막고, 국내 철강 산업의 원가 부담을 완화하며 탄소 저감 공정의 필수 원료를 확보하기 위한 전략적 결정이다. 최근 글로벌 철강 시장에서 스크랩 수요가 급증하는 가운데, 태국의 이번 수출 통제는 아세안 역내 고철 수급 및 가격 구조에 즉각적인 파장을 불러일으킬 것으로 예상된다. 특히 주변국으로의 고철 수출이 까다로워짐에 따라 인근 동남아 국가들의 전기로 제강사들은 원료 조달 다변화 전략을 서둘러 재검토해야 하는 상황에 직면했다. 글로벌 철강 시장은 자원 안보 차원에서 유사한 자원 수출 제한 조치가 타 아세안 국가로 확산될 가능성을 예의주시하고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">태국의 고철 수출세 부과는 아세안 지역 전기로 제강사들의 원가 상승 압박으로 작용할 수 있으며, 한국 철강사들도 역내 스크랩 수급 동향과 조달 리스크를 면밀히 점검해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 태국의 고철 수출세 50% 부과 승인은 아세안 전기로 제강사의 원가 구조에 직접적 충격임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEZTMVhtdFgyVENGcmg4YzdyLW9Eb0MtaGhsOXJoZ3hOcUY5RHFDamtVOVRZVGxIVlVfSERXZjBoNmRsa2hFbHJ3a19zQ2xiRm82b1UwQU1LQW41NHJ1amN5UUtJWlpZXy14YjNpcVBDdWRxMS1hczNYdzFBWXpFMzlHR09BemwwSzJqTXUwVDRSeFBwRkpCQThFZTBRT2VSeHRrbm5qYw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Yieh Corp. (2026-12-17) ↗</a>
+      </div>
+    </article>
+    
+
+    <article class="article-card" data-topic="수출입" data-country="SEA">
+      <div class="card-meta">
+        <span class="topic-badge badge-core">수출입</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.1 / 5.0</span>
+      </div>
+      <h3 class="article-title">포스코 아산 TST CEO, 덤핑 스테인리스 수입 방어 위한 강력한 보호 조치 촉구</h3>
+      <p class="article-summary">포스코 아산 TST(Posco Assan TST)의 최고경영자가 저가로 덤핑 유입되는 스테인리스 스틸 수입재로부터 국내외 시장을 보호하기 위한 강력한 무역 구제 조치와 보호 장치를 시급히 마련해야 한다고 공식 촉구했다. 글로벌 시장에서 중국산 등 저가 물량의 무차별적인 공세가 이어지면서 합법적인 가격 경쟁력을 갖춘 현지 생산업체들의 수익성과 경영 환경이 심각하게 악화되고 있다는 판단에 따른 것이다. 특히 동남아 및 인접 신흥 시장에서는 과잉 생산된 물량이 우회 수출이나 저가 공세를 통해 시장 질서를 교란하는 사례가 빈번하게 발생하고 있다. 이에 따라 업계 수장들은 정부 차원의 반덤핑 관세 부과 및 수입쿼터 등 실효성 있는 무역 구제 조치가 지연될 경우 철강 생태계 전반이 타격을 입을 수 있다고 경고하고 있다. 향후 각국 당국이 이러한 업계의 요구에 부응해 수입 규제를 얼마나 강화할지 귀추가 주목된다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코 해외 법인의 수입 방어 호소는 글로벌 과잉 물량 대응의 중요성을 보여주며, 한국 철강업계 역시 덤핑 수입에 공동 대처하기 위해 적극적인 반덤핑 제소 및 정부 공조가 필요합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 포스코 해외 법인 CEO의 저가 덤핑 스테인리스 수입 방어 호소는 글로벌 공조의 필요성을 대변함.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWZLS2ZlcUxPeWtaLWdWNVlEaFJ2RXZQNTNEZTVzOERFZ254V21ORjM5dzE4RVh3UXFXUm0yOVVUVHdwVXNXcUVNa3oteFhkbVN3WFYzd19odDEzVEh6dmVJdzNVeF9pX0N1bVRaNjlGQnZxWWpqV2dEcW90RU9xQWR1UWZJQ3dRQXJIZlVRZ0RHeWk1UE5pN1ZtdmxVem42WHRWVFdIQWEyY01JOHcxUE5fTnJTd0E?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Yieh Corp. (2026-12-17) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="SEA">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.4 / 5.0</span>
+      </div>
+      <h3 class="article-title">아세안 청정에너지 성장에 따른 인프라 확대... 철강 수요의 새로운 성장 동력 부상</h3>
+      <p class="article-summary">동남아시아 지역의 청정에너지 전환 가속화와 인프라 투자가 맞물리면서 철강 수요 산업 전반에 긍정적인 파급효과가 기대되고 있다. 최근 Sgurr Energy 전문가와의 인터뷰 등에 따르면, 아세안 각국은 탄소중립 목표 달성을 위해 태양광, 풍력 및 전력망 확충 등 재생에너지 인프라 프로젝트를 대거 추진하고 있다. 이러한 대규모 청정에너지 프로젝트는 구조물용 후판, 형강, 스테인리스 강관 등 다양한 고급 철강재의 안정적인 수요처로 기능하고 있다. 기존 전통적인 건설 및 부동산 부문의 회복세가 다소 불균등한 양상을 보이는 것과 대조적으로, 에너지·플랜트 인프라 부문은 견조한 성장세를 유지하며 철강 시황의 버팀목 역할을 하는 모양새다. 시장 전문가들은 아세안의 친환경 인프라 확충 기조가 향후 수년간 지속될 것으로 보이며, 고품질 규격에 부합하는 철강재 공급 능력이 향후 수주 성패를 가를 핵심 요인이 될 것이라고 분석하고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">아세안의 청정에너지 및 인프라 투자 확대는 범용재 부진을 상쇄할 고부가가치 프로젝트용 철강재 수요를 창출하므로, 국내 철강사는 친환경 인프라향 맞춤형 제품 공급을 확대해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 아세안 청정에너지 인프라 확대는 중장기 친환경 수요 모멘텀이나 시급성은 낮음.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMi-AJBVV95cUxQbjJvUjBFcjlZSmN5eElEX1pBVzMtQWpBMnpjNjVWRnNGdDcwWm8ydnJxRk54dkZnRWdaNGhiU1JMajN1bkh2b1dsVUZrTWxiNE9qNkxiNGRXTU52WE9lZ2t2MkxJcUdWMDhsNHptQlJaS1R0QnREUXFUTnlJVWNKdHZRQlhtSUk0ZjM2RXJoejJoVEtOSHlyUGYtSTQyYjlGdDBBT2VXeDRXT0xhQjNiUzFSMEZzQjdhb3RZdkxPVjk0cXJuZWVxa3h2VTMzZ2ZwbFY3bnYwREQ3LXhldDd4eEhWWVpQMk1qZEJqQ0loYnpZNlBVYjFPNlZyNUJpbzdVZWJWa3Q3c0NyeWlyYnVENmU2Smx1cmZUZTcwaHJtd3kwSWlZbmR5SC1QMC1MRzJ2ZnFVTHhpM015TU44dmhSdEsyMlJ4ektqcy11bFp5OTEyd2UxdzJXNm9ScVFoZkZydkxORzAtWC1QV2xGMHlGNENJSlpza19J?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">BusinessToday Malaysia (2026-12-17) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-MX" class="country-section" data-country="MX">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">MX</span>
+          <h2 class="section-title">멕시코 <span class="section-title-en">Mexico</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">MexicoSteelAgent</span>
+          <span class="count-meta">선별 2건 (수집 21건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">이번 주 멕시코 철강 시장은 글로벌 무역 규제 강화와 북미 자동차 산업의 공급망 재편 속에서 니어쇼어링 투자 동향 및 무역구제 조치에 촉각을 곤두세우고 있습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="철강 생산" data-country="MX">
+      <div class="card-meta">
+        <span class="topic-badge badge-core">철강 생산</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.0 / 5.0</span>
+      </div>
+      <h3 class="article-title">스텔란티스, 북미 지역 판매 부진 및 재고 누적으로 자동차 생산 감축 결정</h3>
+      <p class="article-summary">글로벌 완성차 메이커인 스텔란티스가 최근 북미 시장에서의 자동차 판매 둔화와 과도한 재고 물량 해소를 위해 북미 지역의 차량 생산을 일시적으로 대폭 감축한다고 발표했습니다. 이번 결정은 최근 수년간 지속되어 온 북미 자동차 공급망의 수요 변동성과 거시경제적 불확실성이 실질적인 제조업 생산 조정으로 가시화되고 있음을 보여줍니다. 특히 멕시코는 미국과 긴밀하게 연계된 자동차 생산 허브로서, 완성차 업체의 가동률 조정은 곧바로 자동차용 판재류 및 특수강을 비롯한 철강 수요의 직접적인 위축으로 이어지게 됩니다. 현지 부품 및 철강 업계는 완성차 업체의 생산 감축이 단기적 조정에 그칠지, 아니면 구조적인 수요 정체의 서막일지 촉각을곤두세우고 있으며, 이에 따라 멕시코 내 철강사들의 출하량 관리와 생산 라인 운영 전략에도 상당한 유연성이 요구되는 국면입니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">북미 완성차 업체의 감산은 멕시코에 진출한 한국 철강 서비스센터와 부품 소재 기업들의 매출 직격탄으로 이어질 수 있으므로, 고객사 재고 수준 모니터링과 함께 수요처 다변화 전략이 시급합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 스텔란티스의 북미 차량 생산 감축은 현지 진출 철강 서비스센터 및 부품사의 직격탄임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOam5Xc00wN1RTVzNYRnVhdUNtUDBHXzZGRWZYNFVLX04zRENrTk9XSWJOaUgxR2dWMFFkMm1mWVNSQ3FCWFBDY2VEUnJ6TXdFVDZmdTc5eTktS3otUHZvd01nWTcxekNDT3hCQ29CZXlqOWxhVVNqMHZZM3k3UFMxWEQzXzVLeXBKS3o3QkJNekdDS1dUajMxWWlhaVloOTNCdnpDajQ3Ql9HVHVZSWJ1ZDlhVmRqUQ?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Reportacero (2026-12-16) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="MX">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.5 / 5.0</span>
+      </div>
+      <h3 class="article-title">멕시코 니어쇼어링의 중요성과 철강 수요 산업에 미치는 구조적 영향</h3>
+      <p class="article-summary">글로벌 공급망 재편의 핵심 축으로 부상한 멕시코의 니어쇼어링(Nearshoring) 현상이 현지 제조업 및 인프라 전반에 걸쳐 구조적인 변화를 이끌어내고 있습니다. 북미 시장과의 지리적 인접성과 USMCA의 관세 혜택을 활용하려는 글로벌 기업들의 대규모 투자가 집중되면서, 멕시코는 단순한 조립 거점을 넘어 북미 제조업의 핵심 허브로 자리잡고 있습니다. 이러한 추세는 자동차, 전자, 일반 기계 등 전방 산업의 공장 신증설을 촉발하며 구조재 및 판재류를 중심으로 한 탄탄한 철강 수요 기반을 형성하고 있습니다. 그러나 최근 일부 지역에서는 인프라 부족과 행정적 지연, 대외 경제 불확실성으로 인해 투자 속도가 조절되는 양상도 관찰되고 있어, 니어쇼어링이 곧바로 보장된 철강 소비로 이어지기보다는 철저한 현지화와 공급망 최적화가 동반되어야 한다는 지적이 나옵니다. 멕시코 경제와 철강 산업의 장기 성장 동력인 니어쇼어링의 진전 상황은 향후 중남미 철강 시장의 판도를 좌우할 가장 중요한 변수로 평가받고 있습니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">멕시코 니어쇼어링 수혜를 극대화하기 위해 국내 철강사들은 현지 가공 센터 확충 및 메이저 수요가와의 전략적 파트너십을 강화하여, 자동차·건설 등 전방 산업의 구조적 수요 변화에 기민하게 대응해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 멕시코 니어쇼어링의 구조적 영향은 장기 트렌드로 기조적 모니터링 대상임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTGNJNUdWOTdFREFsN3BCVF82Y0hyNWc4Z1k5TVdESGd1TmZmWXVMZkdPTVNFMUhwQnVsOWNqLWZnTzRfbVBEOGRZZmJxUncwX1JQQ0dQeW9LUG5faDhRbVNScUR4M0xiSlpaSVpXbjdFX1ctMmUwamcwUlkyeFdtbXFCU2RBQy1vcU5HOEd1eFJ4ckFyYzBGX2I1Mjd5dnU4eFB0MlpqRXo?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Guanajuato Puerto Interior (2026-12-18) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-BR" class="country-section" data-country="BR">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">BR</span>
+          <h2 class="section-title">브라질 <span class="section-title-en">Brazil</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">BrazilSteelAgent</span>
+          <span class="count-meta">선별 3건 (수집 25건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">브라질 철강 시장은 중국산 저가 공세에 대응해 와이어로드 관세 부과 및 냉연강판 반덤핑 제소 등 무역구제를 강화하고 있으며, 주요 메이커의 가격 인상과 설비 합리화가 동반 진행 중입니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="무역구제" data-country="BR">
+      <div class="card-meta">
+        <span class="topic-badge badge-trade">무역구제</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.8 / 5.0</span>
+      </div>
+      <h3 class="article-title">브라질, 한국산 냉연강판 대상 반덤핑 조사 전격 착수</h3>
+      <p class="article-summary">브라질 정부가 한국산 냉연강판(Cold-Rolled Steel)을 겨냥해 공식적인 반덤핑 조사에 착수했다고 SteelRadar 등이 보도했다. 이번 조사는 브라질 현지 철강사들이 수입재로 인한 피해를 호소하며 당국에 진정을 제기한 데 따른 후속 조치로, 최근 중국산 견제에 이어 한국 등 주요 아시아 교역국으로 무역구제 범위가 확전되는 양상을 보이고 있다. 브라질 당국은 한국산 제품이 공정한 시장 가격 이하로 유입되어 자국 철강 산업에 실질적인 피해를 입혔는지 여부를 면밀히 조사할 방침이다. 한국 철강업계로서는 주력 수출 품목인 냉연강판에 대한 남미 시장의 관문이 좁아지는 타격을 입게 되었으며, 향후 반덤핑 예비판정 및 본조사 과정에서 철저한 법적·논리적 대응이 불가피해졌다. 글로벌 보호무역주의가 심화되는 가운데 수출 다변화 전략에 빨간불이 켜진 상황이다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코 등 국내 주요 대형 철강사들의 브라질 향 냉연 수출에 직격탄이 될 수 있습니다. 즉각적인 민관 합동 대응 체계를 구축하고, 덤핑 마진 산정에 대한 정밀한 소명 준비가 시급합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 브라질 당국의 한국산 냉연강판 반덤핑 조사 착수는 포스코 등 대미·대남미 수출에 중대한 타격임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWtQeW9vdkFoX3ZQeFRETm9Kb2VFbXE0TW1CN2NlRmhJbHRvYnlPTVl6a3JYWVlydXBzdEE2VVZ2UEZteTF5TnVPRm4tQ05xT0xic1p1c0U3SHNrdGJXRlhWOFlOTW44aWZleDA4OWUySHIxYnNTY1g5Smd2S1RQY0tmYjJjQ19Rb2dhUmJHLTF1YTFQZ2NRSXptcy1tSHEtTnoyNnhrLVN3bDFFMmk1a1Npb3RIUQ?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">SteelRadar (2026-12-16) ↗</a>
+      </div>
+    </article>
+    
+
+    <article class="article-card" data-topic="무역구제" data-country="BR">
+      <div class="card-meta">
+        <span class="topic-badge badge-trade">무역구제</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 4.4 / 5.0</span>
+      </div>
+      <h3 class="article-title">브라질, 중국산 선재(Wire Rod)에 FOB 가격 상회하는 톤당 543.90달러 관세 부과</h3>
+      <p class="article-summary">브라질 정부가 중국산 선재 제품에 대해 FOB 가격을 상회하는 톤당 543.90달러의 고율 관세를 전격 부과하며 강력한 무역구제 조치를 단행했다. 최근 아시아 지역의 철강 및 관련 설비 과잉 생산과 맞물려 남미 시장으로 밀려드는 저가 중국산 물량을 원천 차단하기 위한 특단의 조치로 풀이된다. 상하이메탈마켓 등 외신에 따르면, 현지 철강 업계는 그동안 저가 수입재로 인해 극심한 채산성 악화와 가동률 저하를 겪어왔으며, 이번 관세 조치를 통해 국내 시장 방어와 함께 가격 정상화를 도모할 수 있을 것으로 기대하고 있다. 브라질 당국의 이러한 적극적인 수입 규제는 향후 남미 전체의 수입 정책에도 지대한 영향을 미칠 것으로 보이며, 글로벌 철강 교역 질서에서 개도국들의 보호무역주의 기조가 더욱 거세질 것임을 방증하는 대표적인 사례로 평가받고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코와 국내 철강사들은 브라질의 고율 관세 부과 기조를 예의주시해야 합니다. 남미 시장에서의 우회 수출 경로 점검과 함께, 한국산 제품이 반덤핑 제소 대상이 되는 등 리스크에 선제적으로 대응할 필요가 있습니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 브라질의 중국산 선재 고율 관세 부과는 남미 시장의 강력한 무역구제 방어막 형성을 보여줌.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUJ0TUxNOU9Pb3ZjRmtzSXFGMHZyS0ZfVDkxQ0E3ZmxUWDh2MWJIRGlHR2FQMnNsSWlORDBFRUc3Q0hsZFZ3S0xxSkg1WXBDZlNSSWNMbTVpMVR4R1FRR19HSko1ZzlEbXpFSVZzaEFfRVFvUlc2OFNIMEJ2a1I5WmJnOUtSMm1uTjBCMm1aMnJCOVhFTk8yN2ZfSWl3LXc3WEJBaU5pSVFXbU5DelM5dWFXenV0dEZsQ0pacTdwZjVOcXZuTTBnSnlMWGJnblpw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Shanghai Metals Market (2026-12-18) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="BR">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.2 / 5.0</span>
+      </div>
+      <h3 class="article-title">브라질 덤프트럭 및 인프라 시장 확대, 2035년까지 철강 수요 견인</h3>
+      <p class="article-summary">브라질 내 덤프트럭 및 상용차 시장이 꾸준한 성장세를 보이며 2035년까지 장기적인 수요 확대를 예고하고 있다. IndexBox 등 시장 조사 보고서에 따르면, 브라질 전역의 도로 정비, 광산 개발, 그리고 대규모 물류 인프라 프로젝트가 활발히 추진됨에 따라 특수목적 차량 및 건설 장비에 소요되는 철강재 소비가 지속적으로 증가할 전망이다. 특히 철강 판재류와 고강도 봉선강재를 중심으로 한 수요가 견조하게 유지되면서, 현지 철강사들의 내수 판매에 긍정적인 모멘텀을 제공하고 있다. 이와 함께 철강 용접 제품 시장 역시 인프라 투자와 산업 자동화에 힘입어 연평균 5% 이상의 복합 성장률을 기록할 것으로 관측된다. 다만, 수입재 규제와 맞물려 이러한 국내 수요 산업의 성장이 현지 철강사들의 실적 개선으로 온전히 직결될 수 있을지 업계의 이목이 집중되고 있다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">브라질 인프라 및 상용차 시장의 성장은 판재 및 봉형강 수요로 직결됩니다. 국내 철강사들은 직접 수출 외에도 현지 자동차·인프라 공급망과 연계한 특화재 마케팅 전략을 고민해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 브라질 덤프트럭 및 인프라 시장 확대로 봉형강 수요를 지지하는 일반적 수요 산업 뉴스임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVqOWUyTEpmUnFaRzkxcS05TWoxVGFGWGc2M0Nfajh0eUNwWlpReEZZZzk1VndSaFMtbVNjVk91SUx5c3dtbUpfeUtldGM1aG9PNXNYUm13ME54cUhIWDlkakZmdnpaNGpmQVAyVW1oekRDemJla0VVX2NUMnZxNFQ4QzlHLTRMR2R0ejI5cURrRWJ5SG8yZ2Q1QmxDeDNUb2c?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">IndexBox (2026-12-18) ↗</a> · <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNa2I1NGdqanoyNUtCUGRXR3RnUDRkNzFJLTlYRmY5NUt5cThyOFFmS2dfR08yei1zV0hVX2NWaFVkWUFmX2RibjF4WDNWd1B0VVBPVEVITnQ4NzI4ZkFXSEhVOG53OGwxUWszdVAyY0VXWEMyYWVvUzhtbXhJY2QtWGNQNDdKcm9fUHVBMQ?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">openPR.com (2026-12-15) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-ZA" class="country-section" data-country="ZA">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">ZA</span>
+          <h2 class="section-title">남아공 <span class="section-title-en">South Africa</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">SouthAfricaSteelAgent</span>
+          <span class="count-meta">선별 2건 (수집 12건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">남아공 정부가 자국 철강 산업 보호를 위해 철강 제품에 대한 본격적인 수입 통제 조치에 착수했으며, 인프라 및 신기술 투자 등 수요산업 전반의 변화가 감지되고 있습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="무역구제" data-country="ZA">
+      <div class="card-meta">
+        <span class="topic-badge badge-trade">무역구제</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.9 / 5.0</span>
+      </div>
+      <h3 class="article-title">남아공, 철강 제품 수입 통제 및 무역구제 조치 본격 추진</h3>
+      <p class="article-summary">남아공 정부가 자국 철강 산업의 생존과 고용 창출을 위해 철강 제품에 대한 강력한 수입 통제 조치를 단행할 방침입니다. 최근 블룸버그 등 주요 외신에 따르면, 저가 수입재의 유입으로 심각한 타격을 입은 국내 제조업계와 아르셀로미탈 남아공(AMSA) 등 주요 철강사들을 보호하기 위해 무역구제 수단이 한층 강화되고 있습니다. 이번 조치는 무분별한 수입품 공세로부터 지역 철강 생태계를 방어하고, 국내 철강 설비의 가동률을 높여 산업 구조조정의 숨통을 틔워주기 위한 전략적 결단으로 해석됩니다. 특히 수입 관세 인상과 더불어 비관세 장벽 성격의 수입 허가제 및 통제 강화가 맞물리면서, 남아공 내로 철강을 수출하려는 글로벌 공급사들은 까다로워진 규제 환경에 직면하게 되었습니다. 남아공 당국은 향후 불공정 무역 행위에 대한 모니터링을 더욱 엄격히 적용할 방침이며, 이는 향후 남아공 철강 시장 전반의 가격 흐름과 수급 구조에 결정적인 변수로 작용할 전망입니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코를 비롯한 국내 철강사들은 남아공의 수입 통제 강화 움직임에 발맞추어 현지 시장 진출 전략을 재점검해야 합니다. 단순 수출보다는 현지 파트너십이나 고부가가치 특수강 중심으로 접근할 필요가 있으며, 글로벌 철강업계 역시 보호무역주의 확산에 따른 아프리카 권역의 시장 변화를 예의주시해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 남아공의 본격적인 철강 수입 통제 조치는 아프리카 권역의 보호무역주의 확산을 시사함.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWsxa09zYzM0SlJmWVNjTXExRXUyV3dNSGlJRlNIYVJ6X3AzTHlxYjhESUw4dEUzcVBObUxEcWNCS2N2X0dzX0FVQnZTRnVORm02M2o1VEQyRl85WHZwVnhMT1A5WE95ME5wbmhZVkI3ZGxuMDNEOEJOUjhRUUpjbmxlcVY2T0t1R1dRNjhtR05PZU1Fc3g2dVAzcEZzSThjSXp4aXFxVkFKdw?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Bloomberg (2026-12-17) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="ZA">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.1 / 5.0</span>
+      </div>
+      <h3 class="article-title">남아공 프란슈후크 패스, 11억 6,500만 랜드 규모 인프라 업그레이드 속도</h3>
+      <p class="article-summary">남아공의 주요 교통 요충지인 프란슈후크 패스(Franschhoek Pass)가 대규모 보수 및 확장 공사를 이어가며 내년 1월 재개장을 앞두고 있습니다. 총 11억 6,500만 랜드(R1.165bn)가 투입되는 이번 인프라 프로젝트는 도로 안전성 확보와 물류 효율성 제고를 목표로 진행되고 있으며, 공사 과정에서 상당량의 구조용 철강재와 토목 자재가 소요되고 있습니다. 특히 만성적인 물류 난맥을 겪어온 남아공에서 주요 도로 및 교통망 개선은 철강을 비롯한 중량물 운송의 병목 현상을 해소하는 데 중대한 기여를 할 것으로 기대됩니다. 엔지니어링 및 건설 부문의 이러한 투자 집행은 정체된 철강 수요산업에 활력을 불어넣는 단비 역할을 하고 있으며, 지역 경제 활성화와 고용 창출에도 긍정적인 영향을 미치고 있습니다. 당국은 공사 기간 동안 철저한 안전 관리와 함께 예정된 공정 일정을 차질 없이 소화하여 물류 경쟁력을 조속히 회복하겠다는 의지를 보이고 있습니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">국내 철강 및 인프라 관련 기업들은 남아공의 대규모 토목·교통망 투자 사업을 주목해야 합니다. 도로 및 교량 건설에 소요되는 봉형강 및 후판 수요 증가에 대비해 현지 인프라 프로젝트 수주 기회를 탐색하고, 아프리카 권역의 공공 인프라 수요 흐름을 모니터링해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 남아공 프란슈후크 패스 인프라 업그레이드는 지역 국지적 토목 공사임.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2R0VjFrWUZBQXZnc0xrcS1IWnkyOEM0c1NucVViY1hSV29oM05Tb1pDejY5aHI1c183Ql9ubEFmT1F5YWRFVEFlbk9taU5EZjV5LU1iRng5cEJkNVBpMVhtMXJ1Sk5KemZJZDUtNFA2dVdKV1NMZEREdzFfQ0U0Rjc3M1V4UlJfMndDZ3Z3Z2ZIWVpTNXNGTW93WUF0MDY5LW5ISFZmVVJYTHpNLUFLS1RiUGU?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Bizcommunity (2026-12-18) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+
+    <section id="desk-ME" class="country-section" data-country="ME">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="country-code-tag">ME</span>
+          <h2 class="section-title">중동 <span class="section-title-en">Middle East</span></h2>
+        </div>
+        <div class="agent-meta">
+          <span class="agent-badge">MiddleEastSteelAgent</span>
+          <span class="count-meta">선별 2건 (수집 25건)</span>
+        </div>
+      </div>
+      <p class="desk-brief">이번 주 중동 철강 시장은 지정학적 리스크와 공급망 재편 속에서 걸프 지역의 철강 소비 전망과 원자재 확보 전략이 주요 화두로 부상했습니다.</p>
+      <div class="articles-grid">
+        
+    <article class="article-card" data-topic="무역구제" data-country="ME">
+      <div class="card-meta">
+        <span class="topic-badge badge-trade">무역구제</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.6 / 5.0</span>
+      </div>
+      <h3 class="article-title">유럽연합의 고철 수출 규제 강화와 이집트 등 중동 원자재 수급 영향</h3>
+      <p class="article-summary">유럽연합(EU)의 최근 고철 수출 관련 정책 결정이 중동 지역, 특히 이집트의 원자재 공급망에 미칠 파장이 주목받고 있습니다. 유럽 내 제철업계와 철강 단체인 EUROFER 등이 EU의 고철 수출 허용 및 관련 결정에 대해 강력한 우려와 비판을 제기한 가운데, 이번 조치가 중동 및 북아프리카(MENA) 지역의 전기로(EAF) 제철소들에 필수적인 철스크랩 수급에 어떠한 변화를 가져올지 업계의 이목이 집중되고 있습니다. 특히 사우디아라비아 Hadeed나 UAE EMSTEEL 등 대형 그린스틸 및 DRI 생산 주자들이 저탄소 원자재 확보 다변화를 추진하는 시점에서, 유럽의 고철 수출 정책 변화는 중동 철강사들의 원가 구조와 탄소 감축 공정 운영 전략에 직접적인 변수로 작용할 전망입니다. 중동 시장은 안정적인 고철 및 DRI 공급선 확보를 위해 역내 자급률 제고와 함께 아프리카 및 글로벌 파트너십을 다각도로 모색하고 있습니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코 및 국내 철강사는 유럽의 고철 수출 규제 및 글로벌 스크랩 수급 변동이 글로벌 철강 원가에 미치는 영향을 예의주시해야 합니다. 탄소중립 전환 과정에서 고철 확보 경쟁이 심화되는 만큼, 중동의 원자재 수급 다변화 움직임은 국내 전기로 운영 전략에도 시사점을 줍니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> EU의 고철 수출 규제가 중동 MENA 지역의 전기로 원자재 수급에 미치는 간접적 영향.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQN2ZIdDVSY1FMM3Y2c0dYWm5PNXlNcldVYWg2cEpJSkNILUphdGcyLVRwTTRZWi14T21RMWd5Z0hSZ1J0YXVBeHg0emlJQ0psZVRfYWhxSjRlcmRVQUd3MV92SlRUM3N6WG1EU3lHNDcwOHd5djJtYjhxSEJibjhyNVE2dHVTMHdwMHpsWk1ZdkpLcFVNOGY0UDlNbVdJbzg?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">SteelRadar (2026-12-19) ↗</a> · <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjRkYkVMWkxWQXhIRm9FY3dLV2MyZ1Z1UlhZZTRlZkVidHlFdkxoSmxfaDBOLVZVUHVBZTlRYlJWSlEyWFhDUmJMaVlhcnJfa1N5RkVVOTczUl8wVndrekRwVG9pM2MtSTl4d0FNcFM3bkJIbU16UWtoZU03VnV1ejlieEhhM1AtRlJpeg?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">SteelRadar (2026-12-19) ↗</a>
+      </div>
+    </article>
+    
+      </div>
+      <div class="demand-spotlight-wrap"><div class="demand-spotlight-header">DEMAND INDUSTRY SPOTLIGHT · 철강 수요산업 주요 동향</div>
+    <article class="article-card demand-card" data-topic="철강 수요산업" data-country="ME">
+      <div class="card-meta">
+        <span class="topic-badge badge-demand">철강 수요산업</span>
+        <span class="score-pill" title="편집장 시사점 평가 점수">★ 3.5 / 5.0</span>
+      </div>
+      <h3 class="article-title">2026년 걸프 지역 철강 소비 실적 및 2027년 시장 전망</h3>
+      <p class="article-summary">2026년 걸프 협력 회의(GCC) 지역의 철강 소비 실적과 2027년 시장 전망을 분석한 결과, 사우디아라비아 비전 2030 메가 프로젝트와 대규모 인프라 건설이 중동 철강 수요를 견인하는 핵심 동력으로 작용하고 있습니다. 그러나 최근 이란 관련 지정학적 긴장과 홍해 인근의 안보 불안 등 역내 갈등이 사우디 비전 2030의 투자 유치와 메가 건설 프로젝트의 속도에 일부 제동을 걸고 있다는 우려도 공존합니다. 건축 및 에너지 인프라 수요는 견조한 기초체력을 유지하고 있으나, 공급망 교란과 방화문 및 핵심 인프라 자재에 대한 안전 기준 강화, 리트로핏 수요 등이 맞물려 철강재 품목별 차별화가 나타나고 있습니다. 사우디 Hadeed와 UAE EMSTEEL 등 걸프 지역 주요 철강사들은 메가 프로젝트의 지연 리스크를 관리하는 동시에, 고부가가치 에너지용 파이프라인 및 친환경 건설 자재 공급 역량을 강화하며 2027년 시장 반등을 대비하고 있습니다.</p>
+      <div class="implication-box">
+        <div class="implication-label">포스코 · 한국철강 · 철강업 시사점</div>
+        <p class="implication-text">포스코 및 국내 철강사는 중동 메가 프로젝트의 지정학적 지연 리스크를 모니터링하면서도, 에너지 파이프라인 및 플랜트 중심의 고부가 철강 수요에 맞춘 차별화된 수주 전략을 전개해야 합니다.</p>
+      </div>
+      <div class="editor-pick-note"><strong>편집장 평가:</strong> 걸프 지역 철강 소비 실적 및 전망은 중동 메가 프로젝트의 지정학적 리스크를 반영함.</div>
+      <div class="article-sources">
+        <span class="source-prefix">출처:</span> <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUdvVXEteGlHZlJ0VjV4dFFBOG5iM0FWWFlmTmpCcXEtZlFVQVVMNEtyMzN5cldLODVTV0cxZlBELXpmY0JDblI2LUZQa29UOUdyY1ZlYWg1RkxsRzFhbEg1N0JwdElIcV9uaFZFZ2F4WEYwRzlCWW9sTG01TTRYenpac1V0TUZP?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">Новини аграрного бізнесу (2026-12-19) ↗</a> · <a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdDFMeG5kMmFKcVZzNFFaX21MZUlwaXVmeEw1QUN1bDNaR0xaQ3A5OC1FYWdKeVdHdFF5THRnVGNOY0JTcXQ2MG04RWZIaGtCaHRvOVo0dHdrUF85MDdfMUNTdzNOVkFTTlliY2hoVDY0VW9OdGFNbGZDZWpQWDduTlZvSGRzM1pIOG1WNTJWWU00MnZUUVh3X0pTbGFYWDJWOXZPQ3hkbVlSNWJyalhIXzU0LWNaMFZvUnlEV0ttMzA5VFowcHk2VVNUbVFqSXpSZjU4VtIB2wFBVV95cUxPd1Q5YS1sVzRVZ2NPalNMNjJqa3U5LVNqZGZqZ25NMjU3alJIMmlIdnBQcnhrbzJHWEpRNWg0QUgzM3lWVnJKWGxudEtMSHlMMjFuRXhjLUhVOEQ1VHJrX3ZJMlR6VldpZ3djeDhBcDNZbFRqa2NiQko1bUxKT05qYUUzdUU0VDFhMHJUa0hrREFLLUlTTG44NXVzQVR0RkpoNFBBVzJOUjJfRGFrU0hSeUdBbnpjc2YtR0RVZFJsWGhLeDZ2QmxITWRtQXR6ZUluSnZfN210NlRaa0k?oc=5" target="_blank" rel="noopener noreferrer" class="source-link">The Financial Express (2026-12-19) ↗</a>
+      </div>
+    </article>
+    </div>
+    </section>
+    
+    </main>
+
+    <footer class="ft-footer">
+      <div><strong>World Steel Tribune</strong> · Automated Weekly Steel Intelligence System</div>
+      <div>정기 발행 스케줄: 매주 토요일 10:00 KST (전주 토요일 09:00 KST 이후 비유료 철강 전문지 기사 집계)</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // 1. FT <-> WSJ Theme Toggle Switch
+      const htmlEl = document.documentElement;
+      const toggle = document.getElementById('theme-toggle');
+      const labelFt = document.getElementById('label-ft');
+      const labelWsj = document.getElementById('label-wsj');
+
+      function applyTheme(theme) {
+        const mode = theme === 'wsj' ? 'wsj' : 'ft';
+        htmlEl.setAttribute('data-theme', mode);
+        if (toggle) toggle.checked = (mode === 'wsj');
+        if (labelFt) labelFt.classList.toggle('active', mode === 'ft');
+        if (labelWsj) labelWsj.classList.toggle('active', mode === 'wsj');
+        try { localStorage.setItem('wst_theme', mode); } catch (e) {}
+      }
+
+      applyTheme(htmlEl.getAttribute('data-theme') || 'ft');
+
+      if (toggle) {
+        toggle.addEventListener('change', () => applyTheme(toggle.checked ? 'wsj' : 'ft'));
+      }
+      if (labelFt) labelFt.addEventListener('click', () => applyTheme('ft'));
+      if (labelWsj) labelWsj.addEventListener('click', () => applyTheme('wsj'));
+
+      // 2. Topic Filter Buttons
+      const buttons = document.querySelectorAll('.topic-filter-btn');
+      const cards = document.querySelectorAll('.country-section .article-card');
+      const sections = document.querySelectorAll('.country-section');
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          buttons.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.getAttribute('data-filter');
+
+          cards.forEach((card) => {
+            const topic = card.getAttribute('data-topic') || '';
+            if (filter === '전체' || topic === filter) {
+              card.classList.remove('hidden-by-filter');
+            } else {
+              card.classList.add('hidden-by-filter');
+            }
+          });
+
+          sections.forEach((sec) => {
+            const visibleCards = sec.querySelectorAll('.article-card:not(.hidden-by-filter)');
+            if (visibleCards.length === 0) {
+              sec.classList.add('hidden-by-filter');
+            } else {
+              sec.classList.remove('hidden-by-filter');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
