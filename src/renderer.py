@@ -1850,8 +1850,7 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
       </div>
       <div class="masthead-dateline">
         <span>발행일시: {_esc(pub_date_disp)}</span>
-        <span>편집: Multi-Agent Regional Steel Desks &amp; Editor-in-Chief</span>
-        <span>관점: POSCO · 한국철강 · 글로벌 철강업<span class="chosun-section-stamp" aria-hidden="true">特刊</span></span>
+        <span>편집: Multi-Agent Regional Steel Desks &amp; Editor-in-Chief<span class="chosun-section-stamp" aria-hidden="true">特刊</span></span>
       </div>
     </header>
 
