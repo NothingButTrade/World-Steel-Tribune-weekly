@@ -1824,7 +1824,7 @@ def render_ft_html(edition: WeeklyEdition, output_path: str | Path) -> Path:
         <div class="theme-switch" role="group" aria-label="디자인 테마 전환 (FT / WSJ / 1970년대 조선일보)">
           <button type="button" class="theme-btn active" data-theme-target="ft" title="Financial Times 스타일">FT</button>
           <button type="button" class="theme-btn" data-theme-target="wsj" title="Wall Street Journal 스타일">WSJ</button>
-          <button type="button" class="theme-btn" data-theme-target="chosun" title="1970년대 조선일보 활판 인쇄 스타일">70s 조선</button>
+          <button type="button" class="theme-btn" data-theme-target="chosun" title="1970년대 조선일보 활판 인쇄 스타일">조선</button>
         </div>
       </div>
     </div>
