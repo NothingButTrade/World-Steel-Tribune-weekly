@@ -54,6 +54,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_EDITOR_MODEL: ${{ secrets.GEMINI_EDITOR_MODEL || secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
           MAIL_METHOD: "smtp"
           MAIL_TO: ${{ secrets.MAIL_TO }}
           MAIL_CC: ${{ secrets.MAIL_CC }}

@@ -31,7 +31,11 @@ class EditorInChiefAgent:
     """Consolidates all 12 country digests, evaluates strategic impact, and curates the weekly edition."""
 
     def __init__(self, model_name: str | None = None):
-        self.model_name = model_name or os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+        self.model_name = (
+            model_name
+            or os.getenv("GEMINI_EDITOR_MODEL", "").strip()
+            or os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
+        )
 
     @staticmethod
     def index_candidates(
