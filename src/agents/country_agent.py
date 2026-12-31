@@ -12,6 +12,7 @@ from typing import Dict, List, Type
 import google.generativeai as genai
 
 from src.models import CountryDigest, CuratedArticle, RawArticle
+from src.token_tracker import record_token_usage
 
 logger = logging.getLogger(__name__)
 
@@ -142,6 +143,13 @@ class CountrySteelAgent:
         for attempt in range(1, 4):
             try:
                 response = model.generate_content(prompt)
+                record_token_usage(
+                    project="World-Steel-Tribune-weekly",
+                    stage=f"country_{self.country_code}",
+                    model=self.model_name,
+                    response=response,
+                    input_mode="text",
+                )
                 data = _parse_llm_json(response.text)
                 digest = CountryDigest.model_validate(data)
                 digest.raw_count = len(articles)

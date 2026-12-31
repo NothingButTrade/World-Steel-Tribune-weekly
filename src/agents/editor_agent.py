@@ -22,6 +22,7 @@ import google.generativeai as genai
 from src.agents.country_agent import _parse_llm_json
 from src.models import CountryDigest, CuratedArticle, WeeklyEdition
 from src.time_window import TimeWindow
+from src.token_tracker import record_token_usage
 
 logger = logging.getLogger(__name__)
 
@@ -285,6 +286,13 @@ class EditorInChiefAgent:
         for attempt in range(1, 4):
             try:
                 response = model.generate_content(prompt)
+                record_token_usage(
+                    project="World-Steel-Tribune-weekly",
+                    stage="editor_in_chief",
+                    model=self.model_name,
+                    response=response,
+                    input_mode="text",
+                )
                 decision = _parse_llm_json(response.text)
                 break
             except Exception as exc:
